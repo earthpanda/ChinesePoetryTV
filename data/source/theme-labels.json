@@ -1,0 +1,2101 @@
+{
+  "assignments": [
+    {
+      "work_id": "8fe8c53a31f35834f2ce",
+      "theme": "山水田园",
+      "basis": {
+        "author": "王维",
+        "opening": "空山不见人"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c9b5d5bcfef1ad7f2e59",
+      "theme": "山水田园",
+      "basis": {
+        "author": "王维",
+        "opening": "独坐幽篁里"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ff0f033f5c48b6f3df6d",
+      "theme": "山水田园",
+      "basis": {
+        "author": "王维",
+        "opening": "空山新雨后"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "e5499d0195e5b91ed420",
+      "theme": "山水田园",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "故人具鸡黍"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9074561980a762700226",
+      "theme": "山水田园",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "移舟泊烟渚"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "95f50579decd4cf2c332",
+      "theme": "山水田园",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "八月湖水平"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "660f5d6484c9181340fa",
+      "theme": "山水田园",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "结庐在人境"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "efa83f2cf195ef10637b",
+      "theme": "山水田园",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "少无适俗韵"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5d0809ecc6598d5083ff",
+      "theme": "山水田园",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "种豆南山下"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9e4c7a56677cbd259547",
+      "theme": "山水田园",
+      "basis": {
+        "author": "李白",
+        "opening": "天门中断楚江开"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "52d5e1cf423ec0d1b5ae",
+      "theme": "山水田园",
+      "basis": {
+        "author": "李白",
+        "opening": "日照香炉生紫烟"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "079a851b8a08a30bd43f",
+      "theme": "山水田园",
+      "basis": {
+        "author": "韦应物",
+        "opening": "独怜幽草涧边生"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1419ca4fafd483e1a509",
+      "theme": "山水田园",
+      "basis": {
+        "author": "白居易",
+        "opening": "孤山寺北贾亭西"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "01ad5c6a9e525392122f",
+      "theme": "四季风物",
+      "basis": {
+        "author": "贺知章",
+        "opening": "碧玉妆成一树高"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8d6101a18cc9fcbb74b9",
+      "theme": "四季风物",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "春眠不觉晓"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9303c14f39dc4b0f6cf0",
+      "theme": "四季风物",
+      "basis": {
+        "author": "杜甫",
+        "opening": "好雨知时节"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "82e103452dde4d6c6ead",
+      "theme": "四季风物",
+      "basis": {
+        "author": "杜甫",
+        "opening": "迟日江山丽"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "32eace0fe709cc14245e",
+      "theme": "四季风物",
+      "basis": {
+        "author": "韩愈",
+        "opening": "天街小雨润如酥"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "274a46af373b0370b0a6",
+      "theme": "四季风物",
+      "basis": {
+        "author": "白居易",
+        "opening": "人间四月芳菲尽"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1c97e9e09539c06814c2",
+      "theme": "四季风物",
+      "basis": {
+        "author": "杨万里",
+        "opening": "泉眼无声惜细流"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "6be15990c8be232ea50b",
+      "theme": "四季风物",
+      "basis": {
+        "author": "杨万里",
+        "opening": "毕竟西湖六月中"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ae4f38afec0df2582f27",
+      "theme": "四季风物",
+      "basis": {
+        "author": "苏轼",
+        "opening": "黑云翻墨未遮山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f85aec7c26544ce10b4b",
+      "theme": "四季风物",
+      "basis": {
+        "author": "杜牧",
+        "opening": "远上寒山石径斜"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7b8e1155d2ea09cc8f5e",
+      "theme": "四季风物",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "自古逢秋悲寂寥"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "04fde7843cb0a1eb58e7",
+      "theme": "四季风物",
+      "basis": {
+        "author": "柳宗元",
+        "opening": "千山鸟飞绝"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "892f5bbc022cd1c2b908",
+      "theme": "四季风物",
+      "basis": {
+        "author": "王安石",
+        "opening": "爆竹声中一岁除"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "theme": "四季风物",
+      "basis": {
+        "author": "张若虚",
+        "opening": "春江潮水连海平"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "85bb93eb5baa3849fa99",
+      "theme": "思乡",
+      "basis": {
+        "author": "李白",
+        "opening": "床前明月光"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8890dd206669482b7d6c",
+      "theme": "思乡",
+      "basis": {
+        "author": "李白",
+        "opening": "谁家玉笛暗飞声"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ab7a7e453df64d3da70a",
+      "theme": "思乡",
+      "basis": {
+        "author": "王维",
+        "opening": "独在异乡为异客"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d3280aee01f86ecb0f50",
+      "theme": "思乡",
+      "basis": {
+        "author": "王安石",
+        "opening": "京口瓜洲一水间"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "989afc65ad0c25ab2c90",
+      "theme": "思乡",
+      "basis": {
+        "author": "贺知章",
+        "opening": "少小离家老大回"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "079951ce7d260985dfb9",
+      "theme": "思乡",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "山一程"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "0f00a0aaf101e5dd8feb",
+      "theme": "思乡",
+      "basis": {
+        "author": "王湾",
+        "opening": "客路青山外"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "02c14e171535ff173021",
+      "theme": "思乡",
+      "basis": {
+        "author": "崔颢",
+        "opening": "昔人已乘黄鹤去"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b660944951581d00a23e",
+      "theme": "思乡",
+      "basis": {
+        "author": "马致远",
+        "opening": "枯藤老树昏鸦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f94f05d9b491fbc9dd87",
+      "theme": "思乡",
+      "basis": {
+        "author": "杜甫",
+        "opening": "戍鼓断人行"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "bc3156aeb72e8c73366b",
+      "theme": "思乡",
+      "basis": {
+        "author": "李白",
+        "opening": "渡远荆门外"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "907852c0dc405009d864",
+      "theme": "思乡",
+      "basis": {
+        "author": "岑参",
+        "opening": "故园东望路漫漫"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "24412e06506cd6d30d10",
+      "theme": "送别",
+      "basis": {
+        "author": "李白",
+        "opening": "故人西辞黄鹤楼"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "21dee75a0455ae19f3e2",
+      "theme": "送别",
+      "basis": {
+        "author": "李白",
+        "opening": "李白乘舟将欲行"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "eba08fd2dc3c9f1aac2f",
+      "theme": "送别",
+      "basis": {
+        "author": "王维",
+        "opening": "渭城朝雨浥轻尘"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b25b60f97defada406b8",
+      "theme": "送别",
+      "basis": {
+        "author": "王勃",
+        "opening": "城阙辅三秦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a5f05d17c92c2830d008",
+      "theme": "送别",
+      "basis": {
+        "author": "高适",
+        "opening": "千里黄云白日曛"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1f3f5c836c008b9f5795",
+      "theme": "送别",
+      "basis": {
+        "author": "王昌龄",
+        "opening": "寒雨连江夜入吴"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "26f2e906ab8adc84a08d",
+      "theme": "送别",
+      "basis": {
+        "author": "王之涣",
+        "opening": "杨柳东风树"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fae26caa09d090ba1b2b",
+      "theme": "送别",
+      "basis": {
+        "author": "王之涣",
+        "opening": "蓟庭萧瑟故人稀"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f860255d076c4cc2e020",
+      "theme": "送别",
+      "basis": {
+        "author": "岑参",
+        "opening": "北风卷地白草折"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "908a4ad0d85ac2a0ab1d",
+      "theme": "送别",
+      "basis": {
+        "author": "柳永",
+        "opening": "寒蝉凄切"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "61f3fa2cc9998b880161",
+      "theme": "送别",
+      "basis": {
+        "author": "王勃",
+        "opening": "长江悲已滞"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "829983deb436ddb33f6c",
+      "theme": "送别",
+      "basis": {
+        "author": "王勃",
+        "opening": "送送多穷路"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ed77c433ceafda73e957",
+      "theme": "边塞",
+      "basis": {
+        "author": "王昌龄",
+        "opening": "秦时明月汉时关"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "2393eb61ff15b73d7282",
+      "theme": "边塞",
+      "basis": {
+        "author": "王昌龄",
+        "opening": "青海长云暗雪山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d2d4b7abdb1ce1d2c1b2",
+      "theme": "边塞",
+      "basis": {
+        "author": "王翰",
+        "opening": "葡萄美酒夜光杯"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a7f135530ec93f5d9e8e",
+      "theme": "边塞",
+      "basis": {
+        "author": "王之涣",
+        "opening": "黄河远上白云间"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d761fe7d40cabbf472c0",
+      "theme": "边塞",
+      "basis": {
+        "author": "王之涣",
+        "opening": "单于北望拂云堆"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "306fe612ca162a0262e0",
+      "theme": "边塞",
+      "basis": {
+        "author": "王维",
+        "opening": "单车欲问边"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f860255d076c4cc2e020",
+      "theme": "边塞",
+      "basis": {
+        "author": "岑参",
+        "opening": "北风卷地白草折"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "907852c0dc405009d864",
+      "theme": "边塞",
+      "basis": {
+        "author": "岑参",
+        "opening": "故园东望路漫漫"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "88c122ef34867fa008bd",
+      "theme": "边塞",
+      "basis": {
+        "author": "李贺",
+        "opening": "黑云压城城欲摧"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "54fc2c0fde64e64a1c69",
+      "theme": "边塞",
+      "basis": {
+        "author": "卢纶",
+        "opening": "月黑雁飞高"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7ff244fd6f0ccb760ac9",
+      "theme": "边塞",
+      "basis": {
+        "author": "范仲淹",
+        "opening": "塞下秋来风景异"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "0f063fa410a377c489c5",
+      "theme": "咏物",
+      "basis": {
+        "author": "骆宾王",
+        "opening": "鹅鹅鹅"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "01ad5c6a9e525392122f",
+      "theme": "咏物",
+      "basis": {
+        "author": "贺知章",
+        "opening": "碧玉妆成一树高"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "be17bdecec9efedcd0d4",
+      "theme": "咏物",
+      "basis": {
+        "author": "李峤",
+        "opening": "解落三秋叶"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "832795106f312f267059",
+      "theme": "咏物",
+      "basis": {
+        "author": "罗隐",
+        "opening": "不论平地与山尖"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1b0e9e3413f1aa85d105",
+      "theme": "咏物",
+      "basis": {
+        "author": "于谦",
+        "opening": "千锤万凿出深山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a487e51dbeba08f9ab5f",
+      "theme": "咏物",
+      "basis": {
+        "author": "郑燮",
+        "opening": "咬定青山不放松"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "adf8698873df04f674da",
+      "theme": "咏物",
+      "basis": {
+        "author": "王冕",
+        "opening": "我家洗砚池头树"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "91ff5b0ff8a34d89a8e7",
+      "theme": "咏物",
+      "basis": {
+        "author": "王安石",
+        "opening": "墙角数枝梅"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "6de331ba998ad08a9fc4",
+      "theme": "咏物",
+      "basis": {
+        "author": "李贺",
+        "opening": "大漠沙如雪"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8adb184b8b582c4dea0a",
+      "theme": "咏物",
+      "basis": {
+        "author": "陆游",
+        "opening": "驿外断桥边"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "44392109c7732b205f76",
+      "theme": "怀古",
+      "basis": {
+        "author": "苏轼",
+        "opening": "大江东去"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "70bc8e24e3727eb1bdae",
+      "theme": "怀古",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "朱雀桥边野草花"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f3425c84c459dc1aea7f",
+      "theme": "怀古",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "西晋楼船下益州"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "169925f9059a35eecddd",
+      "theme": "怀古",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "山围故国周遭在"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "54ce6c115ddf7f0e5c3a",
+      "theme": "怀古",
+      "basis": {
+        "author": "杜牧",
+        "opening": "烟笼寒水月笼沙"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ee0164925c64af1048a1",
+      "theme": "怀古",
+      "basis": {
+        "author": "杜牧",
+        "opening": "折戟沉沙铁未销"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "574f09a598c44e2f74d6",
+      "theme": "怀古",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "千古江山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "596b6dadf2595aab0e65",
+      "theme": "怀古",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "何处望神州"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b98a5c78fae52f9c3b96",
+      "theme": "怀古",
+      "basis": {
+        "author": "张养浩",
+        "opening": "峰峦如聚"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "162b3bfaa67e9958570b",
+      "theme": "怀古",
+      "basis": {
+        "author": "杜甫",
+        "opening": "丞相祠堂何处寻"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ec377484c7110cdb3f94",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "杜甫",
+        "opening": "国破山河在"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "df9f4b65201d6d91334f",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "杜甫",
+        "opening": "剑外忽传收蓟北"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "162b3bfaa67e9958570b",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "杜甫",
+        "opening": "丞相祠堂何处寻"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c4cee10c43ddb7c6efd9",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "陆游",
+        "opening": "死去元知万事空"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ad47060202f60ad354f6",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "陆游",
+        "opening": "三万里河东入海"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "0ac9822cc286a4beb8de",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "陆游",
+        "opening": "僵卧孤村不自哀"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b5ee71d889b8ef2c449f",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "陆游",
+        "opening": "早岁那知世事艰"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5a1b7da6cccf223f5f08",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "醉里挑灯看剑"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "596b6dadf2595aab0e65",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "何处望神州"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "574f09a598c44e2f74d6",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "千古江山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "738cfa55ba66fdc88d8a",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "李清照",
+        "opening": "生当为人杰"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fa2d29f6327edbf6a1c4",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "岳飞",
+        "opening": "怒发冲冠"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "527cc759f468954e87ee",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "文天祥",
+        "opening": "辛苦遭逢起一经"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "94391a2cefad9d571f07",
+      "theme": "家国情怀",
+      "basis": {
+        "author": "曹操",
+        "opening": "关东有义士"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "21dee75a0455ae19f3e2",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "李白",
+        "opening": "李白乘舟将欲行"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "24412e06506cd6d30d10",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "李白",
+        "opening": "故人西辞黄鹤楼"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b20ddf36194f2e654b65",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "李白",
+        "opening": "杨花落尽子规啼"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "39e780a4a86850a78f4d",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "李白",
+        "opening": "青山横北郭"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b25b60f97defada406b8",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "王勃",
+        "opening": "城阙辅三秦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "eba08fd2dc3c9f1aac2f",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "王维",
+        "opening": "渭城朝雨浥轻尘"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "db417f910f45356addce",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "巴山楚水凄凉地"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8a8f57a4a01830b4344d",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "白居易",
+        "opening": "绿蚁新醅酒"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a5f05d17c92c2830d008",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "高适",
+        "opening": "千里黄云白日曛"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d0a9a9c111947337078a",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "杜甫",
+        "opening": "舍南舍北皆春水"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "6d3a14c91aef841fee9e",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "杜甫",
+        "opening": "岐王宅里寻常见"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b4b88419ab2d27b2bffd",
+      "theme": "友情酬赠",
+      "basis": {
+        "author": "苏轼",
+        "opening": "荷尽已无擎雨盖"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "414d8c447049de6aea41",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "孟郊",
+        "opening": "慈母手中线"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ab7a7e453df64d3da70a",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "王维",
+        "opening": "独在异乡为异客"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "df86e56c992da44f04f2",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "苏轼",
+        "opening": "明月几时有"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f94f05d9b491fbc9dd87",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "杜甫",
+        "opening": "戍鼓断人行"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ec377484c7110cdb3f94",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "杜甫",
+        "opening": "国破山河在"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c4cee10c43ddb7c6efd9",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "陆游",
+        "opening": "死去元知万事空"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "4977246cd50eb45d04ff",
+      "theme": "亲情牵挂",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "茅檐低小"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "60d7859e7a257c8b3518",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "王维",
+        "opening": "红豆生南国"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "e1084c3b32031ebc5e3b",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "李商隐",
+        "opening": "相见时难别亦难"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7c507de2e163739f5cd5",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "李商隐",
+        "opening": "昨夜星辰昨夜风"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "43ace1d90c603bc0abdf",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "白居易",
+        "opening": "汉皇重色思倾国"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "093ba803c0809ff54840",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "陆游",
+        "opening": "红酥手"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5e3057d5f7ec5fecb280",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "李清照",
+        "opening": "红藕香残玉簟秋"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "83aa86be0f3cf3954578",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "李清照",
+        "opening": "薄雾浓云愁永昼"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "2901c8ff31d12ccd43d9",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "李清照",
+        "opening": "香冷金猊"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "908a4ad0d85ac2a0ab1d",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "柳永",
+        "opening": "寒蝉凄切"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "dfd3cd19ac7652b77252",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "柳永",
+        "opening": "伫倚危楼风细细"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "003d4be61831b654b483",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "人生若只如初见"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d3f7aa6e314e46bed2b6",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "一生一代一双人"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fe98019ae075abc1c944",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "辛苦最怜天上月"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5f33b7c70edade993446",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "苏轼",
+        "opening": "十年生死两茫茫"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "6e9c189a0b82ab52c82c",
+      "theme": "爱情相思",
+      "basis": {
+        "author": "秦观",
+        "opening": "纤云弄巧"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f0e8388c792e14efe4ee",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "李白",
+        "opening": "君不见黄河之水天上来"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "817df832f0b73ba882b4",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "曹操",
+        "opening": "对酒当歌"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "cc70c9d3f8f234008129",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "人生无根蒂"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "44392109c7732b205f76",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "苏轼",
+        "opening": "大江东去"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9385f9b8b9c0b035b9cb",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "苏轼",
+        "opening": "莫听穿林打叶声"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "e10402629176cbe8d71e",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "少年不识愁滋味"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "2359efe77451b66c2623",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "李煜",
+        "opening": "春花秋月何时了"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "995f62a4dfacf94e54df",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "李煜",
+        "opening": "林花谢了春红"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "db417f910f45356addce",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "巴山楚水凄凉地"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fb462540af878efdc32d",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "杜甫",
+        "opening": "风急天高猿啸哀"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8825feecc0d052c983ab",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "李商隐",
+        "opening": "锦瑟无端五十弦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fd3bd1a84366d1b07f98",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "陆游",
+        "opening": "世味年来薄似纱"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "theme": "人生感怀",
+      "basis": {
+        "author": "张若虚",
+        "opening": "春江潮水连海平"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "49f35261c8e20ded877b",
+      "theme": "励志言志",
+      "basis": {
+        "author": "李白",
+        "opening": "金樽清酒斗十千"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "2ca834f0893444b41bb2",
+      "theme": "励志言志",
+      "basis": {
+        "author": "李白",
+        "opening": "海客谈瀛洲"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b38b694bc753027328c6",
+      "theme": "励志言志",
+      "basis": {
+        "author": "杜甫",
+        "opening": "岱宗夫如何"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ee7cf72e54d3fe311013",
+      "theme": "励志言志",
+      "basis": {
+        "author": "曹操",
+        "opening": "神龟虽寿"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7b8e1155d2ea09cc8f5e",
+      "theme": "励志言志",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "自古逢秋悲寂寥"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d65d0f92fc35bb6bc41b",
+      "theme": "励志言志",
+      "basis": {
+        "author": "王安石",
+        "opening": "飞来山上千寻塔"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a487e51dbeba08f9ab5f",
+      "theme": "励志言志",
+      "basis": {
+        "author": "郑燮",
+        "opening": "咬定青山不放松"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1b0e9e3413f1aa85d105",
+      "theme": "励志言志",
+      "basis": {
+        "author": "于谦",
+        "opening": "千锤万凿出深山"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "993a3fcc983fa7e7de7b",
+      "theme": "励志言志",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "精卫衔微木"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5953432cfe9755e2e493",
+      "theme": "励志言志",
+      "basis": {
+        "author": "苏轼",
+        "opening": "老夫聊发少年狂"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "738cfa55ba66fdc88d8a",
+      "theme": "励志言志",
+      "basis": {
+        "author": "李清照",
+        "opening": "生当为人杰"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ba5b239194e7a1e50725",
+      "theme": "励志言志",
+      "basis": {
+        "author": "王之涣",
+        "opening": "白日依山尽"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b6f4b3a7b148947f5224",
+      "theme": "励志言志",
+      "basis": {
+        "author": "陆游",
+        "opening": "古人学问无遗力"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ac0f6c9535e4bb4aebbb",
+      "theme": "励志言志",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "莫道谗言如浪深"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "6fe1fdc607fc9e951526",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "苏轼",
+        "opening": "横看成岭侧成峰"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "d65d0f92fc35bb6bc41b",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "王安石",
+        "opening": "飞来山上千寻塔"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8f893907e94e7a8c80ab",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "陆游",
+        "opening": "莫笑农家腊酒浑"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "86411bd21c95ea39ea56",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "朱熹",
+        "opening": "半亩方塘一鉴开"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c0cd838c6eefb3d11fc2",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "朱熹",
+        "opening": "昨夜江边春水生"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "660f5d6484c9181340fa",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "结庐在人境"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "db417f910f45356addce",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "刘禹锡",
+        "opening": "巴山楚水凄凉地"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ee7cf72e54d3fe311013",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "曹操",
+        "opening": "神龟虽寿"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9385f9b8b9c0b035b9cb",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "苏轼",
+        "opening": "莫听穿林打叶声"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "4b483cee5f8d41f2356b",
+      "theme": "哲理思辨",
+      "basis": {
+        "author": "白居易",
+        "opening": "离离原上草"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "660f5d6484c9181340fa",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "结庐在人境"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "efa83f2cf195ef10637b",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "少无适俗韵"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "5d0809ecc6598d5083ff",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "种豆南山下"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "59d6b89fdddfd5eda0a9",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "野外罕人事"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "4728fa7627f0a779bb56",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "孟夏草木长"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c5a0521ca9b05f93969b",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "陶渊明",
+        "opening": "怅恨独策还"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "ff0f033f5c48b6f3df6d",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "王维",
+        "opening": "空山新雨后"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "c9b5d5bcfef1ad7f2e59",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "王维",
+        "opening": "独坐幽篁里"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "49a27bb1f2b050508c44",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "王维",
+        "opening": "人闲桂花落"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "e5499d0195e5b91ed420",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "故人具鸡黍"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "4940aaff76cc2934a47d",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "王安石",
+        "opening": "茅檐长扫净无苔"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "17daacdeeeadb484ae95",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "辛弃疾",
+        "opening": "明月别枝惊鹊"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b8a58ce7f76ae170b297",
+      "theme": "闲适隐逸",
+      "basis": {
+        "author": "白居易",
+        "opening": "小娃撑小艇"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7cd5150f4f751ed69c47",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李白",
+        "opening": "花间一壶酒"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "1d25a1ffa8c22d244ebb",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李白",
+        "opening": "众鸟高飞尽"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "04fde7843cb0a1eb58e7",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "柳宗元",
+        "opening": "千山鸟飞绝"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "e8f1897d0df80f73c6d4",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "苏轼",
+        "opening": "缺月挂疏桐"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7ce6322d55713e160a60",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李清照",
+        "opening": "寻寻觅觅"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fd376d06f9c3cf1bc56d",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李清照",
+        "opening": "风住尘香花已尽"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "61d8a87cc0cec629e0da",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李煜",
+        "opening": "无言独上西楼"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7fb138165144c1de81fd",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李煜",
+        "opening": "帘外雨潺潺"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9a9146c70cca040a469b",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "谁念西风独自凉"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b10c815741188da52c06",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "残雪凝辉冷画屏"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "663d1023312bbbe25f64",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "李商隐",
+        "opening": "向晚意不适"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fb462540af878efdc32d",
+      "theme": "孤独惆怅",
+      "basis": {
+        "author": "杜甫",
+        "opening": "风急天高猿啸哀"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "61f3fa2cc9998b880161",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "王勃",
+        "opening": "长江悲已滞"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a1806bf67ac2b75abc88",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "王勃",
+        "opening": "客心千里倦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "0f36985660f72ef827fa",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "王勃",
+        "opening": "九月九日望乡台"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "0f00a0aaf101e5dd8feb",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "王湾",
+        "opening": "客路青山外"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "b660944951581d00a23e",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "马致远",
+        "opening": "枯藤老树昏鸦"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "f1740c22d9de377a81f0",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "张继",
+        "opening": "月落乌啼霜满天"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "9074561980a762700226",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "孟浩然",
+        "opening": "移舟泊烟渚"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a750a61a1971ab09af51",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "李白",
+        "opening": "峨眉山月半轮秋"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "bc3156aeb72e8c73366b",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "李白",
+        "opening": "渡远荆门外"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "7ed5fda5c6c5d298b70d",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "柳永",
+        "opening": "长安古道马迟迟"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "3715cba411787dad0540",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "柳永",
+        "opening": "冻云黯淡天气"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "a688ffe6e3c1ecdf3034",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "柳永",
+        "opening": "对潇潇暮雨洒江天"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "079951ce7d260985dfb9",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "纳兰性德",
+        "opening": "山一程"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "8a436c3066aa6269d0ed",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "李商隐",
+        "opening": "君问归期未有期"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    },
+    {
+      "work_id": "fb462540af878efdc32d",
+      "theme": "羁旅漂泊",
+      "basis": {
+        "author": "杜甫",
+        "opening": "风急天高猿啸哀"
+      },
+      "origin": "本项目编辑分类",
+      "review_status": "candidate_pending_review"
+    }
+  ],
+  "unmatched_selection_hints": [
+    {
+      "theme": "边塞",
+      "author": "李白",
+      "opening": "五月天山雪"
+    },
+    {
+      "theme": "咏物",
+      "author": "虞世南",
+      "opening": "垂緌饮清露"
+    },
+    {
+      "theme": "咏物",
+      "author": "李商隐",
+      "opening": "本以高难饱"
+    },
+    {
+      "theme": "怀古",
+      "author": "杜牧",
+      "opening": "长安回望绣成堆"
+    },
+    {
+      "theme": "怀古",
+      "author": "李白",
+      "opening": "凤凰台上凤凰游"
+    }
+  ]
+}

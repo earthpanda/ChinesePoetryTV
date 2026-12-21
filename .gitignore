@@ -16,3 +16,7 @@ keystore.properties
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Python interpreter cache
+__pycache__/
+*.py[cod]

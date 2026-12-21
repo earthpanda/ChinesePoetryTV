@@ -1,0 +1,92 @@
+[
+  {
+    "asset": "primary",
+    "entry": "小学",
+    "scene": "柳岸小舟",
+    "source": "Original generated illustration for this application",
+    "created": "2026-12-21",
+    "original": "primary.png",
+    "original_size": [
+      1024,
+      1536
+    ],
+    "original_sha256": "ff998726e90ecb82e62c22370418ef505c7985ed4ac8107ed1882868cecaeb7e",
+    "webp_size": [
+      512,
+      768
+    ],
+    "webp_sha256": "7c0e74bf37e7ac40803c645564ae71a9f2e0aba3829eaf0ebeceaad6f482da54"
+  },
+  {
+    "asset": "middle",
+    "entry": "初中",
+    "scene": "江上白鹤",
+    "source": "Original generated illustration for this application",
+    "created": "2026-12-21",
+    "original": "middle.png",
+    "original_size": [
+      1024,
+      1536
+    ],
+    "original_sha256": "cee539cb1e056692165ff24953db7ba866aaf1f825b2ad397f1e88727a5892dc",
+    "webp_size": [
+      512,
+      768
+    ],
+    "webp_sha256": "6a2930fdf48284c671ec961332fa8d19f03a05e46171d76245f26002f06942f3"
+  },
+  {
+    "asset": "high",
+    "entry": "高中",
+    "scene": "层峦书生",
+    "source": "Original generated illustration for this application",
+    "created": "2026-12-21",
+    "original": "high.png",
+    "original_size": [
+      1024,
+      1536
+    ],
+    "original_sha256": "8ec51ee9d87cdcb8e6ab322f899127d2c41cd4df6b796d35929356427647e282",
+    "webp_size": [
+      512,
+      768
+    ],
+    "webp_sha256": "eda401e88fa4abe5c7554df2587ddd1c27d5538a64221004865de61c1ed56d44"
+  },
+  {
+    "asset": "classics",
+    "entry": "课外名篇",
+    "scene": "月下亭台",
+    "source": "Original generated illustration for this application",
+    "created": "2026-12-21",
+    "original": "classics.png",
+    "original_size": [
+      1024,
+      1536
+    ],
+    "original_sha256": "745abefa551897292f686b8d94eba6bff4d1842f4a285a0640c75bbef2d887f8",
+    "webp_size": [
+      512,
+      768
+    ],
+    "webp_sha256": "2e8660bd2767b5e209f1f5ed42141a6dddf8a26188b87c0184e233f40c3e10e8"
+  },
+  {
+    "asset": "chain",
+    "entry": "诗词接龙",
+    "scene": "传笺接龙",
+    "source": "Original generated illustration for this application",
+    "created": "2026-12-21",
+    "original": "chain.png",
+    "original_size": [
+      1024,
+      1536
+    ],
+    "original_sha256": "c327326801e43cd3de9e42c88a15d9df8d9bc5c5b83a8f7ade83167927e157b1",
+    "webp_size": [
+      512,
+      768
+    ],
+    "webp_sha256": "266e27f5e140b70817cb2e59f574812690648ed507c144d8cff5d0978d2c2c45"
+  }
+]

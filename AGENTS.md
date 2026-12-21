@@ -4,7 +4,7 @@
 
 ## 工程与状态管理
 
-- 默认使用 Kotlin、Android View/XML、ViewBinding，以及适合电视列表的 Leanback 和 RecyclerView。根据实际功能组织代码和依赖。
+- 默认使用 Kotlin、Android View/XML、ConstraintLayout、ViewBinding，以及适合电视列表的 Leanback 和 RecyclerView。页面与卡片布局优先使用 ConstraintLayout，根据实际功能组织代码和依赖。
 - 页面状态使用 ViewModel、Kotlin 协程和 StateFlow。界面负责展示与交互，数据读取和业务处理放在相应的数据层；界面按生命周期收集状态。
 - 数据模型、数据访问、页面状态和界面代码保持清晰的职责划分。仅在需要网络访问时引入 OkHttp 等依赖。
 - 需要加载图片时优先使用 Glide，统一管理图片请求；按实际显示尺寸加载，合理使用缓存，处理列表复用、失败和占位状态。

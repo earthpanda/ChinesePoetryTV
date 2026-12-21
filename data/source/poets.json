@@ -1,0 +1,2653 @@
+{
+  "date": "2026-12-21",
+  "target_authors": 26,
+  "target_per_author": 10,
+  "note": "目录引用包括原索引、教材补充候选及本次新增文件；数量为候选，未经逐篇校对。",
+  "poets": [
+    {
+      "author": "李白",
+      "count": 19,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "85bb93eb5baa3849fa99",
+          "title": "静夜思",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 10
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "52d5e1cf423ec0d1b5ae",
+          "title": "望庐山瀑布水二首 二",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 11
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "21dee75a0455ae19f3e2",
+          "title": "赠汪伦",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 12
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "24412e06506cd6d30d10",
+          "title": "黄鹤楼送孟浩然之广陵",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 13
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7395101eb5f32649098b",
+          "title": "早发白帝城",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 14
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "9e4c7a56677cbd259547",
+          "title": "望天门山",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 15
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b20ddf36194f2e654b65",
+          "title": "闻王昌龄左迁龙标遥有此寄",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 56
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "49f35261c8e20ded877b",
+          "title": "行路难三首 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 57
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "c8dd8d6451314bc23248",
+          "title": "蜀道难",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 81
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "2ca834f0893444b41bb2",
+          "title": "梦游天姥吟留别",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 82
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "f0e8388c792e14efe4ee",
+          "title": "将进酒",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 83
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "36f5b8644ed3cf8ade84",
+          "title": "古朗月行",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 97
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "1d25a1ffa8c22d244ebb",
+          "title": "独坐敬亭山",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 106
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "a750a61a1971ab09af51",
+          "title": "峨眉山月歌",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 120
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "8890dd206669482b7d6c",
+          "title": "春夜洛城闻笛",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 124
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "bc3156aeb72e8c73366b",
+          "title": "渡荆门送别",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 129
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "39e780a4a86850a78f4d",
+          "title": "送友人",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 138
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7cd5150f4f751ed69c47",
+          "title": "月下独酌四首 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 150
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "dd976194552368dbf3c7",
+          "title": "夜宿山寺",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 6
+          },
+          "selection_basis": "已有候选"
+        }
+      ]
+    },
+    {
+      "author": "杜甫",
+      "count": 13,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "314cd05c02ca426fa6b8",
+          "title": "绝句四首 三",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 16
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "9303c14f39dc4b0f6cf0",
+          "title": "春夜喜雨",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 17
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "82e103452dde4d6c6ead",
+          "title": "绝句二首 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 18
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "4a92f16bbce32869b712",
+          "title": "江畔独步寻花七绝句 五",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 19
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ec377484c7110cdb3f94",
+          "title": "春望",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 59
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "a608e75286535f59c85f",
+          "title": "茅屋为秋风所破歌",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 60
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "162b3bfaa67e9958570b",
+          "title": "蜀相",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 85
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "c3701d5f8b6d0cccfdcb",
+          "title": "登岳阳楼",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 86
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "df9f4b65201d6d91334f",
+          "title": "闻官军收河南河北",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 110
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6d3a14c91aef841fee9e",
+          "title": "江南逢李龟年",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 121
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "0be4a7d83c304c74ebb2",
+          "title": "石壕吏",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 134
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "f94f05d9b491fbc9dd87",
+          "title": "月夜忆舍弟",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 139
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b38b694bc753027328c6",
+          "title": "望岳",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 4
+          },
+          "selection_basis": "已有候选"
+        }
+      ]
+    },
+    {
+      "author": "苏轼",
+      "count": 11,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "ae4f38afec0df2582f27",
+          "title": "六月二十七日望湖楼醉书五绝  其一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 37
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "bb5a2456bf54974501ba",
+          "title": "惠崇春江晚景二首  其一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 38
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6fe1fdc607fc9e951526",
+          "title": "题西林壁",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 39
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "5953432cfe9755e2e493",
+          "title": "江神子・江城子",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 70
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "df86e56c992da44f04f2",
+          "title": "水调歌头",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 71
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b4b88419ab2d27b2bffd",
+          "title": "赠刘景文",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 103
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6afa54c363e15437a7c7",
+          "title": "浣溪沙",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 117
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "9385f9b8b9c0b035b9cb",
+          "title": "定风波",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 145
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "44392109c7732b205f76",
+          "title": "念奴娇·赤壁怀古",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 5
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "e8f1897d0df80f73c6d4",
+          "title": "卜算子·黄州定慧院寓居作",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 10
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "65ee30337e49937a16cf",
+          "title": "饮湖上初晴后雨",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 11
+          },
+          "selection_basis": "已有候选"
+        }
+      ]
+    },
+    {
+      "author": "王维",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "8fe8c53a31f35834f2ce",
+          "title": "辋川集 鹿柴",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 9
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "306fe612ca162a0262e0",
+          "title": "使至塞上",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 55
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ff0f033f5c48b6f3df6d",
+          "title": "山居秋暝",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 80
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ab7a7e453df64d3da70a",
+          "title": "九月九日忆山东兄弟",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 101
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "49a27bb1f2b050508c44",
+          "title": "鸟鸣涧",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 109
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "eba08fd2dc3c9f1aac2f",
+          "title": "送元二使安西",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 113
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "c9b5d5bcfef1ad7f2e59",
+          "title": "辋川集 竹里馆",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 123
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "60d7859e7a257c8b3518",
+          "title": "相思",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 149
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "148162954512bf350baf",
+          "title": "杂诗三首 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 0
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "0b294db160c6a347abd0",
+          "title": "送别",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 1
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "白居易",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "4b483cee5f8d41f2356b",
+          "title": "赋得古原草送别",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 26
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b8a58ce7f76ae170b297",
+          "title": "池上",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 27
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "1419ca4fafd483e1a509",
+          "title": "钱唐湖春行",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 62
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "274a46af373b0370b0a6",
+          "title": "大林寺桃花",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 102
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "fb59fb28b38e2b5bd905",
+          "title": "卖炭翁",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 135
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "43ace1d90c603bc0abdf",
+          "title": "长恨歌",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 151
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "02a6614055f52c8893e4",
+          "title": "暮江吟",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 2
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "c5794061afe1713411e2",
+          "title": "忆江南",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 14
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "5eb7d643328fa03898e9",
+          "title": "琵琶行并序",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 22
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "8a8f57a4a01830b4344d",
+          "title": "问刘十九",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 2
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "刘禹锡",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "6e0f7e9725ffa3dec8f8",
+          "title": "望洞庭",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 24
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6f3848ab7b6a7806f432",
+          "title": "浪淘沙",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 25
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "db417f910f45356addce",
+          "title": "酬乐天扬州初逢席上见赠",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 61
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "a166fe31b8f5b7218c7c",
+          "title": "浪淘沙九首 七",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 119
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "70bc8e24e3727eb1bdae",
+          "title": "乌衣巷",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 152
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7b8e1155d2ea09cc8f5e",
+          "title": "秋词（其一）",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 2
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ac0f6c9535e4bb4aebbb",
+          "title": "杂曲歌辞 浪淘沙 八",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 3
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "3ad6ca1fecdca9151636",
+          "title": "杂曲歌辞 竹枝 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 4
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "169925f9059a35eecddd",
+          "title": "金陵五题 石头城",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 5
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "f3425c84c459dc1aea7f",
+          "title": "西塞山怀古",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 6
+          },
+          "selection_basis": "代表作首句线索"
+        }
+      ]
+    },
+    {
+      "author": "陆游",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "c4cee10c43ddb7c6efd9",
+          "title": "示儿",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 41
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ad47060202f60ad354f6",
+          "title": "秋夜将晓出篱门迎凉有感二首  其二",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 42
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "8f893907e94e7a8c80ab",
+          "title": "游山西村",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 73
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "fd3bd1a84366d1b07f98",
+          "title": "临安春雨初霁",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 94
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "093ba803c0809ff54840",
+          "title": "钗头凤・撷芳词",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 157
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "8adb184b8b582c4dea0a",
+          "title": "卜算子·咏梅",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 11
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "0ac9822cc286a4beb8de",
+          "title": "十一月四日风雨大作",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 15
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b5ee71d889b8ef2c449f",
+          "title": "书愤",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 38
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "b6f4b3a7b148947f5224",
+          "title": "冬夜读书示子聿八首  其三",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 7
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "684c7287503dd555e6e3",
+          "title": "剑门道中遇微雨",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 8
+          },
+          "selection_basis": "代表作首句线索"
+        }
+      ]
+    },
+    {
+      "author": "杜牧",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "f85aec7c26544ce10b4b",
+          "title": "山行",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 31
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "98613edcaf320a8c45eb",
+          "title": "清明",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 32
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6555213b83499e6c2f2a",
+          "title": "江南春",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 33
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ee0164925c64af1048a1",
+          "title": "赤壁",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 63
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "d85fcee2b67cc37c1e6e",
+          "title": "秋夕",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 153
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "54ce6c115ddf7f0e5c3a",
+          "title": "泊秦淮",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 1
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "25f68edd5b9bdfae2c8e",
+          "title": "将赴吴兴登乐游原一绝",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 9
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "2b14faeebfc17569e2ff",
+          "title": "秋夕",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 10
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "7dace2fa52c48695383d",
+          "title": "赠别二首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 11
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "d22c49a559762481c9ee",
+          "title": "赠别二首 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 12
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "李商隐",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "8a436c3066aa6269d0ed",
+          "title": "夜雨寄北",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 64
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "e1084c3b32031ebc5e3b",
+          "title": "无题",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 65
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "8825feecc0d052c983ab",
+          "title": "锦瑟",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 88
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "3e9b2f0f2ffe7dfc8f8b",
+          "title": "嫦娥",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 104
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "1c95ef21afe7c3f15057",
+          "title": "贾生",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 126
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7c507de2e163739f5cd5",
+          "title": "无题二首 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 154
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "663d1023312bbbe25f64",
+          "title": "乐游原",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 13
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "04236c221253fc7a4b40",
+          "title": "寄令狐郎中",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 14
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "2e4326d49c585404a0a1",
+          "title": "为有",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 15
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "55c8faa64ad201317ed1",
+          "title": "瑶池",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 16
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "辛弃疾",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "596b6dadf2595aab0e65",
+          "title": "南乡子",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 74
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "5a1b7da6cccf223f5f08",
+          "title": "破阵子",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 75
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "17daacdeeeadb484ae95",
+          "title": "西江月·夜行黄沙道中",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 4
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "574f09a598c44e2f74d6",
+          "title": "永遇乐·京口北固亭怀古",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 6
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "e10402629176cbe8d71e",
+          "title": "丑奴儿·书博山道中壁",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 13
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "96ff40ec8b952b3a9daa",
+          "title": "太常引·建康中秋夜为吕叔潜赋",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 17
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "4977246cd50eb45d04ff",
+          "title": "清平乐·村居",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 6
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "b29b9aaf54491ce47aad",
+          "title": "菩萨蛮",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 17
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "5c4b4e927ccdb256ff91",
+          "title": "鹧鸪天",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 18
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "36e7c7d73543393e1954",
+          "title": "青玉案",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 19
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "李清照",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "fafda40d967473f29360",
+          "title": "渔家傲",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 72
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7ce6322d55713e160a60",
+          "title": "声声慢",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 93
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "738cfa55ba66fdc88d8a",
+          "title": "夏日绝句",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 105
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b7d78ed5f4b66844a487",
+          "title": "如梦令",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 133
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "5e3057d5f7ec5fecb280",
+          "title": "一剪梅",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 158
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "74f93b2908f392d4d038",
+          "title": "如梦令",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 20
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "2fadf5430bdda594a758",
+          "title": "清平乐",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 21
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "fd376d06f9c3cf1bc56d",
+          "title": "武陵春",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 22
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "83aa86be0f3cf3954578",
+          "title": "醉花阴",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 23
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "2901c8ff31d12ccd43d9",
+          "title": "凤凰台上忆吹箫",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 24
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "王安石",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "892f5bbc022cd1c2b908",
+          "title": "元日",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 35
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "d3280aee01f86ecb0f50",
+          "title": "泊船瓜洲",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 36
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "d65d0f92fc35bb6bc41b",
+          "title": "登飞来峰",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 69
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "91ff5b0ff8a34d89a8e7",
+          "title": "梅花",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 7
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "4940aaff76cc2934a47d",
+          "title": "书湖阴先生壁",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 12
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "3d8c4e7acf773736a053",
+          "title": "桂枝香·金陵怀古",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 28
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "7fcb5e8be69869cfa94d",
+          "title": "答司马谏议书",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 32
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "a43e990563b091f7585d",
+          "title": "北陂杏花",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 25
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "1a2ba78e7cc41a8654ac",
+          "title": "清平乐",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 26
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "21395dfcc8a487f1265b",
+          "title": "千秋岁引",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 27
+          },
+          "selection_basis": "代表作首句线索"
+        }
+      ]
+    },
+    {
+      "author": "韩愈",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "32eace0fe709cc14245e",
+          "title": "早春",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 23
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "d0e398ca8ef2eee4ba63",
+          "title": "晚春",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 125
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "67ab03c1277506fce863",
+          "title": "左迁至蓝关示侄孙湘",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 141
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "1e45bdac6a5a10e3a74e",
+          "title": "山石",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 28
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "b0970fd9470ed52f5fe1",
+          "title": "八月十五夜赠张功曹",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 29
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "014bf3d92442020c3b21",
+          "title": "谒衡岳庙遂宿岳寺题门楼",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 30
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "304a06643a660561df6a",
+          "title": "石鼓歌",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 31
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "1d01b32ee79c03e00a12",
+          "title": "条山苍",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 32
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "ebab30287f7b7bfff24e",
+          "title": "奉和虢州刘给事使君三堂新题二十一咏 北楼",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 33
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "e0cd6ac01b6c40405591",
+          "title": "奉和虢州刘给事使君三堂新题二十一咏 北湖",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 34
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "杨万里",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "1c97e9e09539c06814c2",
+          "title": "小池",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 45
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6be15990c8be232ea50b",
+          "title": "晓出浄慈送林子方二首  其二",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 46
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "5bf10089ea33bcbb8978",
+          "title": "插秧歌",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 147
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "361d1e2ab3f2d011dce0",
+          "title": "宿新市徐公店",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 5
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6417b7fac0833b37b192",
+          "title": "稚子弄冰",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 9
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "3b8311ba2ac96c457953",
+          "title": "过松源晨炊漆公店（其五）",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 21
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "cea9e78dbbb36bed4a03",
+          "title": "赵平甫幽居八操 筠居操",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 35
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "44087875c408ffaad2e1",
+          "title": "赵平甫幽居八操 龟潭操",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 36
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "3967cc32ce860c5b979f",
+          "title": "七月二十三日题李亨之墨梅",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 37
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "9a38c8b6d3bbd13a9da2",
+          "title": "七月十四日雨后毗陵郡圃荷桥上纳凉",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 38
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "王昌龄",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "ed77c433ceafda73e957",
+          "title": "横吹曲辞 出塞 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 8
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "e25fc3667241ff912834",
+          "title": "相和歌辞 采莲曲三首 二",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 100
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "2393eb61ff15b73d7282",
+          "title": "从军行",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 1
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "1f3f5c836c008b9f5795",
+          "title": "芙蓉楼送辛渐",
+          "original_ref": {
+            "file": "诗词原文_教学选集候选.json",
+            "record_index": 8
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "96f1462727066d558913",
+          "title": "春宫曲",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 39
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "81db2fc14269c0b38e7d",
+          "title": "相和歌辞 长信怨 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 40
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "c14c0cdb61984eb43214",
+          "title": "芙蓉楼送辛渐二首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 41
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "9bb58604b2f0928bdc6f",
+          "title": "闺怨",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 42
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "84da240132f9c0b427fb",
+          "title": "塞下曲四首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 43
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "888ee82e4cc220d29c4c",
+          "title": "塞下曲四首 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 44
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "陶渊明",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "660f5d6484c9181340fa",
+          "title": "饮酒（其五）",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 8
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "efa83f2cf195ef10637b",
+          "title": "归园田居（其一）",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 25
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "5d0809ecc6598d5083ff",
+          "title": "归园田居（其三）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 45
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "993a3fcc983fa7e7de7b",
+          "title": "读山海经（其十）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 46
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "e0b4b9c64ebd2b71113c",
+          "title": "饮酒（其七）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 47
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "cc70c9d3f8f234008129",
+          "title": "杂诗（其一）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 48
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "4728fa7627f0a779bb56",
+          "title": "读山海经（其一）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 49
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "c5a0521ca9b05f93969b",
+          "title": "归园田居（其五）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 50
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "59d6b89fdddfd5eda0a9",
+          "title": "归园田居（其二）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 51
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "88cc272992f7ea83e975",
+          "title": "移居（其一）",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 52
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "岑参",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "37bde3373bc7b00a8430",
+          "title": "行军九日思长安故园",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 122
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "907852c0dc405009d864",
+          "title": "逢入京使",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 2
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "f860255d076c4cc2e020",
+          "title": "白雪歌送武判官归京",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 20
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "697021cd43180fb85199",
+          "title": "寄左省杜拾遗",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 53
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "a547c57ddb7c1716ae58",
+          "title": "奉和中书舍人贾至早朝大明宫",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 54
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "13e50b050488383abd13",
+          "title": "与高适薛据慈恩寺浮图",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 55
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "68e2df9e046cadfb4490",
+          "title": "走马川行奉送出师西征",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 56
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "a81e55239d61e469fc5d",
+          "title": "轮台歌奉送封大夫出师西征",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 57
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "a3a749854daa9d086704",
+          "title": "叹白发",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 58
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "e40cdb76534cd44563e4",
+          "title": "失题",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 59
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "李贺",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "4a6bef30b312af1cf9dd",
+          "title": "李凭箜篌引",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 87
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "6de331ba998ad08a9fc4",
+          "title": "马诗",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 115
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "88c122ef34867fa008bd",
+          "title": "雁门太守行",
+          "original_ref": {
+            "file": "诗词原文_诗意一刻候选.json",
+            "record_index": 3
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "231d9bb8153083d2d0b5",
+          "title": "南园十三首 五",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 60
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "5ada35274563d948f10a",
+          "title": "天上谣",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 61
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "eb980c3a504747e1ab31",
+          "title": "赠陈商",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 62
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "47ec3536da25be59c529",
+          "title": "京城",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 63
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "a9f8381164b9bf0c84a2",
+          "title": "代崔家送客",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 64
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "69eba92d7241abe811b8",
+          "title": "塘上行",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 65
+          },
+          "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "b273792ba040e94339f6",
+          "title": "将发",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 66
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "孟浩然",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "8d6101a18cc9fcbb74b9",
+          "title": "春晓",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 6
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "9074561980a762700226",
+          "title": "宿建德江",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 111
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "e5499d0195e5b91ed420",
+          "title": "过故人庄",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 11
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "ef857f7ba4bf415c63ff",
+          "title": "与诸子登岘山",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 67
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "9d3bb007fad190520316",
+          "title": "宿业师山房期丁大不至",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 68
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "7439d8c23604cea1252d",
+          "title": "宿桐庐江寄广陵旧游",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 69
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "12ba1df4b36f1709b1d1",
+          "title": "岁暮归南山",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 70
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "bc9fcbb3ad9718ca8242",
+          "title": "岁除夜有怀",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 71
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "5b6df00786bb803bd382",
+          "title": "早寒江上有怀",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 72
+          },
+          "selection_basis": "既有选集候选"
+        },
+        {
+          "work_id": "95f50579decd4cf2c332",
+          "title": "望洞庭湖赠张丞相",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 73
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "李煜",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "61d8a87cc0cec629e0da",
+          "title": "相见欢·无言独上西楼",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 66
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "2359efe77451b66c2623",
+          "title": "虞美人·春花秋月何时了",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 89
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "b26976b56f39b37f0666",
+          "title": "望江南·多少恨",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 74
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "995f62a4dfacf94e54df",
+          "title": "相见欢·林花谢了春红",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 75
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "bf66b382ce89589cb993",
+          "title": "长相思·一重山",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 76
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "cde0f5b78b37a0b1d1ec",
+          "title": "清平乐·别来春半",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 77
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "64c4285d4e2277e29ab1",
+          "title": "乌夜啼·昨夜风兼雨",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 78
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "7fb138165144c1de81fd",
+          "title": "浪淘沙令·帘外雨潺潺",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 79
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "473bd3da275cb65e8ad3",
+          "title": "虞美人·风回小院庭芜绿",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 80
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "af6891312d8ab0ab250f",
+          "title": "破阵子·四十年来家国",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 81
+          },
+          "selection_basis": "代表作首句线索"
+        }
+      ]
+    },
+    {
+      "author": "柳永",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "df9a98de6db14818935a",
+          "title": "望海潮",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 90
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "908a4ad0d85ac2a0ab1d",
+          "title": "雨霖铃",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 156
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "7ed5fda5c6c5d298b70d",
+          "title": "少年游",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 82
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "dfd3cd19ac7652b77252",
+          "title": "凤栖梧・蝶恋花",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 83
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "0ae162601bc937915f74",
+          "title": "鹤冲天",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 84
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "a688ffe6e3c1ecdf3034",
+          "title": "八声甘州",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 85
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "1a429e343e8a938d5494",
+          "title": "定风波",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 86
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "d2d0f7cece0840d8a3a1",
+          "title": "玉蝴蝶",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 87
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "3715cba411787dad0540",
+          "title": "夜半乐",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 88
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "02c3cf3bc436a1256c7a",
+          "title": "采莲令",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 89
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "王勃",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "b25b60f97defada406b8",
+          "title": "杜少府之任蜀州",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 53
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "61f3fa2cc9998b880161",
+          "title": "山中",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 90
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "f07b6190b186b3eff8ad",
+          "title": "江亭夜月送别二首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 91
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "a1806bf67ac2b75abc88",
+          "title": "羁春",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 92
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "5496bba7730536af348d",
+          "title": "秋江送别二首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 93
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "0f36985660f72ef827fa",
+          "title": "蜀中九日",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 94
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "4b471e4899fe3b061b70",
+          "title": "杂曲",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 95
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "829983deb436ddb33f6c",
+          "title": "别薛华",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 96
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "476cf65580bf324f651a",
+          "title": "滕王阁",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 97
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "bee6c2dd25296912af58",
+          "title": "临江二首 一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 98
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "贺知章",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "01ad5c6a9e525392122f",
+          "title": "咏柳",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 2
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "989afc65ad0c25ab2c90",
+          "title": "回乡偶书二首 一",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 3
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "8766accea89d59b27f31",
+          "title": "题袁氏别业",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 99
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "229fed02d0a64819d81f",
+          "title": "回乡偶书二首 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 100
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "c66e0232c42d8f868bfa",
+          "title": "相和歌辞 采莲曲",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 101
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "6ea7d0b2c5d68d13ac8a",
+          "title": "放达诗",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 102
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "cf79b27655453ac027a4",
+          "title": "唐禅社首乐章 顺和",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 103
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "8cf23af5913220ec8dfa",
+          "title": "送人之军",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 104
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "933014ceb0dd3778c624",
+          "title": "奉和御制春台望",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 105
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "d58eb5cfb258330c8b20",
+          "title": "答朝士",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 106
+          },
+          "selection_basis": "本地诗库补充候选"
+        }
+      ]
+    },
+    {
+      "author": "王之涣",
+      "count": 6,
+      "target": 10,
+      "status": "local_candidates_below_target",
+      "works": [
+        {
+          "work_id": "a7f135530ec93f5d9e8e",
+          "title": "凉州词",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 4
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ba5b239194e7a1e50725",
+          "title": "登鹳雀楼",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 5
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "26f2e906ab8adc84a08d",
+          "title": "送别",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 107
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "fae26caa09d090ba1b2b",
+          "title": "九日送别",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 108
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "d761fe7d40cabbf472c0",
+          "title": "凉州词二首” 二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 109
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "4ad54e7bc871b130bb2f",
+          "title": "宴词",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 110
+          },
+          "selection_basis": "代表作首句线索"
+        }
+      ]
+    },
+    {
+      "author": "曹操",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "165408809fa5c0a44b67",
+          "title": "观沧海",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 52
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "ee7cf72e54d3fe311013",
+          "title": "龟虽寿",
+          "original_ref": {
+            "file": "学段精选_原文候选.json",
+            "record_index": 130
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "817df832f0b73ba882b4",
+          "title": "短歌行",
+          "original_ref": {
+            "file": "教材补充原文_候选.json",
+            "record_index": 24
+          },
+          "selection_basis": "教材补充原文候选"
+        },
+        {
+          "work_id": "779178a1d3799157c407",
+          "title": "步出夏门行 土不同",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 111
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "94391a2cefad9d571f07",
+          "title": "蒿里行",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 112
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "4aae14154c23075fe0d3",
+          "title": "苦寒行",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 113
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "627a8cf2c23b38043fbd",
+          "title": "度关山",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 114
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "8b21728631c2399164c0",
+          "title": "气出唱 其二",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 115
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "73a6833068e48326a563",
+          "title": "秋胡行 其一",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 116
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "0460133e0417595ea157",
+          "title": "谣俗词",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 117
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    },
+    {
+      "author": "纳兰性德",
+      "count": 10,
+      "target": 10,
+      "status": "candidate_target_met",
+      "works": [
+        {
+          "work_id": "74337e0a562c23899cb9",
+          "title": "浣溪沙",
+          "original_ref": {
+            "file": "初中诗词原文_CC-BY-SA候选.json",
+            "record_index": 18
+          },
+          "selection_basis": "已有候选"
+        },
+        {
+          "work_id": "3f8e00add68056801906",
+          "title": "赤枣子·风淅淅",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 118
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "079951ce7d260985dfb9",
+          "title": "长相思·山一程",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 119
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "b10c815741188da52c06",
+          "title": "浣溪沙·残雪凝辉冷画屏",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 120
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "9a9146c70cca040a469b",
+          "title": "浣溪沙·谁念西风独自凉",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 121
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "9e00ef535329a8fc6645",
+          "title": "采桑子·明月多情应笑我",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 122
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "d3f7aa6e314e46bed2b6",
+          "title": "画堂春·一生一代一双人",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 123
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "003d4be61831b654b483",
+          "title": "木兰花令·拟古决绝词",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 124
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "fe98019ae075abc1c944",
+          "title": "蝶恋花·辛苦最怜天上月",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 125
+          },
+          "selection_basis": "代表作首句线索"
+        },
+        {
+          "work_id": "69e398882c4f98374f18",
+          "title": "望江南·咏弦月",
+          "original_ref": {
+            "file": "诗人名篇_原文候选.json",
+            "record_index": 126
+          },
+          "selection_basis": "既有选集候选"
+        }
+      ]
+    }
+  ],
+  "explicit_classics": [
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "title": "春江花月夜",
+      "author_or_source": "张若虚",
+      "stages": [
+        "高中"
+      ],
+      "famous_supplement_only": false,
+      "original_ref": {
+        "file": "学段精选_原文候选.json",
+        "record_index": 79
+      },
+      "review_status": "pending"
+    }
+  ]
+}

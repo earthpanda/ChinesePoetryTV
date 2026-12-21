@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-21",
+  "conversion": "OpenCC t2s",
+  "tool_version": "opencc-python-reimplemented 0.1.7",
+  "works": 442,
+  "changed_works": 59,
+  "changed_work_ids": [
+    "01ad5c6a9e525392122f",
+    "f85aec7c26544ce10b4b",
+    "b25b60f97defada406b8",
+    "a608e75286535f59c85f",
+    "e1084c3b32031ebc5e3b",
+    "d65d0f92fc35bb6bc41b",
+    "6248eabdee24a62595cf",
+    "1cdf12bd9b7737be1934",
+    "ff0f033f5c48b6f3df6d",
+    "c8dd8d6451314bc23248",
+    "2ca834f0893444b41bb2",
+    "f0e8388c792e14efe4ee",
+    "dbaf6ba114dbf0ccbbbe",
+    "4a6bef30b312af1cf9dd",
+    "df9a98de6db14818935a",
+    "683cc2348ee0fc039873",
+    "ab7a7e453df64d3da70a",
+    "738cfa55ba66fdc88d8a",
+    "1d25a1ffa8c22d244ebb",
+    "0be4a7d83c304c74ebb2",
+    "39e780a4a86850a78f4d",
+    "48760d7d16ad5fa56610",
+    "67ab03c1277506fce863",
+    "7cd5150f4f751ed69c47",
+    "43ace1d90c603bc0abdf",
+    "7c507de2e163739f5cd5",
+    "32529c3385ee20cbe1e2",
+    "77b2d04ed23716bebb4b",
+    "65ee30337e49937a16cf",
+    "6c718cb4a3c89c462c64",
+    "f3da746cf743efa96d15",
+    "bf1281734249bb51eb08",
+    "2716985cb5be496b0b9a",
+    "07eceea61901716d4590",
+    "a884eef7c01d3a871237",
+    "6861e5c4ebd96cafd845",
+    "f3425c84c459dc1aea7f",
+    "2e4326d49c585404a0a1",
+    "1e45bdac6a5a10e3a74e",
+    "b0970fd9470ed52f5fe1",
+    "014bf3d92442020c3b21",
+    "304a06643a660561df6a",
+    "9a38c8b6d3bbd13a9da2",
+    "a547c57ddb7c1716ae58",
+    "eb980c3a504747e1ab31",
+    "b273792ba040e94339f6",
+    "9d3bb007fad190520316",
+    "bc9fcbb3ad9718ca8242",
+    "1a429e343e8a938d5494",
+    "f07b6190b186b3eff8ad",
+    "8766accea89d59b27f31",
+    "933014ceb0dd3778c624",
+    "d58eb5cfb258330c8b20",
+    "26f2e906ab8adc84a08d",
+    "94391a2cefad9d571f07",
+    "627a8cf2c23b38043fbd",
+    "337eab0951d18746373b",
+    "817df832f0b73ba882b4",
+    "73c2eff18286a7ee5feb"
+  ],
+  "changed_fields": 106,
+  "files": {
+    "catalog.json": 100,
+    "poets.json": 3,
+    "provenance.json": 3
+  },
+  "work_ids_preserved": true,
+  "source_references_preserved": true,
+  "examples": [
+    {
+      "path": "catalog.json/works/2/paragraphs/0",
+      "before": "碧玉妆成一树高，万条垂下绿丝縧。",
+      "after": "碧玉妆成一树高，万条垂下绿丝绦。"
+    },
+    {
+      "path": "catalog.json/works/31/paragraphs/1",
+      "before": "停车坐爱枫林晚，霜叶红於二月花。",
+      "after": "停车坐爱枫林晚，霜叶红于二月花。"
+    },
+    {
+      "path": "catalog.json/works/53/paragraphs/3",
+      "before": "无爲在岐路，儿女共沾巾。",
+      "after": "无为在岐路，儿女共沾巾。"
+    },
+    {
+      "path": "catalog.json/works/60/title",
+      "before": "茅屋爲秋风所破歌",
+      "after": "茅屋为秋风所破歌"
+    },
+    {
+      "path": "catalog.json/works/60/paragraphs/2",
+      "before": "下者飘转沈塘坳，南邨羣童欺我老无力。",
+      "after": "下者飘转沈塘坳，南邨群童欺我老无力。"
+    },
+    {
+      "path": "catalog.json/works/60/paragraphs/3",
+      "before": "忍能对面爲盗贼，公然抱茅入竹去。",
+      "after": "忍能对面为盗贼，公然抱茅入竹去。"
+    },
+    {
+      "path": "catalog.json/works/60/paragraphs/7",
+      "before": "牀牀屋漏无乾处，雨脚如麻未断绝。",
+      "after": "床床屋漏无干处，雨脚如麻未断绝。"
+    },
+    {
+      "path": "catalog.json/works/65/paragraphs/1",
+      "before": "春蚕到死丝方尽，蜡炬成灰泪始乾。",
+      "after": "春蚕到死丝方尽，蜡炬成灰泪始干。"
+    },
+    {
+      "path": "catalog.json/works/65/paragraphs/3",
+      "before": "蓬山此去无多路，青鸟殷勤爲探看。",
+      "after": "蓬山此去无多路，青鸟殷勤为探看。"
+    },
+    {
+      "path": "catalog.json/works/69/paragraphs/0",
+      "before": "飞来山上千寻塔，闻说鷄鸣见日昇。",
+      "after": "飞来山上千寻塔，闻说鸡鸣见日升。"
+    },
+    {
+      "path": "catalog.json/works/78/paragraphs/36",
+      "before": "矫菌桂以纫蕙兮，索胡绳之纚纚。",
+      "after": "矫菌桂以纫蕙兮，索胡绳之𫄥𫄥。"
+    },
+    {
+      "path": "catalog.json/works/78/paragraphs/41",
+      "before": "既替余以蕙纕兮，又申之以揽茝。",
+      "after": "既替余以蕙𬙋兮，又申之以揽茝。"
+    }
+  ]
+}

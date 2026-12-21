@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">诗词 TV</string>
+    <string name="learning">学习</string>
+    <string name="poets">作者</string>
+    <string name="themes">主题</string>
+    <string name="loading">正在加载…</string>
+    <string name="retry">重新加载</string>
+    <string name="load_error">内容加载失败，请重试</string>
+    <string name="empty">暂无内容</string>
+    <string name="count_works">%1$d 篇</string>
+    <string name="unknown_author">作者待核</string>
+    <string name="back">返回</string>
+    <string name="controls">方向键选择 · 确定打开 · 返回上一级</string>
+    <string name="flying">飞花令</string>
+    <string name="chain">诗词接龙</string>
+    <string name="count_questions">%1$d 题</string>
+    <string name="next_question">下一题</string>
+    <string name="correct_answer">答对了\n%1$s</string>
+    <string name="wrong_answer">这次选错了，正确诗句是：\n%1$s</string>
+    <string name="score">已答 %1$d 题 · 答对 %2$d 题</string>
+    <string name="practice_hint">选择诗句后查看答案与出处，按返回退出练习</string>
+</resources>

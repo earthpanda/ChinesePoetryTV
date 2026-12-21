@@ -1,0 +1,5 @@
+<resources>
+    <string name="favorite_added">已收藏</string>
+    <string name="favorite_removed">已取消收藏</string>
+    <string name="history_save_error">阅读记录保存失败，请重试</string>
+</resources>

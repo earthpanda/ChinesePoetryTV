@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="music_credits_title">音乐来源与许可</string>
+    <string name="music_credits_text">背景音乐：Childhood\n作者：Scott Buckley\n来源：https://www.scottbuckley.com.au/library/childhood/\n许可：Creative Commons Attribution 4.0 International（CC BY 4.0）\nhttps://creativecommons.org/licenses/by/4.0/\n\nChildhood by Scott Buckley — released under CC-BY 4.0. www.scottbuckley.com.au\n\n适配：转为单声道 Ogg Vorbis，调整响度、淡入淡出并循环播放。\n答对、答错音效由本应用合成制作。</string>
+</resources>

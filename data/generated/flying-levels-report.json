@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "dataset_sha256": "8dcfe22332b1bc974cab9a9da0b39cc22c0c1404a59d57aa1fd8489ff1604715",
+  "categories": [
+    {
+      "id": "flying:花",
+      "name": "花",
+      "file": "u82b1.json",
+      "count": 60,
+      "displayOrder": 0,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:月",
+      "name": "月",
+      "file": "u6708.json",
+      "count": 60,
+      "displayOrder": 1,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:春",
+      "name": "春",
+      "file": "u6625.json",
+      "count": 60,
+      "displayOrder": 2,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:山",
+      "name": "山",
+      "file": "u5c71.json",
+      "count": 60,
+      "displayOrder": 3,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:水",
+      "name": "水",
+      "file": "u6c34.json",
+      "count": 60,
+      "displayOrder": 4,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:风",
+      "name": "风",
+      "file": "u98ce.json",
+      "count": 60,
+      "displayOrder": 5,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:雨",
+      "name": "雨",
+      "file": "u96e8.json",
+      "count": 44,
+      "displayOrder": 6,
+      "difficulties": [
+        15,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "flying:雪",
+      "name": "雪",
+      "file": "u96ea.json",
+      "count": 28,
+      "displayOrder": 7,
+      "difficulties": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "flying:酒",
+      "name": "酒",
+      "file": "u9152.json",
+      "count": 30,
+      "displayOrder": 8,
+      "difficulties": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "flying:云",
+      "name": "云",
+      "file": "u4e91.json",
+      "count": 59,
+      "displayOrder": 9,
+      "difficulties": [
+        20,
+        20,
+        19
+      ]
+    },
+    {
+      "id": "flying:江",
+      "name": "江",
+      "file": "u6c5f.json",
+      "count": 56,
+      "displayOrder": 10,
+      "difficulties": [
+        19,
+        19,
+        18
+      ]
+    },
+    {
+      "id": "flying:秋",
+      "name": "秋",
+      "file": "u79cb.json",
+      "count": 48,
+      "displayOrder": 11,
+      "difficulties": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "flying:日",
+      "name": "日",
+      "file": "u65e5.json",
+      "count": 60,
+      "displayOrder": 12,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:星",
+      "name": "星",
+      "file": "u661f.json",
+      "count": 12,
+      "displayOrder": 13,
+      "difficulties": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "flying:天",
+      "name": "天",
+      "file": "u5929.json",
+      "count": 60,
+      "displayOrder": 14,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:夜",
+      "name": "夜",
+      "file": "u591c.json",
+      "count": 60,
+      "displayOrder": 15,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:河",
+      "name": "河",
+      "file": "u6cb3.json",
+      "count": 27,
+      "displayOrder": 16,
+      "difficulties": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "flying:湖",
+      "name": "湖",
+      "file": "u6e56.json",
+      "count": 13,
+      "displayOrder": 17,
+      "difficulties": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "flying:海",
+      "name": "海",
+      "file": "u6d77.json",
+      "count": 28,
+      "displayOrder": 18,
+      "difficulties": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "flying:泉",
+      "name": "泉",
+      "file": "u6cc9.json",
+      "count": 11,
+      "displayOrder": 19,
+      "difficulties": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "flying:川",
+      "name": "川",
+      "file": "u5ddd.json",
+      "count": 7,
+      "displayOrder": 20,
+      "difficulties": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:松",
+      "name": "松",
+      "file": "u677e.json",
+      "count": 13,
+      "displayOrder": 21,
+      "difficulties": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "flying:竹",
+      "name": "竹",
+      "file": "u7af9.json",
+      "count": 10,
+      "displayOrder": 22,
+      "difficulties": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "flying:梅",
+      "name": "梅",
+      "file": "u6885.json",
+      "count": 7,
+      "displayOrder": 23,
+      "difficulties": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:兰",
+      "name": "兰",
+      "file": "u5170.json",
+      "count": 8,
+      "displayOrder": 24,
+      "difficulties": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "flying:菊",
+      "name": "菊",
+      "file": "u83ca.json",
+      "count": 6,
+      "displayOrder": 25,
+      "difficulties": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:柳",
+      "name": "柳",
+      "file": "u67f3.json",
+      "count": 18,
+      "displayOrder": 26,
+      "difficulties": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "flying:荷",
+      "name": "荷",
+      "file": "u8377.json",
+      "count": 7,
+      "displayOrder": 27,
+      "difficulties": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:桃",
+      "name": "桃",
+      "file": "u6843.json",
+      "count": 9,
+      "displayOrder": 28,
+      "difficulties": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "flying:草",
+      "name": "草",
+      "file": "u8349.json",
+      "count": 35,
+      "displayOrder": 29,
+      "difficulties": [
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "flying:叶",
+      "name": "叶",
+      "file": "u53f6.json",
+      "count": 18,
+      "displayOrder": 30,
+      "difficulties": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "flying:鸟",
+      "name": "鸟",
+      "file": "u9e1f.json",
+      "count": 20,
+      "displayOrder": 31,
+      "difficulties": [
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "flying:鱼",
+      "name": "鱼",
+      "file": "u9c7c.json",
+      "count": 8,
+      "displayOrder": 32,
+      "difficulties": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "flying:雁",
+      "name": "雁",
+      "file": "u96c1.json",
+      "count": 9,
+      "displayOrder": 33,
+      "difficulties": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "flying:燕",
+      "name": "燕",
+      "file": "u71d5.json",
+      "count": 8,
+      "displayOrder": 34,
+      "difficulties": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "flying:舟",
+      "name": "舟",
+      "file": "u821f.json",
+      "count": 17,
+      "displayOrder": 35,
+      "difficulties": [
+        6,
+        6,
+        5
+      ]
+    },
+    {
+      "id": "flying:帆",
+      "name": "帆",
+      "file": "u5e06.json",
+      "count": 6,
+      "displayOrder": 36,
+      "difficulties": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:桥",
+      "name": "桥",
+      "file": "u6865.json",
+      "count": 6,
+      "displayOrder": 37,
+      "difficulties": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "flying:楼",
+      "name": "楼",
+      "file": "u697c.json",
+      "count": 24,
+      "displayOrder": 38,
+      "difficulties": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "flying:城",
+      "name": "城",
+      "file": "u57ce.json",
+      "count": 36,
+      "displayOrder": 39,
+      "difficulties": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "flying:关",
+      "name": "关",
+      "file": "u5173.json",
+      "count": 20,
+      "displayOrder": 40,
+      "difficulties": [
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "flying:乡",
+      "name": "乡",
+      "file": "u4e61.json",
+      "count": 21,
+      "displayOrder": 41,
+      "difficulties": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "flying:家",
+      "name": "家",
+      "file": "u5bb6.json",
+      "count": 36,
+      "displayOrder": 42,
+      "difficulties": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "flying:人",
+      "name": "人",
+      "file": "u4eba.json",
+      "count": 60,
+      "displayOrder": 43,
+      "difficulties": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "flying:梦",
+      "name": "梦",
+      "file": "u68a6.json",
+      "count": 16,
+      "displayOrder": 44,
+      "difficulties": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "id": "flying:情",
+      "name": "情",
+      "file": "u60c5.json",
+      "count": 21,
+      "displayOrder": 45,
+      "difficulties": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "flying:思",
+      "name": "思",
+      "file": "u601d.json",
+      "count": 17,
+      "displayOrder": 46,
+      "difficulties": [
+        6,
+        6,
+        5
+      ]
+    },
+    {
+      "id": "flying:愁",
+      "name": "愁",
+      "file": "u6101.json",
+      "count": 20,
+      "displayOrder": 47,
+      "difficulties": [
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "flying:心",
+      "name": "心",
+      "file": "u5fc3.json",
+      "count": 35,
+      "displayOrder": 48,
+      "difficulties": [
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "flying:归",
+      "name": "归",
+      "file": "u5f52.json",
+      "count": 38,
+      "displayOrder": 49,
+      "difficulties": [
+        13,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "flying:别",
+      "name": "别",
+      "file": "u522b.json",
+      "count": 22,
+      "displayOrder": 50,
+      "difficulties": [
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "flying:剑",
+      "name": "剑",
+      "file": "u5251.json",
+      "count": 9,
+      "displayOrder": 51,
+      "difficulties": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "flying:霜",
+      "name": "霜",
+      "file": "u971c.json",
+      "count": 11,
+      "displayOrder": 52,
+      "difficulties": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "flying:露",
+      "name": "露",
+      "file": "u9732.json",
+      "count": 12,
+      "displayOrder": 53,
+      "difficulties": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "flying:烟",
+      "name": "烟",
+      "file": "u70df.json",
+      "count": 26,
+      "displayOrder": 54,
+      "difficulties": [
+        9,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "flying:沙",
+      "name": "沙",
+      "file": "u6c99.json",
+      "count": 18,
+      "displayOrder": 55,
+      "difficulties": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "flying:石",
+      "name": "石",
+      "file": "u77f3.json",
+      "count": 18,
+      "displayOrder": 56,
+      "difficulties": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "flying:路",
+      "name": "路",
+      "file": "u8def.json",
+      "count": 27,
+      "displayOrder": 57,
+      "difficulties": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "flying:书",
+      "name": "书",
+      "file": "u4e66.json",
+      "count": 14,
+      "displayOrder": 58,
+      "difficulties": [
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "flying:灯",
+      "name": "灯",
+      "file": "u706f.json",
+      "count": 7,
+      "displayOrder": 59,
+      "difficulties": [
+        3,
+        2,
+        2
+      ]
+    }
+  ],
+  "total_levels": 1616,
+  "checks": [
+    "complete_source_couplets",
+    "unique_couplets_per_character",
+    "both_lines_have_blanks",
+    "source_contains_keyword",
+    "bank_exactly_matches_blanks",
+    "ascending_difficulty"
+  ]
+}

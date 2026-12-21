@@ -1,0 +1,8 @@
+<resources>
+    <string name="round_progress">%1$d / %2$d</string>
+    <string name="practice_number">第 %1$d 题</string>
+    <string name="round_finished">本轮已完成</string>
+    <string name="round_result">答对 %1$d / %2$d 题\n正确率 %3$d%%</string>
+    <string name="restart_round">再来 20 题</string>
+    <string name="wrong_auto_next">即将进入下一题</string>
+</resources>

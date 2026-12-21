@@ -1,0 +1,1552 @@
+{
+  "scope": "all_work_attributions",
+  "author_entries": 138,
+  "authors": [
+    {
+      "id": "poet:b23f840ff52e0123",
+      "name": "李白",
+      "source_attribution": "李白",
+      "count": 19,
+      "work_ids": [
+        "85bb93eb5baa3849fa99",
+        "52d5e1cf423ec0d1b5ae",
+        "21dee75a0455ae19f3e2",
+        "24412e06506cd6d30d10",
+        "7395101eb5f32649098b",
+        "9e4c7a56677cbd259547",
+        "b20ddf36194f2e654b65",
+        "49f35261c8e20ded877b",
+        "c8dd8d6451314bc23248",
+        "2ca834f0893444b41bb2",
+        "f0e8388c792e14efe4ee",
+        "36f5b8644ed3cf8ade84",
+        "1d25a1ffa8c22d244ebb",
+        "a750a61a1971ab09af51",
+        "8890dd206669482b7d6c",
+        "bc3156aeb72e8c73366b",
+        "39e780a4a86850a78f4d",
+        "7cd5150f4f751ed69c47",
+        "dd976194552368dbf3c7"
+      ]
+    },
+    {
+      "id": "poet:d1a76721cd00052c",
+      "name": "杜甫",
+      "source_attribution": "杜甫",
+      "count": 15,
+      "work_ids": [
+        "314cd05c02ca426fa6b8",
+        "9303c14f39dc4b0f6cf0",
+        "82e103452dde4d6c6ead",
+        "4a92f16bbce32869b712",
+        "ec377484c7110cdb3f94",
+        "a608e75286535f59c85f",
+        "162b3bfaa67e9958570b",
+        "c3701d5f8b6d0cccfdcb",
+        "df9f4b65201d6d91334f",
+        "6d3a14c91aef841fee9e",
+        "0be4a7d83c304c74ebb2",
+        "f94f05d9b491fbc9dd87",
+        "b38b694bc753027328c6",
+        "fb462540af878efdc32d",
+        "d0a9a9c111947337078a"
+      ]
+    },
+    {
+      "id": "poet:a4d62b5b5b926c06",
+      "name": "苏轼",
+      "source_attribution": "苏轼",
+      "count": 15,
+      "work_ids": [
+        "ae4f38afec0df2582f27",
+        "bb5a2456bf54974501ba",
+        "6fe1fdc607fc9e951526",
+        "5953432cfe9755e2e493",
+        "df86e56c992da44f04f2",
+        "b4b88419ab2d27b2bffd",
+        "6afa54c363e15437a7c7",
+        "9385f9b8b9c0b035b9cb",
+        "c711405b155059c6e464",
+        "3fae874587a400a0c565",
+        "44392109c7732b205f76",
+        "e8f1897d0df80f73c6d4",
+        "65ee30337e49937a16cf",
+        "230e0236db38d890a749",
+        "5f33b7c70edade993446"
+      ]
+    },
+    {
+      "id": "poet:3dc14978a158152d",
+      "name": "王维",
+      "source_attribution": "王维",
+      "count": 10,
+      "work_ids": [
+        "8fe8c53a31f35834f2ce",
+        "306fe612ca162a0262e0",
+        "ff0f033f5c48b6f3df6d",
+        "ab7a7e453df64d3da70a",
+        "49a27bb1f2b050508c44",
+        "eba08fd2dc3c9f1aac2f",
+        "c9b5d5bcfef1ad7f2e59",
+        "60d7859e7a257c8b3518",
+        "148162954512bf350baf",
+        "0b294db160c6a347abd0"
+      ]
+    },
+    {
+      "id": "poet:4db0d950f31401f0",
+      "name": "白居易",
+      "source_attribution": "白居易",
+      "count": 10,
+      "work_ids": [
+        "4b483cee5f8d41f2356b",
+        "b8a58ce7f76ae170b297",
+        "1419ca4fafd483e1a509",
+        "274a46af373b0370b0a6",
+        "fb59fb28b38e2b5bd905",
+        "43ace1d90c603bc0abdf",
+        "02a6614055f52c8893e4",
+        "c5794061afe1713411e2",
+        "8a8f57a4a01830b4344d",
+        "5eb7d643328fa03898e9"
+      ]
+    },
+    {
+      "id": "poet:8c0945ba0b6c70a5",
+      "name": "刘禹锡",
+      "source_attribution": "刘禹锡",
+      "count": 11,
+      "work_ids": [
+        "6e0f7e9725ffa3dec8f8",
+        "6f3848ab7b6a7806f432",
+        "db417f910f45356addce",
+        "a166fe31b8f5b7218c7c",
+        "70bc8e24e3727eb1bdae",
+        "689a76cd9d1b770eff50",
+        "7b8e1155d2ea09cc8f5e",
+        "ac0f6c9535e4bb4aebbb",
+        "3ad6ca1fecdca9151636",
+        "169925f9059a35eecddd",
+        "f3425c84c459dc1aea7f"
+      ]
+    },
+    {
+      "id": "poet:f7fd73592f629aaa",
+      "name": "陆游",
+      "source_attribution": "陆游",
+      "count": 10,
+      "work_ids": [
+        "c4cee10c43ddb7c6efd9",
+        "ad47060202f60ad354f6",
+        "8f893907e94e7a8c80ab",
+        "fd3bd1a84366d1b07f98",
+        "093ba803c0809ff54840",
+        "8adb184b8b582c4dea0a",
+        "0ac9822cc286a4beb8de",
+        "b6f4b3a7b148947f5224",
+        "684c7287503dd555e6e3",
+        "b5ee71d889b8ef2c449f"
+      ]
+    },
+    {
+      "id": "poet:f66c94d9050dd4c3",
+      "name": "杜牧",
+      "source_attribution": "杜牧",
+      "count": 11,
+      "work_ids": [
+        "f85aec7c26544ce10b4b",
+        "98613edcaf320a8c45eb",
+        "6555213b83499e6c2f2a",
+        "ee0164925c64af1048a1",
+        "d85fcee2b67cc37c1e6e",
+        "a06a195b83ba03646078",
+        "54ce6c115ddf7f0e5c3a",
+        "25f68edd5b9bdfae2c8e",
+        "2b14faeebfc17569e2ff",
+        "7dace2fa52c48695383d",
+        "d22c49a559762481c9ee"
+      ]
+    },
+    {
+      "id": "poet:e5ed99b815516835",
+      "name": "李商隐",
+      "source_attribution": "李商隐",
+      "count": 10,
+      "work_ids": [
+        "8a436c3066aa6269d0ed",
+        "e1084c3b32031ebc5e3b",
+        "8825feecc0d052c983ab",
+        "3e9b2f0f2ffe7dfc8f8b",
+        "1c95ef21afe7c3f15057",
+        "7c507de2e163739f5cd5",
+        "663d1023312bbbe25f64",
+        "04236c221253fc7a4b40",
+        "2e4326d49c585404a0a1",
+        "55c8faa64ad201317ed1"
+      ]
+    },
+    {
+      "id": "poet:62356e8ef52972b7",
+      "name": "辛弃疾",
+      "source_attribution": "辛弃疾",
+      "count": 10,
+      "work_ids": [
+        "596b6dadf2595aab0e65",
+        "5a1b7da6cccf223f5f08",
+        "17daacdeeeadb484ae95",
+        "574f09a598c44e2f74d6",
+        "e10402629176cbe8d71e",
+        "96ff40ec8b952b3a9daa",
+        "b29b9aaf54491ce47aad",
+        "5c4b4e927ccdb256ff91",
+        "36e7c7d73543393e1954",
+        "4977246cd50eb45d04ff"
+      ]
+    },
+    {
+      "id": "poet:51cea09bd89daf83",
+      "name": "李清照",
+      "source_attribution": "李清照",
+      "count": 10,
+      "work_ids": [
+        "fafda40d967473f29360",
+        "7ce6322d55713e160a60",
+        "738cfa55ba66fdc88d8a",
+        "b7d78ed5f4b66844a487",
+        "5e3057d5f7ec5fecb280",
+        "74f93b2908f392d4d038",
+        "2fadf5430bdda594a758",
+        "fd376d06f9c3cf1bc56d",
+        "83aa86be0f3cf3954578",
+        "2901c8ff31d12ccd43d9"
+      ]
+    },
+    {
+      "id": "poet:442c66fc373b222c",
+      "name": "王安石",
+      "source_attribution": "王安石",
+      "count": 10,
+      "work_ids": [
+        "892f5bbc022cd1c2b908",
+        "d3280aee01f86ecb0f50",
+        "d65d0f92fc35bb6bc41b",
+        "91ff5b0ff8a34d89a8e7",
+        "4940aaff76cc2934a47d",
+        "a43e990563b091f7585d",
+        "1a2ba78e7cc41a8654ac",
+        "21395dfcc8a487f1265b",
+        "3d8c4e7acf773736a053",
+        "7fcb5e8be69869cfa94d"
+      ]
+    },
+    {
+      "id": "poet:e64481990cc821f3",
+      "name": "韩愈",
+      "source_attribution": "韩愈",
+      "count": 12,
+      "work_ids": [
+        "32eace0fe709cc14245e",
+        "d0e398ca8ef2eee4ba63",
+        "67ab03c1277506fce863",
+        "d5b7f32dc09ff7adff5b",
+        "c8f01c9e769072adbb59",
+        "1e45bdac6a5a10e3a74e",
+        "b0970fd9470ed52f5fe1",
+        "014bf3d92442020c3b21",
+        "304a06643a660561df6a",
+        "1d01b32ee79c03e00a12",
+        "ebab30287f7b7bfff24e",
+        "e0cd6ac01b6c40405591"
+      ]
+    },
+    {
+      "id": "poet:d5306a500ebaa1c9",
+      "name": "杨万里",
+      "source_attribution": "杨万里",
+      "count": 10,
+      "work_ids": [
+        "1c97e9e09539c06814c2",
+        "6be15990c8be232ea50b",
+        "5bf10089ea33bcbb8978",
+        "361d1e2ab3f2d011dce0",
+        "cea9e78dbbb36bed4a03",
+        "44087875c408ffaad2e1",
+        "3967cc32ce860c5b979f",
+        "9a38c8b6d3bbd13a9da2",
+        "6417b7fac0833b37b192",
+        "3b8311ba2ac96c457953"
+      ]
+    },
+    {
+      "id": "poet:b14c0c6ac0f6a385",
+      "name": "王昌龄",
+      "source_attribution": "王昌龄",
+      "count": 10,
+      "work_ids": [
+        "ed77c433ceafda73e957",
+        "e25fc3667241ff912834",
+        "2393eb61ff15b73d7282",
+        "1f3f5c836c008b9f5795",
+        "96f1462727066d558913",
+        "81db2fc14269c0b38e7d",
+        "c14c0cdb61984eb43214",
+        "9bb58604b2f0928bdc6f",
+        "84da240132f9c0b427fb",
+        "888ee82e4cc220d29c4c"
+      ]
+    },
+    {
+      "id": "poet:2af619e7780f3c81",
+      "name": "陶渊明",
+      "source_attribution": "陶渊明",
+      "count": 12,
+      "work_ids": [
+        "0cde3fe7909d93dd782b",
+        "66eb2bc13e8485ca8177",
+        "660f5d6484c9181340fa",
+        "5d0809ecc6598d5083ff",
+        "993a3fcc983fa7e7de7b",
+        "e0b4b9c64ebd2b71113c",
+        "cc70c9d3f8f234008129",
+        "4728fa7627f0a779bb56",
+        "c5a0521ca9b05f93969b",
+        "59d6b89fdddfd5eda0a9",
+        "88cc272992f7ea83e975",
+        "efa83f2cf195ef10637b"
+      ]
+    },
+    {
+      "id": "poet:faa78014733b6a9a",
+      "name": "岑参",
+      "source_attribution": "岑参",
+      "count": 10,
+      "work_ids": [
+        "37bde3373bc7b00a8430",
+        "907852c0dc405009d864",
+        "f860255d076c4cc2e020",
+        "697021cd43180fb85199",
+        "a547c57ddb7c1716ae58",
+        "13e50b050488383abd13",
+        "68e2df9e046cadfb4490",
+        "a81e55239d61e469fc5d",
+        "a3a749854daa9d086704",
+        "e40cdb76534cd44563e4"
+      ]
+    },
+    {
+      "id": "poet:c7b0626bfdbe78a0",
+      "name": "李贺",
+      "source_attribution": "李贺",
+      "count": 10,
+      "work_ids": [
+        "4a6bef30b312af1cf9dd",
+        "6de331ba998ad08a9fc4",
+        "88c122ef34867fa008bd",
+        "231d9bb8153083d2d0b5",
+        "5ada35274563d948f10a",
+        "eb980c3a504747e1ab31",
+        "47ec3536da25be59c529",
+        "a9f8381164b9bf0c84a2",
+        "69eba92d7241abe811b8",
+        "b273792ba040e94339f6"
+      ]
+    },
+    {
+      "id": "poet:2f2b2c3b008abdf7",
+      "name": "孟浩然",
+      "source_attribution": "孟浩然",
+      "count": 10,
+      "work_ids": [
+        "8d6101a18cc9fcbb74b9",
+        "9074561980a762700226",
+        "ef857f7ba4bf415c63ff",
+        "9d3bb007fad190520316",
+        "7439d8c23604cea1252d",
+        "12ba1df4b36f1709b1d1",
+        "bc9fcbb3ad9718ca8242",
+        "5b6df00786bb803bd382",
+        "95f50579decd4cf2c332",
+        "e5499d0195e5b91ed420"
+      ]
+    },
+    {
+      "id": "poet:fc886edb002e9982",
+      "name": "李煜",
+      "source_attribution": "李煜",
+      "count": 10,
+      "work_ids": [
+        "61d8a87cc0cec629e0da",
+        "2359efe77451b66c2623",
+        "b26976b56f39b37f0666",
+        "995f62a4dfacf94e54df",
+        "bf66b382ce89589cb993",
+        "cde0f5b78b37a0b1d1ec",
+        "64c4285d4e2277e29ab1",
+        "7fb138165144c1de81fd",
+        "473bd3da275cb65e8ad3",
+        "af6891312d8ab0ab250f"
+      ]
+    },
+    {
+      "id": "poet:1a7d566d0599c82f",
+      "name": "柳永",
+      "source_attribution": "柳永",
+      "count": 10,
+      "work_ids": [
+        "df9a98de6db14818935a",
+        "908a4ad0d85ac2a0ab1d",
+        "7ed5fda5c6c5d298b70d",
+        "dfd3cd19ac7652b77252",
+        "0ae162601bc937915f74",
+        "a688ffe6e3c1ecdf3034",
+        "1a429e343e8a938d5494",
+        "d2d0f7cece0840d8a3a1",
+        "3715cba411787dad0540",
+        "02c3cf3bc436a1256c7a"
+      ]
+    },
+    {
+      "id": "poet:41d520853b0486b4",
+      "name": "王勃",
+      "source_attribution": "王勃",
+      "count": 11,
+      "work_ids": [
+        "b25b60f97defada406b8",
+        "bf1281734249bb51eb08",
+        "61f3fa2cc9998b880161",
+        "f07b6190b186b3eff8ad",
+        "a1806bf67ac2b75abc88",
+        "5496bba7730536af348d",
+        "0f36985660f72ef827fa",
+        "4b471e4899fe3b061b70",
+        "829983deb436ddb33f6c",
+        "476cf65580bf324f651a",
+        "bee6c2dd25296912af58"
+      ]
+    },
+    {
+      "id": "poet:75e991dd1b8b9c4e",
+      "name": "贺知章",
+      "source_attribution": "贺知章",
+      "count": 10,
+      "work_ids": [
+        "01ad5c6a9e525392122f",
+        "989afc65ad0c25ab2c90",
+        "8766accea89d59b27f31",
+        "229fed02d0a64819d81f",
+        "c66e0232c42d8f868bfa",
+        "6ea7d0b2c5d68d13ac8a",
+        "cf79b27655453ac027a4",
+        "8cf23af5913220ec8dfa",
+        "933014ceb0dd3778c624",
+        "d58eb5cfb258330c8b20"
+      ]
+    },
+    {
+      "id": "poet:49eb7bc0295e0278",
+      "name": "王之涣",
+      "source_attribution": "王之涣",
+      "count": 6,
+      "work_ids": [
+        "a7f135530ec93f5d9e8e",
+        "ba5b239194e7a1e50725",
+        "26f2e906ab8adc84a08d",
+        "fae26caa09d090ba1b2b",
+        "d761fe7d40cabbf472c0",
+        "4ad54e7bc871b130bb2f"
+      ]
+    },
+    {
+      "id": "poet:4fbe01ab8d14bc66",
+      "name": "曹操",
+      "source_attribution": "曹操",
+      "count": 10,
+      "work_ids": [
+        "165408809fa5c0a44b67",
+        "ee7cf72e54d3fe311013",
+        "779178a1d3799157c407",
+        "94391a2cefad9d571f07",
+        "4aae14154c23075fe0d3",
+        "627a8cf2c23b38043fbd",
+        "8b21728631c2399164c0",
+        "73a6833068e48326a563",
+        "0460133e0417595ea157",
+        "817df832f0b73ba882b4"
+      ]
+    },
+    {
+      "id": "poet:91da23fc7401f897",
+      "name": "纳兰性德",
+      "source_attribution": "纳兰性德",
+      "count": 10,
+      "work_ids": [
+        "74337e0a562c23899cb9",
+        "3f8e00add68056801906",
+        "079951ce7d260985dfb9",
+        "b10c815741188da52c06",
+        "9a9146c70cca040a469b",
+        "9e00ef535329a8fc6645",
+        "d3f7aa6e314e46bed2b6",
+        "003d4be61831b654b483",
+        "fe98019ae075abc1c944",
+        "69e398882c4f98374f18"
+      ]
+    },
+    {
+      "id": "poet:dd929948cadea007",
+      "name": "张若虚",
+      "source_attribution": "张若虚",
+      "count": 1,
+      "work_ids": [
+        "1cdf12bd9b7737be1934"
+      ]
+    },
+    {
+      "id": "poet:5c0e97ea4bec34dd",
+      "name": "骆宾王",
+      "source_attribution": "骆宾王",
+      "count": 1,
+      "work_ids": [
+        "0f063fa410a377c489c5"
+      ]
+    },
+    {
+      "id": "poet:401f2ee617a8e92e",
+      "name": "李峤",
+      "source_attribution": "李峤",
+      "count": 1,
+      "work_ids": [
+        "be17bdecec9efedcd0d4"
+      ]
+    },
+    {
+      "id": "poet:de6585a0668214e2",
+      "name": "王翰",
+      "source_attribution": "王翰",
+      "count": 1,
+      "work_ids": [
+        "d2d4b7abdb1ce1d2c1b2"
+      ]
+    },
+    {
+      "id": "poet:76da09a712d0f33d",
+      "name": "张继",
+      "source_attribution": "张继",
+      "count": 1,
+      "work_ids": [
+        "f1740c22d9de377a81f0"
+      ]
+    },
+    {
+      "id": "poet:04f89aaec7be3ab5",
+      "name": "韦应物",
+      "source_attribution": "韦应物",
+      "count": 1,
+      "work_ids": [
+        "079a851b8a08a30bd43f"
+      ]
+    },
+    {
+      "id": "poet:4c08c6df07024cec",
+      "name": "孟郊",
+      "source_attribution": "孟郊",
+      "count": 1,
+      "work_ids": [
+        "414d8c447049de6aea41"
+      ]
+    },
+    {
+      "id": "poet:dd7e7eab9343f81e",
+      "name": "李绅",
+      "source_attribution": "李绅",
+      "count": 2,
+      "work_ids": [
+        "d012959691e973ea91db",
+        "3dd1194086b73e76b3c6"
+      ]
+    },
+    {
+      "id": "poet:9b9a59036ffc479b",
+      "name": "柳宗元",
+      "source_attribution": "柳宗元",
+      "count": 3,
+      "work_ids": [
+        "04fde7843cb0a1eb58e7",
+        "f5ee38edf4923e0d460b",
+        "60e8c3602b59e3f1c86b"
+      ]
+    },
+    {
+      "id": "poet:ab8f3c273bbbfe31",
+      "name": "贾岛",
+      "source_attribution": "贾岛",
+      "count": 1,
+      "work_ids": [
+        "ed6a14c0a346cfdc995d"
+      ]
+    },
+    {
+      "id": "poet:55f91e4f0026c1a8",
+      "name": "范仲淹",
+      "source_attribution": "范仲淹",
+      "count": 3,
+      "work_ids": [
+        "d36cfd77502a7803ce27",
+        "7ff244fd6f0ccb760ac9",
+        "30756393b85eb8e324a0"
+      ]
+    },
+    {
+      "id": "poet:0f8dfb2e455088b1",
+      "name": "曾几",
+      "source_attribution": "曾几",
+      "count": 1,
+      "work_ids": [
+        "40efcc37745efd14f828"
+      ]
+    },
+    {
+      "id": "poet:c3e055f423390a58",
+      "name": "范成大",
+      "source_attribution": "范成大",
+      "count": 2,
+      "work_ids": [
+        "9147c09f72a03ecf0383",
+        "0df4bd45cf991d31e86e"
+      ]
+    },
+    {
+      "id": "poet:b09f21b7d029d7b1",
+      "name": "朱熹",
+      "source_attribution": "朱熹",
+      "count": 3,
+      "work_ids": [
+        "ddb085edf9a96c731e94",
+        "c0cd838c6eefb3d11fc2",
+        "86411bd21c95ea39ea56"
+      ]
+    },
+    {
+      "id": "poet:3175e017192c984c",
+      "name": "林升",
+      "source_attribution": "林升",
+      "count": 1,
+      "work_ids": [
+        "64bb0ea9572be51c9139"
+      ]
+    },
+    {
+      "id": "poet:67829e45c4b3ef46",
+      "name": "翁卷",
+      "source_attribution": "翁卷",
+      "count": 1,
+      "work_ids": [
+        "cffa11521926f343455d"
+      ]
+    },
+    {
+      "id": "poet:744a2368b2766fbb",
+      "name": "《诗经》",
+      "source_attribution": "《诗经》",
+      "count": 6,
+      "work_ids": [
+        "97e8c99014891b2c483b",
+        "ab772de99ad93484b077",
+        "18ae2e3e7d9d2c67b32f",
+        "0c45b169dd142d23f875",
+        "db1204ab85f855df72d8",
+        "c81196639590bd14ed53"
+      ]
+    },
+    {
+      "id": "poet:e02a16e7ea01d20c",
+      "name": "王湾",
+      "source_attribution": "王湾",
+      "count": 1,
+      "work_ids": [
+        "0f00a0aaf101e5dd8feb"
+      ]
+    },
+    {
+      "id": "poet:33146aa384dfd9ea",
+      "name": "崔颢",
+      "source_attribution": "崔颢",
+      "count": 1,
+      "work_ids": [
+        "02c14e171535ff173021"
+      ]
+    },
+    {
+      "id": "poet:0ebe0ddda38b709b",
+      "name": "晏殊",
+      "source_attribution": "晏殊",
+      "count": 1,
+      "work_ids": [
+        "99d67890e335566a6e36"
+      ]
+    },
+    {
+      "id": "poet:ed793c37f205a27f",
+      "name": "文天祥",
+      "source_attribution": "文天祥",
+      "count": 2,
+      "work_ids": [
+        "527cc759f468954e87ee",
+        "1f39d0b5d652c1b3211f"
+      ]
+    },
+    {
+      "id": "poet:e471cf86a00e57f0",
+      "name": "屈原",
+      "source_attribution": "屈原",
+      "count": 1,
+      "work_ids": [
+        "6248eabdee24a62595cf"
+      ]
+    },
+    {
+      "id": "poet:5692ef6e246e2e82",
+      "name": "高适",
+      "source_attribution": "高适",
+      "count": 2,
+      "work_ids": [
+        "dbaf6ba114dbf0ccbbbe",
+        "a5f05d17c92c2830d008"
+      ]
+    },
+    {
+      "id": "poet:041d5d2873fd85c0",
+      "name": "黄庭坚",
+      "source_attribution": "黄庭坚",
+      "count": 2,
+      "work_ids": [
+        "683cc2348ee0fc039873",
+        "8279426b267da651fc02"
+      ]
+    },
+    {
+      "id": "poet:c6a8f4d89e09408b",
+      "name": "秦观",
+      "source_attribution": "秦观",
+      "count": 2,
+      "work_ids": [
+        "6e9c189a0b82ab52c82c",
+        "fb952e6c9d45c7c95b08"
+      ]
+    },
+    {
+      "id": "poet:da27f57ba0547c52",
+      "name": "姜夔",
+      "source_attribution": "姜夔",
+      "count": 1,
+      "work_ids": [
+        "adcd0833a9d032e06163"
+      ]
+    },
+    {
+      "id": "poet:601c444ae8cbd47e",
+      "name": "刘克庄",
+      "source_attribution": "刘克庄",
+      "count": 1,
+      "work_ids": [
+        "83cb13de2f4c4672d394"
+      ]
+    },
+    {
+      "id": "poet:796a0d3d7cba5545",
+      "name": "胡令能",
+      "source_attribution": "胡令能",
+      "count": 1,
+      "work_ids": [
+        "cb01cfafba41fcd33a85"
+      ]
+    },
+    {
+      "id": "poet:f7f35c167aa03d9f",
+      "name": "叶绍翁",
+      "source_attribution": "叶绍翁",
+      "count": 2,
+      "work_ids": [
+        "c37eca006cd909714588",
+        "b0193459b5f4d1d73493"
+      ]
+    },
+    {
+      "id": "poet:19e8229f3d34921f",
+      "name": "林杰",
+      "source_attribution": "林杰",
+      "count": 1,
+      "work_ids": [
+        "7a561fcb675800241b1b"
+      ]
+    },
+    {
+      "id": "poet:08d788a554957e77",
+      "name": "雷震",
+      "source_attribution": "雷震",
+      "count": 1,
+      "work_ids": [
+        "c3762356355b9fdd622c"
+      ]
+    },
+    {
+      "id": "poet:fc3d5e6a6cc91d58",
+      "name": "韩翃",
+      "source_attribution": "韩翃",
+      "count": 1,
+      "work_ids": [
+        "5302bbaa4ab7e6e16728"
+      ]
+    },
+    {
+      "id": "poet:3d486d31c38c5cc1",
+      "name": "赵师秀",
+      "source_attribution": "赵师秀",
+      "count": 1,
+      "work_ids": [
+        "1c502340a948a3cd669b"
+      ]
+    },
+    {
+      "id": "poet:0f1947519d204ef3",
+      "name": "王绩",
+      "source_attribution": "王绩",
+      "count": 1,
+      "work_ids": [
+        "6d6e44e8241bcc6fea92"
+      ]
+    },
+    {
+      "id": "poet:221f36f41c510290",
+      "name": "欧阳修",
+      "source_attribution": "欧阳修",
+      "count": 4,
+      "work_ids": [
+        "7ce6499b45e6c589e8f8",
+        "e0f5847bae59811f72df",
+        "5139ed2fff57b91867a4",
+        "498a4867274cda25cedb"
+      ]
+    },
+    {
+      "id": "poet:7ed87a2a4429f5ff",
+      "name": "朱敦儒",
+      "source_attribution": "朱敦儒",
+      "count": 1,
+      "work_ids": [
+        "fc5157309eb31bc11b72"
+      ]
+    },
+    {
+      "id": "poet:27c3617d328943e3",
+      "name": "刘长卿",
+      "source_attribution": "刘长卿",
+      "count": 1,
+      "work_ids": [
+        "48760d7d16ad5fa56610"
+      ]
+    },
+    {
+      "id": "poet:59897fb9b4e6b04b",
+      "name": "温庭筠",
+      "source_attribution": "温庭筠",
+      "count": 1,
+      "work_ids": [
+        "686369cfa7e40784b851"
+      ]
+    },
+    {
+      "id": "poet:d31e5b5e59e337ba",
+      "name": "许浑",
+      "source_attribution": "许浑",
+      "count": 1,
+      "work_ids": [
+        "4b20adf895a69b3fec03"
+      ]
+    },
+    {
+      "id": "poet:1daa769939added5",
+      "name": "岳飞",
+      "source_attribution": "岳飞",
+      "count": 1,
+      "work_ids": [
+        "fa2d29f6327edbf6a1c4"
+      ]
+    },
+    {
+      "id": "poet:421b6330ca581b58",
+      "name": "左丘明",
+      "source_attribution": "左丘明",
+      "count": 2,
+      "work_ids": [
+        "5fae0309461b1cd7031a",
+        "f57bfe51cf8c9c79b893"
+      ]
+    },
+    {
+      "id": "poet:d6ba5be7b956d90f",
+      "name": "刘向",
+      "source_attribution": "刘向",
+      "count": 2,
+      "work_ids": [
+        "8bc4644542e6da70c0f2",
+        "988166cdd056bb05226a"
+      ]
+    },
+    {
+      "id": "poet:6242f3e28f5567df",
+      "name": "司马迁",
+      "source_attribution": "司马迁",
+      "count": 4,
+      "work_ids": [
+        "63c464a7f19dce2ef2ee",
+        "5e46416c4a417f79a7eb",
+        "77b2d04ed23716bebb4b",
+        "57efcce8ada6a3d6f05e"
+      ]
+    },
+    {
+      "id": "poet:6be5ebed89e8234d",
+      "name": "李密",
+      "source_attribution": "李密",
+      "count": 1,
+      "work_ids": [
+        "34f2e4d0d2e83435828b"
+      ]
+    },
+    {
+      "id": "poet:07e176bd00c0a059",
+      "name": "王羲之",
+      "source_attribution": "王羲之",
+      "count": 1,
+      "work_ids": [
+        "ed204c3003160f08cb9b"
+      ]
+    },
+    {
+      "id": "poet:271c9ebd0bf4a850",
+      "name": "魏征",
+      "source_attribution": "魏征",
+      "count": 1,
+      "work_ids": [
+        "9c066bb35fe23aeb181b"
+      ]
+    },
+    {
+      "id": "poet:7daa85ccb170a6ba",
+      "name": "刘义庆组织编写（《世说新语》）",
+      "source_attribution": "刘义庆组织编写（《世说新语》）",
+      "count": 1,
+      "work_ids": [
+        "b5984ed1f6443f62563a"
+      ]
+    },
+    {
+      "id": "poet:a906af4632acc4ae",
+      "name": "刘义庆",
+      "source_attribution": "刘义庆",
+      "count": 1,
+      "work_ids": [
+        "ceeec789e9d82385b8c9"
+      ]
+    },
+    {
+      "id": "poet:40e2cc22e75bfacd",
+      "name": "孔子及其再传弟子",
+      "source_attribution": "孔子及其再传弟子",
+      "count": 1,
+      "work_ids": [
+        "c5a61b17bac36bf44023"
+      ]
+    },
+    {
+      "id": "poet:53081486f9dbff93",
+      "name": "诸葛亮",
+      "source_attribution": "诸葛亮",
+      "count": 2,
+      "work_ids": [
+        "f844901c9f8c5b929e33",
+        "f870c2863939e3faea55"
+      ]
+    },
+    {
+      "id": "poet:0e339438a6c05fd6",
+      "name": "蒲松龄",
+      "source_attribution": "蒲松龄",
+      "count": 2,
+      "work_ids": [
+        "d339f3b834b49cb0d051",
+        "2716985cb5be496b0b9a"
+      ]
+    },
+    {
+      "id": "poet:f129287d74c27ed8",
+      "name": "吕不韦",
+      "source_attribution": "吕不韦",
+      "count": 1,
+      "work_ids": [
+        "57fcc91d41b3238b729d"
+      ]
+    },
+    {
+      "id": "poet:a6eeb012d7f41e7a",
+      "name": "列子",
+      "source_attribution": "列子",
+      "count": 2,
+      "work_ids": [
+        "3b9a1c42e53c5b898091",
+        "d0e85df267fe6c40d175"
+      ]
+    },
+    {
+      "id": "poet:c24c9a75421e4a64",
+      "name": "司马光",
+      "source_attribution": "司马光",
+      "count": 1,
+      "work_ids": [
+        "bfbab14a2f5e9f24c9b6"
+      ]
+    },
+    {
+      "id": "poet:a66e1e6b27ff4952",
+      "name": "周敦颐",
+      "source_attribution": "周敦颐",
+      "count": 1,
+      "work_ids": [
+        "7553c792289f87044fa2"
+      ]
+    },
+    {
+      "id": "poet:a5e0f785014bfb04",
+      "name": "郦道元",
+      "source_attribution": "郦道元",
+      "count": 1,
+      "work_ids": [
+        "32529c3385ee20cbe1e2"
+      ]
+    },
+    {
+      "id": "poet:bb692b0a734eef48",
+      "name": "陶弘景",
+      "source_attribution": "陶弘景",
+      "count": 1,
+      "work_ids": [
+        "92c853760a1fd35ba7bb"
+      ]
+    },
+    {
+      "id": "poet:b9255749d57a8750",
+      "name": "吴均",
+      "source_attribution": "吴均",
+      "count": 1,
+      "work_ids": [
+        "b08b972dfd1894e96789"
+      ]
+    },
+    {
+      "id": "poet:ebfffa206a161c9a",
+      "name": "魏学洢",
+      "source_attribution": "魏学洢",
+      "count": 1,
+      "work_ids": [
+        "54abb52f8583ad5c6528"
+      ]
+    },
+    {
+      "id": "poet:e78397633e83244d",
+      "name": "张岱",
+      "source_attribution": "张岱",
+      "count": 1,
+      "work_ids": [
+        "d0ebb21fb1ff28829488"
+      ]
+    },
+    {
+      "id": "poet:d24de0eb8f996c99",
+      "name": "孟子及其弟子",
+      "source_attribution": "孟子及其弟子",
+      "count": 1,
+      "work_ids": [
+        "6e14fe2373d7e4d9fc93"
+      ]
+    },
+    {
+      "id": "poet:da35bae196748728",
+      "name": "宋濂",
+      "source_attribution": "宋濂",
+      "count": 1,
+      "work_ids": [
+        "358e85fbfb7ad8ffa847"
+      ]
+    },
+    {
+      "id": "poet:e3b0c44298fc1c14",
+      "name": "作者待核",
+      "source_attribution": "",
+      "count": 5,
+      "work_ids": [
+        "b0f3dea5607f38a84090",
+        "b6607c77ddf46c13ef9a",
+        "f2b9692d5acc05cf7a6d",
+        "106789f197b589eed2aa",
+        "538ea473b517af0eca48"
+      ]
+    },
+    {
+      "id": "poet:6ac1741ccb9188a7",
+      "name": "梁启超",
+      "source_attribution": "梁启超",
+      "count": 1,
+      "work_ids": [
+        "843689be89a2c7ff033b"
+      ]
+    },
+    {
+      "id": "poet:717056771d22132e",
+      "name": "陈子昂",
+      "source_attribution": "陈子昂",
+      "count": 1,
+      "work_ids": [
+        "2154c15c8cfa5130a206"
+      ]
+    },
+    {
+      "id": "poet:3a3669d029093a6b",
+      "name": "马致远",
+      "source_attribution": "马致远",
+      "count": 1,
+      "work_ids": [
+        "b660944951581d00a23e"
+      ]
+    },
+    {
+      "id": "poet:d569b7bd732c2eee",
+      "name": "李益",
+      "source_attribution": "李益",
+      "count": 1,
+      "work_ids": [
+        "d9eb216dccb4d0129f19"
+      ]
+    },
+    {
+      "id": "poet:261f00d7faabe7c6",
+      "name": "谭嗣同",
+      "source_attribution": "谭嗣同",
+      "count": 1,
+      "work_ids": [
+        "203d1186156b7a1af4a9"
+      ]
+    },
+    {
+      "id": "poet:97ff1746952d01c2",
+      "name": "龚自珍",
+      "source_attribution": "龚自珍",
+      "count": 1,
+      "work_ids": [
+        "d89092fa251748e97be6"
+      ]
+    },
+    {
+      "id": "poet:7172b58ba29494b9",
+      "name": "刘桢",
+      "source_attribution": "刘桢",
+      "count": 1,
+      "work_ids": [
+        "36cab9c2a6f81a3b6c42"
+      ]
+    },
+    {
+      "id": "poet:69501a8ca5accf27",
+      "name": "曹植",
+      "source_attribution": "曹植",
+      "count": 1,
+      "work_ids": [
+        "6b89bbc21568bfcfda87"
+      ]
+    },
+    {
+      "id": "poet:87d06fc3ac67a33f",
+      "name": "常建",
+      "source_attribution": "常建",
+      "count": 1,
+      "work_ids": [
+        "947f8d7e670c5e707fb1"
+      ]
+    },
+    {
+      "id": "poet:e540426218dfc1c9",
+      "name": "毛泽东",
+      "source_attribution": "毛泽东",
+      "count": 4,
+      "work_ids": [
+        "6d740a2ef9c18113dddb",
+        "ae97a98656581b18da07",
+        "4f0349da677abc357518",
+        "08ee72da581d7a756fa4"
+      ]
+    },
+    {
+      "id": "poet:e41eac3c9d43f533",
+      "name": "陈毅",
+      "source_attribution": "陈毅",
+      "count": 1,
+      "work_ids": [
+        "7f012338b60a103b6d93"
+      ]
+    },
+    {
+      "id": "poet:5415e1ff2d931213",
+      "name": "秋瑾",
+      "source_attribution": "秋瑾",
+      "count": 1,
+      "work_ids": [
+        "cb7b59558ec8464eb202"
+      ]
+    },
+    {
+      "id": "poet:a0c83ae70367704d",
+      "name": "陈与义",
+      "source_attribution": "陈与义",
+      "count": 1,
+      "work_ids": [
+        "ccbdda35cbff93003338"
+      ]
+    },
+    {
+      "id": "poet:787ecb30c009812a",
+      "name": "佚名",
+      "source_attribution": "佚名",
+      "count": 5,
+      "work_ids": [
+        "e349beaf810a659676b5",
+        "a4aff20dc7fa2ef23111",
+        "0749f838863dfa1c7fae",
+        "48d646108af0796f44f4",
+        "8119e0ea8ff43fdee590"
+      ]
+    },
+    {
+      "id": "poet:d95c2e53949d47f7",
+      "name": "张养浩",
+      "source_attribution": "张养浩",
+      "count": 2,
+      "work_ids": [
+        "b98a5c78fae52f9c3b96",
+        "cde0ff8d6960f0f1489e"
+      ]
+    },
+    {
+      "id": "poet:ad69e7a31063dc1e",
+      "name": "夏完淳",
+      "source_attribution": "夏完淳",
+      "count": 1,
+      "work_ids": [
+        "1da39519ff25390b0212"
+      ]
+    },
+    {
+      "id": "poet:18131e25bc5eb064",
+      "name": "王磐",
+      "source_attribution": "王磐",
+      "count": 1,
+      "work_ids": [
+        "e6af852acfffd71ccdf2"
+      ]
+    },
+    {
+      "id": "poet:968e2dc1b7f39d22",
+      "name": "卢纶",
+      "source_attribution": "卢纶",
+      "count": 1,
+      "work_ids": [
+        "54fc2c0fde64e64a1c69"
+      ]
+    },
+    {
+      "id": "poet:b3a5ab90c56712cb",
+      "name": "查慎行",
+      "source_attribution": "查慎行",
+      "count": 1,
+      "work_ids": [
+        "6a9e2746cd57d2148155"
+      ]
+    },
+    {
+      "id": "poet:77799c388a5a6474",
+      "name": "王冕",
+      "source_attribution": "王冕",
+      "count": 1,
+      "work_ids": [
+        "adf8698873df04f674da"
+      ]
+    },
+    {
+      "id": "poet:f7d5379105dcb2d1",
+      "name": "郑燮",
+      "source_attribution": "郑燮",
+      "count": 1,
+      "work_ids": [
+        "a487e51dbeba08f9ab5f"
+      ]
+    },
+    {
+      "id": "poet:64c3d5d1c745ca8f",
+      "name": "罗隐",
+      "source_attribution": "罗隐",
+      "count": 1,
+      "work_ids": [
+        "832795106f312f267059"
+      ]
+    },
+    {
+      "id": "poet:ceda45b56c2f1620",
+      "name": "于谦",
+      "source_attribution": "于谦",
+      "count": 1,
+      "work_ids": [
+        "1b0e9e3413f1aa85d105"
+      ]
+    },
+    {
+      "id": "poet:e2cdd7f1c9be92b5",
+      "name": "高鼎",
+      "source_attribution": "高鼎",
+      "count": 1,
+      "work_ids": [
+        "489172197541e5135833"
+      ]
+    },
+    {
+      "id": "poet:6b457c20cfe4f945",
+      "name": "戴圣",
+      "source_attribution": "戴圣",
+      "count": 1,
+      "work_ids": [
+        "c30be1a10edbf42bee9d"
+      ]
+    },
+    {
+      "id": "poet:5b7e5557501d4269",
+      "name": "姚鼐",
+      "source_attribution": "姚鼐",
+      "count": 1,
+      "work_ids": [
+        "b9a952da22d4c95c2917"
+      ]
+    },
+    {
+      "id": "poet:22c6b590b44f6d55",
+      "name": "墨翟",
+      "source_attribution": "墨翟",
+      "count": 1,
+      "work_ids": [
+        "abb684475a13defb4266"
+      ]
+    },
+    {
+      "id": "poet:ecb08dd94c6cac1b",
+      "name": "荀子",
+      "source_attribution": "荀子",
+      "count": 1,
+      "work_ids": [
+        "6c718cb4a3c89c462c64"
+      ]
+    },
+    {
+      "id": "poet:20ed86a1381ad5bc",
+      "name": "苏洵",
+      "source_attribution": "苏洵",
+      "count": 1,
+      "work_ids": [
+        "4f54c75ef5cf8e408063"
+      ]
+    },
+    {
+      "id": "poet:338b210b3938458c",
+      "name": "林觉民",
+      "source_attribution": "林觉民",
+      "count": 1,
+      "work_ids": [
+        "f3da746cf743efa96d15"
+      ]
+    },
+    {
+      "id": "poet:e35a4a5f9580b961",
+      "name": "孔丘",
+      "source_attribution": "孔丘",
+      "count": 1,
+      "work_ids": [
+        "6efb7e4f220e5e84543a"
+      ]
+    },
+    {
+      "id": "poet:ddf99924521d7b5f",
+      "name": "归有光",
+      "source_attribution": "归有光",
+      "count": 1,
+      "work_ids": [
+        "9224f0599ea4a26559c7"
+      ]
+    },
+    {
+      "id": "poet:1d36ca8c7d516bee",
+      "name": "贾谊",
+      "source_attribution": "贾谊",
+      "count": 1,
+      "work_ids": [
+        "07eceea61901716d4590"
+      ]
+    },
+    {
+      "id": "poet:fdec2a39e1811e39",
+      "name": "李斯",
+      "source_attribution": "李斯",
+      "count": 1,
+      "work_ids": [
+        "a884eef7c01d3a871237"
+      ]
+    },
+    {
+      "id": "poet:ee2cec00ab367c54",
+      "name": "班固",
+      "source_attribution": "班固",
+      "count": 1,
+      "work_ids": [
+        "6861e5c4ebd96cafd845"
+      ]
+    },
+    {
+      "id": "poet:5405211062d62f17",
+      "name": "汉乐府",
+      "source_attribution": "汉乐府",
+      "count": 2,
+      "work_ids": [
+        "6a422afebc83223895c7",
+        "956ce0551613de0caef7"
+      ]
+    },
+    {
+      "id": "poet:cdcdf5eb92260c4b",
+      "name": "袁枚",
+      "source_attribution": "袁枚",
+      "count": 1,
+      "work_ids": [
+        "053877d0990e5a256438"
+      ]
+    },
+    {
+      "id": "poet:1a1f688e39518d0c",
+      "name": "唐寅",
+      "source_attribution": "唐寅",
+      "count": 1,
+      "work_ids": [
+        "0d7c1feabd09f9769e29"
+      ]
+    },
+    {
+      "id": "poet:c7887572c8c50ce5",
+      "name": "北朝民歌",
+      "source_attribution": "北朝民歌",
+      "count": 1,
+      "work_ids": [
+        "78b5c59eafed4dbad391"
+      ]
+    },
+    {
+      "id": "poet:3ee4fec77c17ef2b",
+      "name": "卢钺",
+      "source_attribution": "卢钺",
+      "count": 1,
+      "work_ids": [
+        "c4a486fb6371404b5720"
+      ]
+    },
+    {
+      "id": "poet:a99e6a5fb8bc40c6",
+      "name": "张志和",
+      "source_attribution": "张志和",
+      "count": 1,
+      "work_ids": [
+        "71bf4bce8df7676d4df1"
+      ]
+    },
+    {
+      "id": "poet:e68c49b0c2f4a31d",
+      "name": "王建",
+      "source_attribution": "王建",
+      "count": 1,
+      "work_ids": [
+        "b54080b63cf291b61bf8"
+      ]
+    },
+    {
+      "id": "poet:a36c1c0f49e1db41",
+      "name": "王观",
+      "source_attribution": "王观",
+      "count": 1,
+      "work_ids": [
+        "6ff9b8bdecdd29d861ed"
+      ]
+    },
+    {
+      "id": "poet:449620cbf659ba8b",
+      "name": "沈括",
+      "source_attribution": "沈括",
+      "count": 1,
+      "work_ids": [
+        "337eab0951d18746373b"
+      ]
+    },
+    {
+      "id": "poet:94f424853f5b0de8",
+      "name": "孟子",
+      "source_attribution": "孟子",
+      "count": 5,
+      "work_ids": [
+        "0d106def1f92ddc99cf8",
+        "16c3e235d1955b8d6267",
+        "464de006563315667886",
+        "57d41f75e1909c2ca231",
+        "2922866921564dda7560"
+      ]
+    },
+    {
+      "id": "poet:88fed8f027857a14",
+      "name": "庄子",
+      "source_attribution": "庄子",
+      "count": 3,
+      "work_ids": [
+        "c5a8edd646dc81400819",
+        "73c2eff18286a7ee5feb",
+        "a56632f419db6293295c"
+      ]
+    },
+    {
+      "id": "poet:49ff1de8c8edbcd0",
+      "name": "张孝祥",
+      "source_attribution": "张孝祥",
+      "count": 1,
+      "work_ids": [
+        "e6f1f5c817cee1357208"
+      ]
+    },
+    {
+      "id": "poet:8fab213d600f52a2",
+      "name": "老子",
+      "source_attribution": "老子",
+      "count": 1,
+      "work_ids": [
+        "1ae6319e7c2f657eab22"
+      ]
+    },
+    {
+      "id": "poet:7d46a03bd012d5bb",
+      "name": "鲍照",
+      "source_attribution": "鲍照",
+      "count": 1,
+      "work_ids": [
+        "5457473d1f72a1328383"
+      ]
+    }
+  ]
+}
