@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataset_sha256": "d2389d002f12b21a27188ac5b423deca7818da249121000a7e698038d51963a2",
+  "dataset_sha256": "5fbf40d980783f85d8c90c83e15cefbd961740e4c651a597f2c73cfe0c1701d3",
   "categories": [
     {
       "id": "flying:花",
@@ -138,12 +138,12 @@
       "id": "flying:秋",
       "name": "秋",
       "file": "u79cb.json",
-      "count": 48,
+      "count": 47,
       "displayOrder": 11,
       "difficulties": [
         16,
         16,
-        16
+        15
       ]
     },
     {
@@ -723,7 +723,7 @@
       ]
     }
   ],
-  "total_levels": 1614,
+  "total_levels": 1613,
   "checks": [
     "complete_source_couplets",
     "unique_couplets_per_character",

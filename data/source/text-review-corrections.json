@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "scope": "442 works; automated reference comparison plus explicitly reviewed phrase corrections. Text equality is not proof of an authoritative edition. Unresolved works remain pending.",
   "before_catalog_sha256": "729ad207ba3b00072107b9b11f107206a4f9b027740bb935f53637a26239e36c",
-  "changed_works": 88,
+  "changed_works": 90,
   "changes": [
     {
       "work_id": "989afc65ad0c25ab2c90",
@@ -829,13 +829,58 @@
           "after": "恨绵绵",
           "kind": "字形规范",
           "occurrences": 1
+        },
+        {
+          "before": "渔阳鞞鼓",
+          "after": "渔阳鼙鼓",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "天旋日转",
+          "after": "天旋地转",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "春风桃李花开夜",
+          "after": "春风桃李花开日",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "西宫南苑多秋草",
+          "after": "西宫南内多秋草",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "珠箔银屏逦迤开",
+          "after": "珠箔银屏迤逦开",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "风吹仙袂飘飖举",
+          "after": "风吹仙袂飘飘举",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        },
+        {
+          "before": "唯将旧物表深情",
+          "after": "惟将旧物表深情",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
         }
       ],
       "sources": [
         "https://m.gushiwen.cn/mingju/juv_abd148152cca.aspx",
         "https://www.classicalchineseliterature.org/article.php?article=%E9%95%B7%E6%81%A8%E6%AD%8C&class=0&lang=cs&p=0",
         "https://dict.variants.moe.edu.tw/dictView.jsp?ID=21325&la=0",
-        "https://zh.wikisource.org/zh-hans/長恨歌"
+        "https://zh.wikisource.org/zh-hans/長恨歌",
+        "https://www.gxjccb.com/uploads/file/20241111/20241111094917_99739.pdf#page=2",
+        "https://www.gxjccb.com/uploads/file/20241111/20241111094917_99739.pdf#page=20",
+        "https://www.gxjccb.com/uploads/file/20241111/20241111094917_99739.pdf#page=21"
       ]
     },
     {
@@ -1903,6 +1948,39 @@
       "sources": [
         "https://sjs.com.cn/Images/attached/file/20140526/20140526153828_1662.pdf#page=36",
         "https://www.renrendoc.com/paper/113326733.html"
+      ]
+    },
+    {
+      "work_id": "2b14faeebfc17569e2ff",
+      "title": "秋夕",
+      "author": "杜牧",
+      "changes": [
+        {
+          "before": "红烛秋光冷画屏",
+          "after": "银烛秋光冷画屏",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_9909697",
+        "https://m.thepaper.cn/baijiahao_14046484"
+      ]
+    },
+    {
+      "work_id": "995f62a4dfacf94e54df",
+      "title": "相见欢·林花谢了春红",
+      "author": "李煜",
+      "changes": [
+        {
+          "before": "胭脂泪，留人醉",
+          "after": "胭脂泪，相留醉",
+          "kind": "采用已核验教材或机构选文",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf#page=44"
       ]
     }
   ],
