@@ -1,10 +1,10 @@
 {
   "schema_version": "2",
-  "dataset_sha256": "8dcfe22332b1bc974cab9a9da0b39cc22c0c1404a59d57aa1fd8489ff1604715",
+  "dataset_sha256": "d2389d002f12b21a27188ac5b423deca7818da249121000a7e698038d51963a2",
   "review_status": "research_candidates_not_release_ready",
   "work_count": "442",
-  "size": 1789952,
-  "database_sha256": "fbf75f282dcd30d234a8dcbd874e01493be64272f08714d385c3f054b560dba3",
+  "size": 1843200,
+  "database_sha256": "3f72214b800ae0ba4f33aab827357e098ef7bd8c3665b55cbd35bfa7a417333a",
   "checks": [
     "integrity_check",
     "foreign_keys",
@@ -13,8 +13,10 @@
     "poet_references",
     "all_author_visibility",
     "zhang_ruoxu_entry",
+    "reviewed_text_phrases",
     "indexed_category_paging",
     "all_category_pages",
+    "all_directory_pages",
     "chinese_title_and_body_search",
     "room_schema_contract",
     "game_source_references",
@@ -125,7 +127,7 @@
     {
       "kind": "flying",
       "name": "湖",
-      "count": 14
+      "count": 13
     },
     {
       "kind": "flying",
@@ -1139,13 +1141,14 @@
     }
   ],
   "source_hashes": {
-    "catalog.json": "729ad207ba3b00072107b9b11f107206a4f9b027740bb935f53637a26239e36c",
+    "catalog.json": "6f4ab56519638f252c15a1c356c037d315cccf1b1284dd892c5130ecbd1572dd",
     "poets.json": "db0dfce41733eb73cae722f2ff5c22cb493131e412b5c3bf96d33906666386e7",
     "theme-labels.json": "5797d68c81e18e00c8a025b5886e2f75c8f284ba2495df0f81a57369a5b13021",
     "provenance.json": "ae5e01b4d91a3f54ae6b4b1573dfbde368cf08294c3b43a27fb971b12b2371a9",
-    "game-rules.json": "17f563c57475a5c704b95a85cf5b04cc86fbc27f4c74e8d0b1b24fd04be555a5"
+    "game-rules.json": "17f563c57475a5c704b95a85cf5b04cc86fbc27f4c74e8d0b1b24fd04be555a5",
+    "text-review-corrections.json": "ce1bc61b8efa41348474727b979b0ae57554c48c3e3a2cd8728d388a69b02509"
   },
-  "practice_questions": 2279,
+  "practice_questions": 2278,
   "practice_category_counts": {
     "flying:花": 48,
     "flying:月": 48,
@@ -1164,7 +1167,7 @@
     "flying:天": 48,
     "flying:夜": 48,
     "flying:河": 43,
-    "flying:湖": 15,
+    "flying:湖": 14,
     "flying:海": 42,
     "flying:泉": 12,
     "flying:川": 10,

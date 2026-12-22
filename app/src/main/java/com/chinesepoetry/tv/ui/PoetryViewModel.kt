@@ -34,6 +34,7 @@ data class BrowserState(
     val loadingMore: Boolean = false,
     val hasMore: Boolean = false,
     val failed: Boolean = false,
+    val pageError: Boolean = false,
 ) {
     val key: String get() = workId?.let { "work:$it" } ?: categoryId?.let { "category:$it" } ?: "kind:$kind"
 }
@@ -126,11 +127,17 @@ class PoetryViewModel(application: Application, private val saved: SavedStateHan
 
     fun reload() {
         val previous = mutableState.value
-        if (previous.categoryId != null && previous.workId == null && !previous.loading && !previous.failed) {
-            lists[previous.categoryId] = previous
+        if (previous.workId == null && !previous.loading && !previous.failed) {
+            lists[previous.key] = previous.copy(loadingMore=false)
         }
         request?.cancel()
         val destination = route()
+        val cached=lists[destination.key]
+        if(destination.workId==null && cached!=null) {
+            mutableState.value=destination.copy(categories=cached.categories,works=cached.works,
+                loading=false,hasMore=cached.hasMore,pageError=cached.pageError)
+            return
+        }
         mutableState.value = destination
         request = viewModelScope.launch {
             try {
@@ -138,14 +145,13 @@ class PoetryViewModel(application: Application, private val saved: SavedStateHan
                     destination.workId != null -> destination.copy(
                         work = requireNotNull(repository.work(destination.workId)) { "Unknown work" }, loading = false)
                     destination.categoryId != null -> {
-                        val cached = lists[destination.categoryId]
-                        if (cached != null) destination.copy(works = cached.works, loading = false, hasMore = cached.hasMore)
-                        else {
-                            val rows = repository.works(destination.categoryId, 0)
-                            destination.copy(works = rows, loading = false, hasMore = rows.size == PoetryRepository.PAGE_SIZE)
-                        }
+                        val page=repository.worksPage(destination.categoryId,0)
+                        destination.copy(works=page.items,loading=false,hasMore=page.hasMore)
                     }
-                    else -> destination.copy(categories = repository.categories(destination.kind), loading = false)
+                    else -> {
+                        val page=repository.categoriesPage(destination.kind,0)
+                        destination.copy(categories=page.items,loading=false,hasMore=page.hasMore)
+                    }
                 }
             } catch (cancelled: CancellationException) { throw cancelled
             } catch (error: Exception) {
@@ -155,19 +161,24 @@ class PoetryViewModel(application: Application, private val saved: SavedStateHan
         }
     }
 
-    fun loadMore() {
+    fun loadMore(retry: Boolean=false) {
         val current = mutableState.value
-        if (current.loading || current.loadingMore || !current.hasMore || current.categoryId == null || current.workId != null) return
-        mutableState.value = current.copy(loadingMore = true)
+        if (current.loading || current.loadingMore || !current.hasMore || current.workId != null || (current.pageError && !retry)) return
+        mutableState.value = current.copy(loadingMore = true,pageError=false)
         request = viewModelScope.launch {
             try {
-                val next = repository.works(current.categoryId, current.works.size)
-                mutableState.value = current.copy(works = current.works + next,
-                    hasMore = next.size == PoetryRepository.PAGE_SIZE, loadingMore = false)
+                val next=if(current.categoryId!=null) {
+                    val page=repository.worksPage(current.categoryId,current.works.size)
+                    current.copy(works=(current.works+page.items).distinctBy { it.id },hasMore=page.hasMore,loadingMore=false,pageError=false)
+                } else {
+                    val page=repository.categoriesPage(current.kind,current.categories.size)
+                    current.copy(categories=(current.categories+page.items).distinctBy { it.id },hasMore=page.hasMore,loadingMore=false,pageError=false)
+                }
+                if(mutableState.value.key==current.key) mutableState.value=next
             } catch (cancelled: CancellationException) { throw cancelled
             } catch (error: Exception) {
                 Log.e("PoetryContent", "Unable to read next page", error)
-                mutableState.value = current.copy(loadingMore = false, failed = true)
+                if(mutableState.value.key==current.key) mutableState.value = current.copy(loadingMore = false,pageError=true)
             }
         }
     }

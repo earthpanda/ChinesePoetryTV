@@ -59,6 +59,16 @@ class PoetryRepository(private val context: Context,private val flying: FlyingRe
         if (kind == "chain") it.gameCategories(kind) else it.categories(kind)
     }
     suspend fun works(categoryId: String, offset: Int) = query("works") { it.works(categoryId, PAGE_SIZE, offset) }
+    suspend fun worksPage(categoryId: String,offset: Int): ContentPage<WorkSummary> = query("works page") {
+        val rows=it.works(categoryId,PAGE_SIZE+1,offset)
+        ContentPage(rows.take(PAGE_SIZE),rows.size>PAGE_SIZE)
+    }
+    suspend fun categoriesPage(kind: String,offset: Int): ContentPage<CategorySummary> {
+        val rows=if(kind=="flying") flying.categories().drop(offset).take(PAGE_SIZE+1) else query("category page") {
+            if(kind=="chain") it.gameCategoriesPage(kind,PAGE_SIZE+1,offset) else it.categoriesPage(kind,PAGE_SIZE+1,offset)
+        }
+        return ContentPage(rows.take(PAGE_SIZE),rows.size>PAGE_SIZE)
+    }
     suspend fun work(id: String) = query("work") { it.work(id) }
     suspend fun summaries(ids: List<String>) = withContext(Dispatchers.IO) {
         query("library") { dao ->
@@ -102,7 +112,7 @@ class PoetryRepository(private val context: Context,private val flying: FlyingRe
     }
 
     companion object {
-        const val PAGE_SIZE = 40
+        const val PAGE_SIZE = 20
         private const val DATABASE_NAME = "poetry-content.db"
     }
 }

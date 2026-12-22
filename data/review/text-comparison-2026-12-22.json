@@ -1,0 +1,4245 @@
+{
+  "date": "2026-12-22",
+  "scope": "Follow-up to the 2026-12-21 comparison; review scope is recorded per work, not whole-corpus authority certification.",
+  "catalog_sha256": "6f4ab56519638f252c15a1c356c037d315cccf1b1284dd892c5130ecbd1572dd",
+  "work_count": 442,
+  "corrected_work_count": 88,
+  "recorded_correction_count": 142,
+  "additional_body_changed_work_count": 13,
+  "additional_correction_count": 14,
+  "status_counts": {
+    "prior_normalized_match_not_recertified_today": 327,
+    "reported_differences_reviewed_not_full_edition_certification": 84,
+    "annotated_variants_supported_pending_single_edition_confirmation": 5,
+    "additional_public_full_text_alignment_not_authority_certification": 13,
+    "manual_alignment_with_scope_and_variant_notes": 11,
+    "pending_edition_or_excerpt_review": 2
+  },
+  "decision_records": "text-review-decisions-2026-12-22.json",
+  "prior_snapshot": "text-comparison-2026-12-21.json",
+  "limitations": [
+    "保留首轮327篇归一化匹配的历史结论，不声称今天重新逐篇人工认证。",
+    "逐点异文有据不等于同一底本全文认证；明确异文注释可匹配也不等于完整选本已确认。",
+    "参考网页可能共享同一底本；标点、作者归属和全部教材版本不在全文汉字匹配保证范围内。"
+  ],
+  "works": [
+    {
+      "work_id": "0f063fa410a377c489c5",
+      "title": "咏鹅",
+      "author": "骆宾王",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "423a789fe693b4692aa2ebacd9ac830642729bb74016db5bac32f76cfcfb87f1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "be17bdecec9efedcd0d4",
+      "title": "风",
+      "author": "李峤",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9b38f30bd460a459e34ac5332ce41769ecda84f36806096a0ae7a964f5795200",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "01ad5c6a9e525392122f",
+      "title": "咏柳",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "426f0af448f453acaa76f8682cc309b2c98b80ade7cf54674c0da783cb6202aa",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "989afc65ad0c25ab2c90",
+      "title": "回乡偶书二首 一",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ad4941e4fdf3e8ea42202a6c1ce6f8ca84e0862a5de3608d87707dc99ffdc9cc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a7f135530ec93f5d9e8e",
+      "title": "凉州词",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7789a8396409be62da2002369cca28ae227d667785b0e9e2beadf44a7b1e8ee4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ba5b239194e7a1e50725",
+      "title": "登鹳雀楼",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2451496887e0f9deb70d63de7728741623f961024233b84f75a20db2ff1e45f8",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8d6101a18cc9fcbb74b9",
+      "title": "春晓",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7bdcafef238d1239cd01563c9193ebfdaef0b086171c09f252da24b8fb42bf28",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d2d4b7abdb1ce1d2c1b2",
+      "title": "凉州词二首 一",
+      "author": "王翰",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "25500e5d595dd4bd7d9094df96d1f195bda72333dd4b9d96c68a68daa24fdcfe",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ed77c433ceafda73e957",
+      "title": "横吹曲辞 出塞 一",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "65e84c18568a12e8e02dbfbd43fc2d0e1dbae867add42ee43c2cd749a685ad09",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8fe8c53a31f35834f2ce",
+      "title": "辋川集 鹿柴",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "889c0b9b7e1f1a510e2e31e5ba0f2c1aae57d39d6599268896fd78dd86fdf43c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "85bb93eb5baa3849fa99",
+      "title": "静夜思",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ee11e4635f05e17aa1ef7b7c35b7346e969fc7a0e8a6b3fcd2dd44f84d33e53b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "52d5e1cf423ec0d1b5ae",
+      "title": "望庐山瀑布水二首 二",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fb0ac81286e197e73ce60d31722368dbd6bad24abc116227a888064456ce2a31",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "21dee75a0455ae19f3e2",
+      "title": "赠汪伦",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f5fd198a7ebf534ecfbd1c6029f98b36bf1e5ce2d4fa33e60005b1345d375d11",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "24412e06506cd6d30d10",
+      "title": "黄鹤楼送孟浩然之广陵",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "30751ffd8ba9b681a52238531b2bdfe99312a4e4e6e7a2d28e30f1672964bdd3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7395101eb5f32649098b",
+      "title": "早发白帝城",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7977f5d80da04321ba208bf68bde53557752e51426a83941948e32d9ef6fc714",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9e4c7a56677cbd259547",
+      "title": "望天门山",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3b915fa746bee835033e26483161d069e234a356d43bca5567c43a5ce992f0d3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "314cd05c02ca426fa6b8",
+      "title": "绝句四首 三",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "eb55b5449504822d0e1a94acf36ad2a6604759416d9d6a681d8d335541ced4dc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9303c14f39dc4b0f6cf0",
+      "title": "春夜喜雨",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "480eaf53034cfd3d7a9e4382d63f91d9aad9a09baf7fbb5b6ee75b17bd50e5f0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "82e103452dde4d6c6ead",
+      "title": "绝句二首 一",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "16f6293399feafb546dad02b57a4dbbb7a47685c660112b664cd131593fe6206",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4a92f16bbce32869b712",
+      "title": "江畔独步寻花七绝句 五",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0da46adc2c35fabf2bfa985ed2e868ab973b80ca56e2e8573cd9107d5c652b35",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f1740c22d9de377a81f0",
+      "title": "枫桥夜泊",
+      "author": "张继",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4f7bf0df382c7e1f15361b1c97c6881d254a4bebd50b3e894c65a0f137de982a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "079a851b8a08a30bd43f",
+      "title": "滁州西涧",
+      "author": "韦应物",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "50592b9ceb0bda7545b4babd86e1b02d964662b34892e85c65d767b2d04aeb97",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "414d8c447049de6aea41",
+      "title": "游子吟",
+      "author": "孟郊",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "38cd9450b6b8d33288534ac48c7cc13ecf1d0ff75103d12d5a89e2d8410741b5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "32eace0fe709cc14245e",
+      "title": "早春",
+      "author": "韩愈",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "dea23801397ad9d6bf160430c75ccaa1f01a8b028e35bb2e01fedf28023ca518",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6e0f7e9725ffa3dec8f8",
+      "title": "望洞庭",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a5463de513ad88ba9e88a04db49b285bf434a169c18891daabb3f7fe11bf4ae5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6f3848ab7b6a7806f432",
+      "title": "浪淘沙",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "340f780e05b4df24585e0704329504e1bc4b1ce06b947147c7424eff2ae1244b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4b483cee5f8d41f2356b",
+      "title": "赋得古原草送别",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b6f9ea0202c589df29bc029f6f66670bf5b27b4fb632a7b0778c3d1e2d90bd85",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b8a58ce7f76ae170b297",
+      "title": "池上",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1817333bb53589a6a93f9216dcf7c03f6d305c87bf467376f1007d260e8f8b84",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d012959691e973ea91db",
+      "title": "悯农（其二）",
+      "author": "李绅",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "81f6fefb0205c88776004c13d6a5d1887b107d8b27b520105a6eb87f5e1a383c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "04fde7843cb0a1eb58e7",
+      "title": "江雪",
+      "author": "柳宗元",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "319672948a35f9011b74dba0b4da40716f38d0cf8d579bd65821b08a26ce7e46",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ed6a14c0a346cfdc995d",
+      "title": "寻隐者不遇",
+      "author": "贾岛",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a6ab903e88a6fe05c2f0491e911c9ce93df6375e706ed0cf59b84da4c849a932",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f85aec7c26544ce10b4b",
+      "title": "山行",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e71e97084f370b973be4b900f2faf9be21c8de50ade9d514c007199b55ab59eb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "98613edcaf320a8c45eb",
+      "title": "清明",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e15262a2ff6e3ebf12a0af2869928b081d52207de000fff7e7f49da1d8461ab6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6555213b83499e6c2f2a",
+      "title": "江南春",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b5c725d07460c07bd69d515f40a518d1832ff23ce2c55fb1faca138d7a3fe077",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d36cfd77502a7803ce27",
+      "title": "江上渔者",
+      "author": "范仲淹",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8ca118ba5f6d7c2692b662d9c9457ce650e207950c7eb1953f18de29743da0a7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "892f5bbc022cd1c2b908",
+      "title": "元日",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6675c599d87de3e91a981dd7db7a0931f472d740adc147b52987bab590d29fa5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d3280aee01f86ecb0f50",
+      "title": "泊船瓜洲",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "038fba480fb2d82cf3e223f52e3649385cf641ef292ae1c5eb737c1d2b60231e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ae4f38afec0df2582f27",
+      "title": "六月二十七日望湖楼醉书五绝  其一",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8d6e199cf8163e460ba6837301edf358b5b0165789228431d3496be65b3035bf",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "bb5a2456bf54974501ba",
+      "title": "惠崇春江晚景二首  其一",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e04fd1089b2be9736b6b47a4802bcb67b4fa9e956443d015fac299dc1c7c0bb2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6fe1fdc607fc9e951526",
+      "title": "题西林壁",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a1aaf189f6ea88ced88ad7679591c4244f9089f2607cad23ef7146bd53deca80",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "40efcc37745efd14f828",
+      "title": "三衢道中",
+      "author": "曾几",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "65e77b0848a5f23ae6a2cc62b10e25802000e3cfde8a9354fd0ee1840bce4516",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c4cee10c43ddb7c6efd9",
+      "title": "示儿",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ff381f42062ade77eb1fc2366966aad3577bacad771168a828bb16a4dd85cb1d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ad47060202f60ad354f6",
+      "title": "秋夜将晓出篱门迎凉有感二首  其二",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4f4e6a3dea61b0c23b9809941b4212ba71ee19e4fa5093dd0370175df191c616",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9147c09f72a03ecf0383",
+      "title": "四时田园杂兴六十首 夏日田园杂兴十二绝 其七",
+      "author": "范成大",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "bec980bed206cf07f44cc6815c3ffe2a1294d722eba00a8f4b67b9c2e69b57e1",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "0df4bd45cf991d31e86e",
+      "title": "四时田园杂兴六十首 夏日田园杂兴十二绝 其一",
+      "author": "范成大",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a5fb2d63d464f05e8298cbe03efebe3bc903bda8589fb3e029f4178ca467db8d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1c97e9e09539c06814c2",
+      "title": "小池",
+      "author": "杨万里",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a8cd3863d7970a695a56f009ba39547b7dbe5ab8c4cc6c2bc595f14dbdec5fe7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6be15990c8be232ea50b",
+      "title": "晓出浄慈送林子方二首  其二",
+      "author": "杨万里",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3576e352854fd4b2547d18dbf98d02b11fca73cde9ca3501bdce2aa97f7b9092",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ddb085edf9a96c731e94",
+      "title": "春日",
+      "author": "朱熹",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "faab76e2f4ae03d99b9a504ddee49fe09f73a6d09d77a7e391c9d9650b3c93e3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "64bb0ea9572be51c9139",
+      "title": "题临安邸",
+      "author": "林升",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "8c8a936e1bcfa2ae961298625f596ce170461bbdf5840735a19862b379b929ac",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "cffa11521926f343455d",
+      "title": "乡村四月",
+      "author": "翁卷",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f24342b7f20b70d16be990942d3b657b18c2f82276a4fae1580ffb5d80248345",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "97e8c99014891b2c483b",
+      "title": "关雎",
+      "author": "《诗经》",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7a55147eba18a953c75dec921f5b844d79da2949c326edece11ea38c87af862a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ab772de99ad93484b077",
+      "title": "蒹葭",
+      "author": "《诗经》",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8cde5324775d26727ef263f1ec26909ce2ce3ed519f2ae78d35c7ce6dae39f9b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "165408809fa5c0a44b67",
+      "title": "观沧海",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b1cf488bb4da5c06a42ab8f5dc55268d8b9562224b2ab22a293f89a971ff043e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b25b60f97defada406b8",
+      "title": "杜少府之任蜀州",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "863ef5e1dd331543ea6ebe80395027669f6345709fd83234b0512ab364a24a8f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0f00a0aaf101e5dd8feb",
+      "title": "次北固山下",
+      "author": "王湾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9aa583cd651950a80151de02af3cddaaccea3e222546442d85f3e91d442fae91",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "306fe612ca162a0262e0",
+      "title": "使至塞上",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6ade6c76339736da4e73e2e4dd4d6ce6abd9c2ff981994749022763f00d4fea7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b20ddf36194f2e654b65",
+      "title": "闻王昌龄左迁龙标遥有此寄",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a57185c2329d561f79c4286fee1dccb00d2f049f1fb54ee7f725ac819ded2261",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "49f35261c8e20ded877b",
+      "title": "行路难三首 一",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "cc368fec8767bc2de8e166b6fddf0f97779361cebd4cbb1622d3a3d71a27eddb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "02c14e171535ff173021",
+      "title": "黄鹤楼",
+      "author": "崔颢",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d22bc066a3a5101d437f33725fedd27eb7cbaf0ee86730a395f564c63a92f6b7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ec377484c7110cdb3f94",
+      "title": "春望",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1bb1cf6e7e27021e3f320f86b9c0e435903fd4ac175511a477a207502945599a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a608e75286535f59c85f",
+      "title": "茅屋为秋风所破歌",
+      "author": "杜甫",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "bd98bee0c281552501ca2163a06236076fba382cca21d67ec1f01d32bdf877dd",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "db417f910f45356addce",
+      "title": "酬乐天扬州初逢席上见赠",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "48212471594dd101acd6d8562a0b4604d27e74becc19c1574f6ae0eb1dc386ea",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1419ca4fafd483e1a509",
+      "title": "钱唐湖春行",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4b8f6dc84cc068ce4668cc1ddcc38e6db8b2285a2216d8938d1be84e6194ddb1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ee0164925c64af1048a1",
+      "title": "赤壁",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d93bc713860e0c115058289676ef2d2b559cd3900b8705e49a726b1302314f7d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8a436c3066aa6269d0ed",
+      "title": "夜雨寄北",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "984a8511395aeaeaef8b4f7a46ffafe2673c522c7f0fc9b24690a59fc8353180",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e1084c3b32031ebc5e3b",
+      "title": "无题",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b03a6c230f4c272f7ec713e301d6dc240ab08d30c2394e816110b20a8014b5b4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "61d8a87cc0cec629e0da",
+      "title": "相见欢·无言独上西楼",
+      "author": "李煜",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0acb8d716980a0324ca7b5e6e5c6c1b5aa5ae7a06dd9274cb3a0b63a5e3498d7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7ff244fd6f0ccb760ac9",
+      "title": "渔家傲",
+      "author": "范仲淹",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d133405468fbdf489587799d43819524c6aa164dd6bf3e36ed3a846f56fac5b0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "99d67890e335566a6e36",
+      "title": "浣溪沙",
+      "author": "晏殊",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1e4c939f6bd30f6449f24686138216ea430d53f1cbfcb531ff9eeb28b605c489",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d65d0f92fc35bb6bc41b",
+      "title": "登飞来峰",
+      "author": "王安石",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "7ced4d74926dd1244d7508fc56a0115609110e2c6c0adca37c807a849457fe9f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5953432cfe9755e2e493",
+      "title": "江神子・江城子",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "92206b95ab7897fa7410bcc05a89034f52b32f40d74feb99dba31eeeb993d13a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "df86e56c992da44f04f2",
+      "title": "水调歌头",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ab4122ab6d7077f6186ceb62e5479b4140f3fca44787900fe4ad42fe2c3625f4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fafda40d967473f29360",
+      "title": "渔家傲",
+      "author": "李清照",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "7a58b21c307d73a60879c70e4ddb1ff0d4d658b2a24ad8d659814155985b5af3",
+      "decision_record_groups": [
+        "disputed_reading_records",
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "8f893907e94e7a8c80ab",
+      "title": "游山西村",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c46e08e90a7e983da664d21f2465a8930cbc6e22e75858b93a21fb2e67861df0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "596b6dadf2595aab0e65",
+      "title": "南乡子",
+      "author": "辛弃疾",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "703c737c16e47c37422bd50cd66c4618fcb361580e360d8e6a97d44eab181c4b",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5a1b7da6cccf223f5f08",
+      "title": "破阵子",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "be01e757c835a69ce60ea1de65e25b18e6adcf224a411dbe389f94a53ea8cb5f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "527cc759f468954e87ee",
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "887d875d99397f4e38809e0e07d58e6edd135495ab8fd1f09f7241eb5efc719b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "18ae2e3e7d9d2c67b32f",
+      "title": "静女",
+      "author": "《诗经》",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f33ec1bb990902978765c343cd7bcc9026eff3224a7aad8420165ec59cd0e883",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6248eabdee24a62595cf",
+      "title": "离骚",
+      "author": "屈原",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "b220df8fd47d36dc951be04a9693bf9591673144b41b60edc1113f5b98731997",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "title": "春江花月夜",
+      "author": "张若虚",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "170c703c22ce03aa53e4d22690b779f76059a87e93d1f5896b3910b99713db3a",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "ff0f033f5c48b6f3df6d",
+      "title": "山居秋暝",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "19d3dc75e2fea2637e6f753173dbf2d960584a376a6691cb8ddd8a6009feff30",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c8dd8d6451314bc23248",
+      "title": "蜀道难",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "604c2c1690180808b8d66d957da15be1cff6619911bd7c2583d6bbc9ed86b028",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2ca834f0893444b41bb2",
+      "title": "梦游天姥吟留别",
+      "author": "李白",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "71437921e05756f3b5b5c06c5e2a3e58e268e7fa15f362b7675b26fdc5456d89",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "f0e8388c792e14efe4ee",
+      "title": "将进酒",
+      "author": "李白",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "51087e8af94917c07b98eb4e99eccc3ef67a8e7b1311b78921211e491bbfb197",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "dbaf6ba114dbf0ccbbbe",
+      "title": "燕歌行",
+      "author": "高适",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "2e3436eb98ea46a6bc5af9a7f46f79776b80c28d5b381e154e5476832fddb156",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "162b3bfaa67e9958570b",
+      "title": "蜀相",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6acc01de674e559fcdfbe1e3949b498493103b3f552b729724a73b8dbf7f2348",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c3701d5f8b6d0cccfdcb",
+      "title": "登岳阳楼",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7594c29a425b15befefa0654d42b6f1ebca1967d16710ae257c2fc25a4d2600f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4a6bef30b312af1cf9dd",
+      "title": "李凭箜篌引",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bc8ba41a89909cde64e0c14c4fe22d1a9078779e0eec4dd04ce0042bdc2719cc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8825feecc0d052c983ab",
+      "title": "锦瑟",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a8ad89a59d299cf6164b93a15ebe1d99fe95682072d6f84d8a2cd3052ef19d7a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2359efe77451b66c2623",
+      "title": "虞美人·春花秋月何时了",
+      "author": "李煜",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9eec16323d52bdd78f1a8127ae147072325f311e3ef4eca6ba534dbd4d74dddf",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "df9a98de6db14818935a",
+      "title": "望海潮",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a8f3ce765188025f14457b76bee6b30fc723796eae51964a75a15ed1d29e6512",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "683cc2348ee0fc039873",
+      "title": "登快阁",
+      "author": "黄庭坚",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b0f97b9a4f7d998518de48ebe6287c8aeda318ee3281b4789c8fefc646113c53",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6e9c189a0b82ab52c82c",
+      "title": "鹊桥仙",
+      "author": "秦观",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c2e3bdcbb0974444e51d3e3f95104ea6d5284af933357d17a066aaae8dd95d2d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7ce6322d55713e160a60",
+      "title": "声声慢",
+      "author": "李清照",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "10f05e621d557c98e5038b4dc7a7a58f4b0c46a36a1dd21059ec5f50ce5202a5",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "fd3bd1a84366d1b07f98",
+      "title": "临安春雨初霁",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "79ff8a027a90fc8c876104f4b8fb3d12d1602a27314f54a4ec38a6380f1168d1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "adcd0833a9d032e06163",
+      "title": "扬州慢",
+      "author": "姜夔",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "41fba2930d4006340895c9ef5e17525ec0c254e24d71a4a36023b8a855a6ecd7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "83cb13de2f4c4672d394",
+      "title": "贺新郎",
+      "author": "刘克庄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "970178d34ba9c397b6410ebed8b111d827f820c316cb49f40b811cba042a39bc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "36f5b8644ed3cf8ade84",
+      "title": "古朗月行",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "700516a8beabb2f418d8ff6727ae139c60ae2833c9721f89a551e8e69e9b7753",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "cb01cfafba41fcd33a85",
+      "title": "小儿垂钓",
+      "author": "胡令能",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a361d00b96c1d1d9fbf44e118081795d5ce85335da11fbdbb9b4767fd8d1daf6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c37eca006cd909714588",
+      "title": "夜书所见",
+      "author": "叶绍翁",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7ee93a9e3f3edd7f63baa355bad664d4cf81f2e11f39a1f5b2d1ad5e689b8451",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e25fc3667241ff912834",
+      "title": "相和歌辞 采莲曲三首 二",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fc234a55c2cc45cbee9ea6932c9a2b6923a849ea293dc8209b979b08d16d71ec",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ab7a7e453df64d3da70a",
+      "title": "九月九日忆山东兄弟",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "197f52905a9be419a3189dded1ca4f3deffb84dcbbe43fea510c7cdf1fa5beeb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "274a46af373b0370b0a6",
+      "title": "大林寺桃花",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e4982966ba041fe900e82b975fc92a0d5d4c30cdaafa7906a52c93b3ce22215b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b4b88419ab2d27b2bffd",
+      "title": "赠刘景文",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "45289b8cf3e8c63c45d8153f8120e0f05da6a610a7abea651b09afc7b5fc9d3d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3e9b2f0f2ffe7dfc8f8b",
+      "title": "嫦娥",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "233bcbab16c9ae62effb150d5b54a8ee2aed089502451aa66dba11c757345cc9",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "738cfa55ba66fdc88d8a",
+      "title": "夏日绝句",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9304dcc9a7f43b96bbdddbac972e36140dd9d803e4446a09688bc079cf170393",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1d25a1ffa8c22d244ebb",
+      "title": "独坐敬亭山",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0452d0a1b8d743c75052bf9ba0bc1deedb2890c7b2d04f8a6aa7bd1fbcfd75b0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7a561fcb675800241b1b",
+      "title": "乞巧",
+      "author": "林杰",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8b6cd0c44e91197db7792814ffec027fa2631004fba5bd76034302eb5dd50daf",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c3762356355b9fdd622c",
+      "title": "村晚",
+      "author": "雷震",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0ff23373849bc5ec81460027d17c79ff30c6b99aa082b24513f1f1ba27be2956",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "49a27bb1f2b050508c44",
+      "title": "鸟鸣涧",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8081b8e0ae6b2eaf5cbd957107ac2e2bfabe592d4f0988b077c8d225d08dcf24",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "df9f4b65201d6d91334f",
+      "title": "闻官军收河南河北",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bf501c17cf6ff2fc0cbdfb9f614eea04feddc91f2fb62a452ff2e616cad989df",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9074561980a762700226",
+      "title": "宿建德江",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4a7f513fff6b3b449619e66cea51eb66608afe9886d37dbd24d250b8154aab66",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c0cd838c6eefb3d11fc2",
+      "title": "观书有感二首  其二",
+      "author": "朱熹",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "41d2c5990e81476d060f849a070a51d77646dacc09b414d9c2e160ec4328b38c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "eba08fd2dc3c9f1aac2f",
+      "title": "送元二使安西",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7dab112d75b421a04ad190b6cd66dbff4ef64a833fc304cc5a959fd16ea836c5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5302bbaa4ab7e6e16728",
+      "title": "寒食",
+      "author": "韩翃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4924233e504a26bceba582c8f33c6515bdbaae726ee758de88fcdebce7b92a50",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6de331ba998ad08a9fc4",
+      "title": "马诗",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "827ae37cd396de93ecda766528b246b5c079f5d5bb12a36496a89b3b1f3537c5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b0193459b5f4d1d73493",
+      "title": "游园不值",
+      "author": "叶绍翁",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e0ecb65e565fe586933c2b9c6bddf819e71eba3de09470d292ac3fd670de0b83",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6afa54c363e15437a7c7",
+      "title": "浣溪沙",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1ebb197670d59202667c9372b6a7dac9404fc8829b28de55c9ba41d928a4057a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8279426b267da651fc02",
+      "title": "清平乐",
+      "author": "黄庭坚",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c36bd6ebfd56db96ff8482c85e0f7d44783d668f20a5f31b8de8263cd9a58eb5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a166fe31b8f5b7218c7c",
+      "title": "浪淘沙九首 七",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4039f5b5ea9052ddd37e666107f21fc8f0bdd6a2a1ea0dd4f9d9c7055622ea39",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a750a61a1971ab09af51",
+      "title": "峨眉山月歌",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bffcdfc0df8e9f9330642fe68425f9838a42104eab7e5877f1da45f47a58657a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6d3a14c91aef841fee9e",
+      "title": "江南逢李龟年",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d0305b3cb295fdd53a347e2e349b5c1035fddc0e5d75e77eb2990203a2d05865",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "37bde3373bc7b00a8430",
+      "title": "行军九日思长安故园",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f67d107c99390b747f0240e5d23089f18af8a6775876607ed32b4fb6c86952f6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c9b5d5bcfef1ad7f2e59",
+      "title": "辋川集 竹里馆",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d49ec6da58a828c0992923233a8f74492fbac7dadb20b9ca6b05807cf1d6d22a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8890dd206669482b7d6c",
+      "title": "春夜洛城闻笛",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a3c67b71d65907b446de637064d5edcd07e3e28d1a46cb20f2963b2a93c9544d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d0e398ca8ef2eee4ba63",
+      "title": "晚春",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "41e4010fd8562c997e9c57bae8c59457d52f99684d397623c22066155966dfae",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "1c95ef21afe7c3f15057",
+      "title": "贾生",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7f1eb6143cb7e9f1a70f142638bd10a2c02ce745678a6d0aacab2388f77a2560",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1c502340a948a3cd669b",
+      "title": "约客",
+      "author": "赵师秀",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "45327e2f7c8ef53f6bc538c59f10c946ab294f2abeb38e3dae3b70f1877f7175",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6d6e44e8241bcc6fea92",
+      "title": "野望",
+      "author": "王绩",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "aac8bfd0bd781dd3251b631f6aa97210239b44f349a69566cd5aa44bd01d1bfd",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "bc3156aeb72e8c73366b",
+      "title": "渡荆门送别",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "56e4d7fada1a1b9753097337e72d8fe713a119b4f7d40ba1f669188159c29faf",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ee7cf72e54d3fe311013",
+      "title": "龟虽寿",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "814c8e0cf0d71865db077013af69993582a44b5b2d345e484e656dc8a57f1910",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7ce6499b45e6c589e8f8",
+      "title": "采桑子",
+      "author": "欧阳修",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0ae7a37df580ab7445305d1f8f1719313978ef9fab4fdb837b12d492b3a1e325",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fc5157309eb31bc11b72",
+      "title": "相见欢",
+      "author": "朱敦儒",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e398cd27e943b2bfd7fa2d6deea50f0ccc7ec19b0fb08a19f0cfa8818a07fc86",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b7d78ed5f4b66844a487",
+      "title": "如梦令",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "66ce77dfaaeff5c5eeec01fd832ed5378a3e697af76452cb0f9ac78c6efda181",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0be4a7d83c304c74ebb2",
+      "title": "石壕吏",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a57d4c0b822d3a6684a0deeade0cc6a2abe18b5a3e2397e49da980b41145d78c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fb59fb28b38e2b5bd905",
+      "title": "卖炭翁",
+      "author": "白居易",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "62a01feb60fb290a982d3960f9a634b237c454e9d19be947867d15e94bd7290d",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "0c45b169dd142d23f875",
+      "title": "式微",
+      "author": "《诗经》",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3f40d9ea8f85e928be924c538a503634e3f90b49570afaddfbf06a0f0f3869ca",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "db1204ab85f855df72d8",
+      "title": "子衿",
+      "author": "《诗经》",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e49b335ee0d35a03f8873281c1e52069eb249ef6ea6f8c0fd35ba85eab55c97c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "39e780a4a86850a78f4d",
+      "title": "送友人",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "5c40e469fa741ad878c270c7ad223316dabd7a88d634fd7d5f5a44cdf08232a1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f94f05d9b491fbc9dd87",
+      "title": "月夜忆舍弟",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2bbfb468fb256090cef7d706dd25eeb114fa029ff40a13686c2a2863ec6b7660",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "48760d7d16ad5fa56610",
+      "title": "长沙过贾谊宅",
+      "author": "刘长卿",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "60034910c19f256ec81f51554597999be312f1e1a852ab5eefc502312b5952be",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "67ab03c1277506fce863",
+      "title": "左迁至蓝关示侄孙湘",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "02edcca911eb1d854f56a573d8595f5c580f0621efb1ab428778f9552a8eca54",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "686369cfa7e40784b851",
+      "title": "商山早行",
+      "author": "温庭筠",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "840079040f4016ea86bce33a38e96599f8c96ff5ef743ba1479d797e741e261f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4b20adf895a69b3fec03",
+      "title": "咸阳城东楼",
+      "author": "许浑",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8f5bea5c29f9b7637de9f414a79910d8cc7897f9945dde3533f7aeaae18946d5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fb952e6c9d45c7c95b08",
+      "title": "浣溪沙",
+      "author": "秦观",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "aef703ed888438eabe3b6d34c7a469bad62f6c6bfd7b57275e965ed4b456d200",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9385f9b8b9c0b035b9cb",
+      "title": "定风波",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a8ca9b8cbd37bb9c089f15057b4e7935ffd1d14620ade83c96dcc3d9958b67d7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1f39d0b5d652c1b3211f",
+      "title": "南安军",
+      "author": "文天祥",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "376409bd90e22c63d4578bcb2a9b7f8bf2be7966a474671702d0eba3b4d100b3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5bf10089ea33bcbb8978",
+      "title": "插秧歌",
+      "author": "杨万里",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c3e925239707edc1dcb976bdc7c91ab4b022435714b61cd78e6e47a8a7a42e0c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c81196639590bd14ed53",
+      "title": "氓",
+      "author": "《诗经》",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "0d8aa31178037ccda428ef8e704cd627ee672f7aaea7f6ac78386c03e5f66e9a",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "60d7859e7a257c8b3518",
+      "title": "相思",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "534abb252d326843329a8bef89cf58e5e7e90d0d740b9a764f174f4f0e4a0e92",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7cd5150f4f751ed69c47",
+      "title": "月下独酌四首 一",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7b120709beaff7a43151bf554a01cf3d03f467789cc731e4269825f433c9482b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "43ace1d90c603bc0abdf",
+      "title": "长恨歌",
+      "author": "白居易",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "annotated_variants_supported_pending_single_edition_confirmation",
+      "current_text_sha256": "90f8df2a72b1feaa4c7272fd41322a88c5c87383627a98416560e9569905b592",
+      "decision_record_groups": [
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "70bc8e24e3727eb1bdae",
+      "title": "乌衣巷",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "93bb29946d294c3c4a4d06305b19e233b7f213962ed40e77e8e2381d203d6b49",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d85fcee2b67cc37c1e6e",
+      "title": "秋夕",
+      "author": "杜牧",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "annotated_variants_supported_pending_single_edition_confirmation",
+      "current_text_sha256": "e57974dc7ac0fd0e2513ccb87e6a7ca21ab719ec195cd28eed6860c141e0d758",
+      "decision_record_groups": [
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "7c507de2e163739f5cd5",
+      "title": "无题二首 一",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "55bfcb3c98d4c19d9d32636f03569d396385bfe492a83770faa34e59a5b2ccb8",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fa2d29f6327edbf6a1c4",
+      "title": "满江红",
+      "author": "岳飞",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "annotated_variants_supported_pending_single_edition_confirmation",
+      "current_text_sha256": "3d2e08a708b9773bd90d4ed63e795d74d71b7ca7bfd42429b6f9010618e54d98",
+      "decision_record_groups": [
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "908a4ad0d85ac2a0ab1d",
+      "title": "雨霖铃",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ac3c977e731a55d5e38379ba222f9f4c11a2a5761b2fd1c5ff287849f68a7103",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "093ba803c0809ff54840",
+      "title": "钗头凤・撷芳词",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e246e73c234e4b79f21725e0d11cfb80ef77afb58ec9c76bcd4d01af710e97f4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5e3057d5f7ec5fecb280",
+      "title": "一剪梅",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "57076951572a2a4a904db664257bd36d85894d6813d9dca9c4a99ca9c3f14cae",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5fae0309461b1cd7031a",
+      "title": "曹刿论战",
+      "author": "左丘明",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "3908902a2ce476db79bf20324ec719e378f15747f9f6ebbf5e9bd1139e5325b4",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "f57bfe51cf8c9c79b893",
+      "title": "烛之武退秦师",
+      "author": "左丘明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4812e9fe1f2f352f6101968d99c1fa47dc3d082556c8a5a88239c16da89661ab",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8bc4644542e6da70c0f2",
+      "title": "邹忌讽齐王纳谏",
+      "author": "刘向",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "eb94154afd594340ff098c349a8ea622505cde307a5db1826ca45b42b259befc",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "988166cdd056bb05226a",
+      "title": "唐雎不辱使命",
+      "author": "刘向",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "be4bec5f8434132d17e80586cfe204da16c739c497c9e48de58e7c5b824b3773",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "63c464a7f19dce2ef2ee",
+      "title": "屈原列传",
+      "author": "司马迁",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "af28588e15cc0fed361f763c2c52d2f0979766aa7ce0f19017ff6436b904780b",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "34f2e4d0d2e83435828b",
+      "title": "陈情表",
+      "author": "李密",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "e0833b79fab51b4e458355ee731fade440359da2f10fbf9dc5c6bfb0dfe9190c",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "ed204c3003160f08cb9b",
+      "title": "兰亭集序",
+      "author": "王羲之",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "88345c30d91ac290decf413362bad7339703b35500a97c46cafc9e3028091f2a",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "0cde3fe7909d93dd782b",
+      "title": "归去来兮辞",
+      "author": "陶渊明",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "c4aed05d70e73face7b0d026ba9b11ba2d34ce45e7aeee1a9f4c69269f914f1e",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "66eb2bc13e8485ca8177",
+      "title": "桃花源记",
+      "author": "陶渊明",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "36c1347d813f3f68c857546d2e316e542366dc222e0894b0375f0ef2d45f74a8",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "9c066bb35fe23aeb181b",
+      "title": "谏太宗十思疏",
+      "author": "魏征",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "10254d5f1310d3990a9500fcebdd5920455313d42d334e0a3340a59306669db2",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "a06a195b83ba03646078",
+      "title": "阿房宫赋",
+      "author": "杜牧",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "2e76d58f04e0f6c047b7716f3af6d8b898ba8c176ed9253e8e4e66c0684c6759",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "d5b7f32dc09ff7adff5b",
+      "title": "师说",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "fee89db7f2847f0480f2e0857c7d0ad02355e59758c4a42a428aa131497b7b4e",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "f5ee38edf4923e0d460b",
+      "title": "种树郭橐驼传",
+      "author": "柳宗元",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "e54cfa88f09866cc1bd7f41d92e8dacd9de58b94490009ed1d3434521b29651d",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "30756393b85eb8e324a0",
+      "title": "岳阳楼记",
+      "author": "范仲淹",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "01a58800520e9fe3725bb498b76770f2a94f86ee26da5688ddae786adc378fbc",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "e0f5847bae59811f72df",
+      "title": "五代史伶官传序",
+      "author": "欧阳修",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "bd012dfeb52d92b4138b9cc7d3589f8f59695773eff16b131cf6bd46309bfbe4",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5139ed2fff57b91867a4",
+      "title": "醉翁亭记",
+      "author": "欧阳修",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "bc4e19c278f3374ea048d650cd74916db384e23484a723c2a52495acf91f046b",
+      "decision_record_groups": [
+        "public_course_alignment_records"
+      ]
+    },
+    {
+      "work_id": "c711405b155059c6e464",
+      "title": "石钟山记",
+      "author": "苏轼",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "b3fb627d3a52c04cf225e5247c69285c3f817310c5bdcd482c8d03e401dc2e56",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "b5984ed1f6443f62563a",
+      "title": "咏雪",
+      "author": "刘义庆组织编写（《世说新语》）",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a830729f745cbf5f3627da87c699ba0497ab0db764add3fcec63d8e8969f04e1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ceeec789e9d82385b8c9",
+      "title": "陈太丘与友期行",
+      "author": "刘义庆",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "20a56002710b5bf52c89cd7005fbe23d078ad691c75fc046dd9a9fac01c22c4a",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "c5a61b17bac36bf44023",
+      "title": "《论语》十二章",
+      "author": "孔子及其再传弟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f33dcfba6897b55acb394ce883cd6427910700de0d1b11a85d2b309e34384917",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f844901c9f8c5b929e33",
+      "title": "诫子书",
+      "author": "诸葛亮",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "8bf770789ffb70de9aab99be7dde4651a775d9315c3ec4b5ee8270bd1274e8ea",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "d339f3b834b49cb0d051",
+      "title": "狼",
+      "author": "蒲松龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "08fbb2e0e5283250e1c3a2a2b356ecb63b498fee462e5f989313611b0d23df6d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "57fcc91d41b3238b729d",
+      "title": "穿井得一人",
+      "author": "吕不韦",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "93fd48389aea4dc276b73ec601e192dc419bfd407cb0574aa6a0e6a2c8914e3c",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "3b9a1c42e53c5b898091",
+      "title": "杞人忧天",
+      "author": "列子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "349827b0cf0636df15388fd586471e6367c133f44de85f5034de6152e17053c5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "bfbab14a2f5e9f24c9b6",
+      "title": "孙权劝学",
+      "author": "司马光",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "667f066b156991217605c6aa99ef5a0ed93816ba23d35dd69d7c653ff16b0eca",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "498a4867274cda25cedb",
+      "title": "卖油翁",
+      "author": "欧阳修",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c21e159f6fd5aca31636919c0b6d5ac8d89faa1a57b10df37aa5bab7e6561f55",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "689a76cd9d1b770eff50",
+      "title": "陋室铭",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "5f6a7f20850b4433d0bccf61e51f17854e9f695f0c20d15d3f0f3a9c8f8bd559",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7553c792289f87044fa2",
+      "title": "爱莲说",
+      "author": "周敦颐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c3ea9933a6b959dadf6c4602616ebad30fb6985c44c88b1535036c7e852d1f43",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "32529c3385ee20cbe1e2",
+      "title": "三峡",
+      "author": "郦道元",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bbb86dcabdbdc903e744fe314f090a6201a7cbcd1f43c09e10fe244292550f37",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "92c853760a1fd35ba7bb",
+      "title": "答谢中书书",
+      "author": "陶弘景",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b8bead939cd4862b8e9e9f4a5b6afdd96db9a703d58ef87a76c90870f3439739",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3fae874587a400a0c565",
+      "title": "记承天寺夜游",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3032213b1bcab3d09769ed4f449d4b6344453ee42d9550685f0874499ef8b649",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b08b972dfd1894e96789",
+      "title": "与朱元思书",
+      "author": "吴均",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "26a50d9da5902d3dc8abd5900d988e4b89d3853139d612bd3c42f6169cfa4a8a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d0e85df267fe6c40d175",
+      "title": "愚公移山",
+      "author": "列子",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "d87a7dec6472e3058f2e3e5fddf8266001e0a8b3a2ae90ac063a9962e19e1c03",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5e46416c4a417f79a7eb",
+      "title": "周亚夫军细柳",
+      "author": "司马迁",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "00e1c3f4bedfec782d99a6876a2af1128849ed0dcbb7cd0b9e7cfb39b4742548",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "60e8c3602b59e3f1c86b",
+      "title": "小石潭记",
+      "author": "柳宗元",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "f9500b5b4f9cb69e9c343f935ef8e87de901df9bf4a4eef253c9135de3bcb0f9",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "54abb52f8583ad5c6528",
+      "title": "核舟记",
+      "author": "魏学洢",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "84aa19b6d25c0904cf4f4a7b5eeb021f6b14817e6c9cda43f06bdf8eb51f6cea",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c8f01c9e769072adbb59",
+      "title": "马说",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "e58eb2b5c9c783872d69242d2fd3b1e5b4b0bef48227bb05a69f4105a98c174b",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "d0ebb21fb1ff28829488",
+      "title": "湖心亭看雪",
+      "author": "张岱",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "db445b93bf7c3f7a7f3cc49956fa4f50b613eac5eb624118e6473f1799a25a34",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6e14fe2373d7e4d9fc93",
+      "title": "鱼我所欲也",
+      "author": "孟子及其弟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bdfdbd2eba6fee9a8b75d1eb6a54d4fc26ce8392d380d733498c55197ccb8959",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "358e85fbfb7ad8ffa847",
+      "title": "送东阳马生序",
+      "author": "宋濂",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "92f9b7c1e98d2d355c353564168391ec290df8399183184ab7e9577bb6768a15",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "77b2d04ed23716bebb4b",
+      "title": "陈涉世家",
+      "author": "司马迁",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "836c27c7b62ea3d199c479829939b763d65184f8126e649dadb23564b0cd4596",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f870c2863939e3faea55",
+      "title": "出师表",
+      "author": "诸葛亮",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3de0e9705ebaa1bf9c28eef4c34121ebb8f0dab3df15652459911e921a298938",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b0f3dea5607f38a84090",
+      "title": "司马光",
+      "author": "",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "707045c4457c0ac6a3bd0e3374ee370cdf247754311c88615736c505b540aee5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b6607c77ddf46c13ef9a",
+      "title": "守株待兔",
+      "author": "",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c22dca142f0d166fd2e048cf52ea11d4bc6fcff60432019827497c9983d2faf2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f2b9692d5acc05cf7a6d",
+      "title": "精卫填海",
+      "author": "",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "450d4d492214351591812566cb469bf7685f3f954df82b1763bcb1a015f8592b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "843689be89a2c7ff033b",
+      "title": "少年中国说",
+      "author": "梁启超",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1705cfc187df5963bc6ce0a465d245fda48b0fe525406f89425b028a3ada598e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "106789f197b589eed2aa",
+      "title": "自相矛盾",
+      "author": "",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "af45a7798818a3535058d837b9d0cc55961dd37ca45d7ace09a00d3291cb267a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "538ea473b517af0eca48",
+      "title": "学弈",
+      "author": "",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e832009fd9cafb1abe157015e1a66e605b2b0d2e2a5493917c40b781212ba00f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2154c15c8cfa5130a206",
+      "title": "登幽州台歌",
+      "author": "陈子昂",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ba3a42a7c96bb06423843af99ee72075e17b00522a4bc139ea1bc0fc782d26a7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "54ce6c115ddf7f0e5c3a",
+      "title": "泊秦淮",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "52eacc194054b7575065ef8109b528f95b6f0a6c8ac7b5f2de85138789d20c2f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "907852c0dc405009d864",
+      "title": "逢入京使",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4cfe4f9c2f3a11a01d42030a662f1ce64b9b50198c255e21c6c193c148816e33",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "88c122ef34867fa008bd",
+      "title": "雁门太守行",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "31cae38047462caf0c4f83602241b9a4f97ea6a193434284661bc9e4f0beed00",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "17daacdeeeadb484ae95",
+      "title": "西江月·夜行黄沙道中",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2d6b04d9a00390bd4307c8bd259d38f5417cb4e0ee13516093d082632ffa552b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "44392109c7732b205f76",
+      "title": "念奴娇·赤壁怀古",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2d90e6684810eca948bce93e983620ce937da0687d6871013880cadfc3af8867",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "574f09a598c44e2f74d6",
+      "title": "永遇乐·京口北固亭怀古",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0cdf85a7e0e4ed1437a025d8a4be1bfcfea370d0d80deea9e9bd807a1f160a4b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b660944951581d00a23e",
+      "title": "天净沙·秋思",
+      "author": "马致远",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a19345a7eb42d5829256c433e6fea8122cb18deee065b389a8fe042ddd2ca3bd",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d9eb216dccb4d0129f19",
+      "title": "夜上受降城闻笛",
+      "author": "李益",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9545f67b6aa6cb143e4197d6aefc2d17e0e186087386dad356d5ea97b6ba16ac",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7b8e1155d2ea09cc8f5e",
+      "title": "秋词（其一）",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "94e0a98362c65b519ed1def9e8e2d61347b9d64e7d1965e6bce3eac1094d8012",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "203d1186156b7a1af4a9",
+      "title": "潼关",
+      "author": "谭嗣同",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3cee2b1322a303218e2d222944bdb2959877282aaaf712a24fe92bf01e04f6ab",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b38b694bc753027328c6",
+      "title": "望岳",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d1bdf488cfa749103fe5b01dfd045806112924c993afa228eaea75ec1fbed05e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d89092fa251748e97be6",
+      "title": "己亥杂诗（其五）",
+      "author": "龚自珍",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3d25399a98e8106c71451d151d532ae0a5d190ba8bdf46d6bc55cfdb0d5d39c3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "36cab9c2a6f81a3b6c42",
+      "title": "赠从弟（其二）",
+      "author": "刘桢",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d6cc3f277e31116e981955919205d2d54bea57509feea005fe0b78f81f883d3f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6b89bbc21568bfcfda87",
+      "title": "梁甫行",
+      "author": "曹植",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "5feff2cbfdeaed2cc35e55d3f880e364014f1453d5ae262c3ffc5bd1253f6d7e",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "660f5d6484c9181340fa",
+      "title": "饮酒（其五）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "51326624ffaeaf2ce7a84ef01c166908fb3b31aaa4b44126be87e2ad43b566aa",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "947f8d7e670c5e707fb1",
+      "title": "题破山寺后禅院",
+      "author": "常建",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c521a8a08b55c06d4c23f47d82a5905aef0eeb17323705b4448900ad7fb50d71",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e8f1897d0df80f73c6d4",
+      "title": "卜算子·黄州定慧院寓居作",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ef752542760c4dfae8086bb7b4d2addf6501255646c55c38a09dc90fb6e9b40d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8adb184b8b582c4dea0a",
+      "title": "卜算子·咏梅",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6db8a37f89ecd9d819a96b72d65fa89f322e28c5f58a9810c17771ef4817f44b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6d740a2ef9c18113dddb",
+      "title": "沁园春·雪",
+      "author": "毛泽东",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c4773e4bfcce5cc28ea843bb0538cf8bd106d672a4ae5e3cb0a2769fcca17a2f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e10402629176cbe8d71e",
+      "title": "丑奴儿·书博山道中壁",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9b85a1870d7e8d07fb8f8d19305dc250b70f2a275dfbe6d00aedecd385f524ad",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7f012338b60a103b6d93",
+      "title": "梅岭三章",
+      "author": "陈毅",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "6ad21fd15c0a0f7f5957c1c55dfafc9975a63ae1a27791644854faba34561e9f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "cb7b59558ec8464eb202",
+      "title": "满江红",
+      "author": "秋瑾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7f9b54bb8686dfec05ee665102c3c41ab53323e66f06af5ebdc1cf45480bb795",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ccbdda35cbff93003338",
+      "title": "临江仙·夜登小阁，忆洛中旧游",
+      "author": "陈与义",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "0535136e4871f2a0c0dc857bbe9d65fa32299016fa8c63d265b3ca56478f3392",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "96ff40ec8b952b3a9daa",
+      "title": "太常引·建康中秋夜为吕叔潜赋",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c51bd76534318cebd6f337a81cae5e87dd8ee1cce0bfdb011e01a2a0f7b98704",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "74337e0a562c23899cb9",
+      "title": "浣溪沙",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "93bdd6afdd2154b086d416336b5d3f285e9debda55fc190c28ddf1bcfd36614a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e349beaf810a659676b5",
+      "title": "十五从军征",
+      "author": "佚名",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2ffb1846b7de23d1169d09e1170e572d680b72803b858db7971e2920cd4dce7f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f860255d076c4cc2e020",
+      "title": "白雪歌送武判官归京",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8a8cd1cb13d13009bfa446d3b76a6dd0e91912b0e691ff30e01a6aa954461d9c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b98a5c78fae52f9c3b96",
+      "title": "山坡羊·潼关怀古",
+      "author": "张养浩",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1fb4ba0518137eee7efc24c762d4d060092be1b223f04b207e7f7c9eac0a401f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1da39519ff25390b0212",
+      "title": "别云间",
+      "author": "夏完淳",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "788438df7d1bbcba3f52b9081c15e467b5e29f752bb77dfd6b6826baf48310d6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "cde0ff8d6960f0f1489e",
+      "title": "山坡羊·骊山怀古",
+      "author": "张养浩",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "99fcd04ee7551989eca3f4e375c1a6c4b32ddc67c6650e7dd40929786117311f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e6af852acfffd71ccdf2",
+      "title": "朝天子·咏喇叭",
+      "author": "王磐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "5c7e8b7390fbcfeff01048d8d4810f51a76e2296e9425aceac2adad40db492de",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a4aff20dc7fa2ef23111",
+      "title": "木兰诗",
+      "author": "佚名",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "70ec1d943e47921d25d12fbc13bbe48001f88dc2ce866f3002ec915fba68ae60",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "54fc2c0fde64e64a1c69",
+      "title": "塞下曲",
+      "author": "卢纶",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "70d671cb4b2bb926f2080cffbc40d43f0d20c6968479416d0a144a1ef8d6f8d8",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2393eb61ff15b73d7282",
+      "title": "从军行",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "77815d0c7ecdbdcba943dbf4e005771651590f1db235f48c9514cd3258255486",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "02a6614055f52c8893e4",
+      "title": "暮江吟",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a7288086e2be03fa61d67b08065817ef4284f1737c17a5dc51d79763d583ad28",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3dd1194086b73e76b3c6",
+      "title": "悯农（其一）",
+      "author": "李绅",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d7ac96668c2fa68eda1b42d64e1c20981189ece4271166e5b58bd50773df0d64",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6a9e2746cd57d2148155",
+      "title": "舟夜书所见",
+      "author": "查慎行",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6fb5a7deaef45b3130ed24d9f24f62d55675995f16adeddd46d8bf78fc0e59ff",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "361d1e2ab3f2d011dce0",
+      "title": "宿新市徐公店",
+      "author": "杨万里",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "2b131dfac72a452a1a35971ed9eab01e58640e4bf36f7e3c919cbf162bc4a3f5",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "dd976194552368dbf3c7",
+      "title": "夜宿山寺",
+      "author": "李白",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "5ae225ba1711197f993102e0fbf863c18caa899abf240d63ec7f0410a169951d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "91ff5b0ff8a34d89a8e7",
+      "title": "梅花",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ada319f2dbdc08a208d8b3ee57d2c18e4cd5642a5dd64e062c10459a73982577",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1f3f5c836c008b9f5795",
+      "title": "芙蓉楼送辛渐",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f435e93ff1d6672663903e51c7bf5ffecb2f7418e1da000414ed9fe83fac4d65",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "adf8698873df04f674da",
+      "title": "墨梅",
+      "author": "王冕",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "cbe4ebacb6a10c92d91733bcf7d5b06c17c34431bc2df4e995da6ace7d49edbd",
+      "decision_record_groups": [
+        "disputed_reading_records",
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "a487e51dbeba08f9ab5f",
+      "title": "竹石",
+      "author": "郑燮",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bcc2fb0d46391676578b54cfddffa91145c63be2ab059446fa4a42dad4eef090",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "65ee30337e49937a16cf",
+      "title": "饮湖上初晴后雨",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1e1aebd772ec3222793078ec86515f4f489010ba6222979b200fb1ece6c1bf47",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4940aaff76cc2934a47d",
+      "title": "书湖阴先生壁",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "16507c0f0ea9baff9329d3a1ab895bd0780efc59a918d5305abcbf620b4e2c93",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "832795106f312f267059",
+      "title": "蜂",
+      "author": "罗隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e0a24bda9224eab0691a1dbca9dc177fd0d95aebf321d13df110e587e79d7594",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c5794061afe1713411e2",
+      "title": "忆江南",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9bd5bb9a3ed052c169cc8b21d8a8f9b8895e1922cd88cbd6345985a01921fd45",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0ac9822cc286a4beb8de",
+      "title": "十一月四日风雨大作",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2501035d11b4632dd550b1b9690034a4f8af683f31d58cb70b436f6cb6810e0c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "86411bd21c95ea39ea56",
+      "title": "观书有感",
+      "author": "朱熹",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "57f9a80572a91d71fc3ae45da6f060c30ea80c43d3649613bc01d5998a0d9ac6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1b0e9e3413f1aa85d105",
+      "title": "石灰吟",
+      "author": "于谦",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "72042f90c617300567270925907ad9545f3e9c4150f22934c5cb3e6d466de281",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "489172197541e5135833",
+      "title": "村居",
+      "author": "高鼎",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f500c1938709c9420719514191433b6cde57e0cf20cc73ffd61cbbf49dc97340",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c30be1a10edbf42bee9d",
+      "title": "大道之行也",
+      "author": "戴圣",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "30fc1c2adce6ec340828554865f9278bad73e93600be757103e838907fa79a0f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "b9a952da22d4c95c2917",
+      "title": "登泰山记",
+      "author": "姚鼐",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "2b94d8045a0194ff00b9f091a8e62844bb56569acc828248f67b5730a8f8dbc8",
+      "decision_record_groups": [
+        "public_text_alignment_records"
+      ]
+    },
+    {
+      "work_id": "230e0236db38d890a749",
+      "title": "前赤壁赋",
+      "author": "苏轼",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "668d70800d47a7e25528aad6b314da044aa1db3a2ac87d79b31775e65b6c04dc",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "abb684475a13defb4266",
+      "title": "兼爱",
+      "author": "墨翟",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d79994c23a281a5ca745c8b8b6be1aeb292fbaae88dcf3a1abd422863a9bb673",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6c718cb4a3c89c462c64",
+      "title": "劝学",
+      "author": "荀子",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "40564cc942e236d4e46830d4bd33919c226b3dc6ef37fd08a37b6b3a04792649",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "4f54c75ef5cf8e408063",
+      "title": "六国论",
+      "author": "苏洵",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "52343d189bdee9f48090e0f589943473bb717659fa1973e3002223a5ef709509",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f3da746cf743efa96d15",
+      "title": "与妻书",
+      "author": "林觉民",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "d514a664098473b9fb6978027cfc07f415274003854e41d269068de153afca24",
+      "decision_record_groups": [
+        "public_text_alignment_records"
+      ]
+    },
+    {
+      "work_id": "57efcce8ada6a3d6f05e",
+      "title": "鸿门宴",
+      "author": "司马迁",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "61d52ec869026cde522a83c53535363a3da19eb280c6822a04c891a7e5ceffb8",
+      "decision_record_groups": [
+        "public_text_alignment_records"
+      ]
+    },
+    {
+      "work_id": "6efb7e4f220e5e84543a",
+      "title": "季氏将伐颛臾",
+      "author": "孔丘",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "57de909796558c4e1c0f3720f5425ab1bbc2e86678ee04aa4f436e3f77752b6b",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "bf1281734249bb51eb08",
+      "title": "滕王阁序",
+      "author": "王勃",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "e40ed881cb7e5dcdd6704ef565b4347b6abeb247df535bba80b030c0411a815a",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "9224f0599ea4a26559c7",
+      "title": "项脊轩志",
+      "author": "归有光",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "a6ff1cf5810f1b24425ad06f095f1b6d66d73ba00a3957032e26593785e3fccb",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "2716985cb5be496b0b9a",
+      "title": "促织",
+      "author": "蒲松龄",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "additional_public_full_text_alignment_not_authority_certification",
+      "current_text_sha256": "60f976ef7df8e17b670ebec5d284e564e06fcad417b6a2e55245a40e65755f86",
+      "decision_record_groups": [
+        "public_text_alignment_records"
+      ]
+    },
+    {
+      "work_id": "07eceea61901716d4590",
+      "title": "过秦论",
+      "author": "贾谊",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7f96016497041515fdff7fc25fa18e484a106a9e832171ff2547d92b3158473c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a884eef7c01d3a871237",
+      "title": "谏逐客书",
+      "author": "李斯",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "32435d5af85001035fe0d2f112d0f56c2fef7e02aa72398790dfd9de801a7516",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "6861e5c4ebd96cafd845",
+      "title": "苏武传",
+      "author": "班固",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "pending_edition_or_excerpt_review",
+      "current_text_sha256": "5eaaacab26888491e102ec5cb95d3aaee00e98819e2acb0862cefb6070b81013",
+      "decision_record_groups": [],
+      "note": "已补“欲降之”；汝/女、草/屮、荒/某和整段节选范围仍需核准具体底本，不擅自补入整篇汉书。",
+      "sources": [
+        "https://wxy.ahnu.edu.cn/__local/F/C6/3E/D723F7EF60033569335F0091F3F_092E9551_E8886.pdf#page=6",
+        "https://www.yuwenmi.com/kebiao/gaoer2/389516.html"
+      ]
+    },
+    {
+      "work_id": "148162954512bf350baf",
+      "title": "杂诗三首 二",
+      "author": "王维",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "4d4b081223d5cc94ed69dec9c215907c6e2ac91d5f0feeb13cb283ed3f27c9ac",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "0b294db160c6a347abd0",
+      "title": "送别",
+      "author": "王维",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3cbcc87d6752706f72a582c689a7a07760f9c12918fbe2811b5f943e57bdf0d8",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8a8f57a4a01830b4344d",
+      "title": "问刘十九",
+      "author": "白居易",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "720e7d0bd47109968daaf6430b1fc325a75b7b7d809c6e642319a4b0d1f52089",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ac0f6c9535e4bb4aebbb",
+      "title": "杂曲歌辞 浪淘沙 八",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "213ce54ca964d42cd5f2850017d6dba705022898009e7e9733381e3ed33d970c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3ad6ca1fecdca9151636",
+      "title": "杂曲歌辞 竹枝 一",
+      "author": "刘禹锡",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "28426fa97051f7bd2b51e5d594963598ebf016448b195aeb0282ab04e8bd15f8",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "169925f9059a35eecddd",
+      "title": "金陵五题 石头城",
+      "author": "刘禹锡",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3bb59c04640b4ca9cddedd864d68fe4a5c352657fe0f0cd70a964d8d1b3ce4e9",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f3425c84c459dc1aea7f",
+      "title": "西塞山怀古",
+      "author": "刘禹锡",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "330e9a57c1307aa841f18197b98accbcb08c85d619916494aae85cf0a641085f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "b6f4b3a7b148947f5224",
+      "title": "冬夜读书示子聿八首  其三",
+      "author": "陆游",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "0b4568dc9fec71e5539f79e8cf17e238fd38ff78a06feafcd87bd763e0fb13cb",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "684c7287503dd555e6e3",
+      "title": "剑门道中遇微雨",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "40127877b0b738b5b2a18007940d09c98a8660bc9f19e4b2b7a9fda947e96d42",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "25f68edd5b9bdfae2c8e",
+      "title": "将赴吴兴登乐游原一绝",
+      "author": "杜牧",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "baf77cd6da9fc621cbd901353dab5e492d1ccfa7ec273b0842de4fdff36e32f4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2b14faeebfc17569e2ff",
+      "title": "秋夕",
+      "author": "杜牧",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "annotated_variants_supported_pending_single_edition_confirmation",
+      "current_text_sha256": "22ae6fcc73f896f1eebf52dda13e0222d25a2b3c0e8cbdc0b70eeb3c11e3e29d",
+      "decision_record_groups": [
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "7dace2fa52c48695383d",
+      "title": "赠别二首 一",
+      "author": "杜牧",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "33eb3e098c693d147ebc4db41b676b188a46baa2d2bebf67f136b6f72365a1d2",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "d22c49a559762481c9ee",
+      "title": "赠别二首 二",
+      "author": "杜牧",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "3755563610180cbd1026a9d5ea23974c53e4e880da631921470d14c5116c34af",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "663d1023312bbbe25f64",
+      "title": "乐游原",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a05fa7632f26017cd2c1b5489d05489cbd847e5d49fb0c9bb5c8a547f3ca9b9d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "04236c221253fc7a4b40",
+      "title": "寄令狐郎中",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b5d18405f98c006b633a4804ed8f9196585f2a89047a32c735d84190c633fec7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2e4326d49c585404a0a1",
+      "title": "为有",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e7c28767d5c7846b138c4a4056a13814c7a10bb1aa9174557d6ac73001fa32a4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "55c8faa64ad201317ed1",
+      "title": "瑶池",
+      "author": "李商隐",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "cc1dad9138a2ed768915d050332bf9b6d822655b795723d3c7f413ba50016e35",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b29b9aaf54491ce47aad",
+      "title": "菩萨蛮",
+      "author": "辛弃疾",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "ffa3024b3861d652c2a2a8d235c6c1d8e7c1108a83ae3728e8a3c9356efdc117",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5c4b4e927ccdb256ff91",
+      "title": "鹧鸪天",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "99d5a6ad2c49fd3b3bb678b19cd59647b07a234c1ea4ae703c9791501ce4b278",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "36e7c7d73543393e1954",
+      "title": "青玉案",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "cd37fe8d8036b69bb07682d1a3c024f9fa07fb2f2bb5ab3ae10df940413b9015",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "74f93b2908f392d4d038",
+      "title": "如梦令",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c4ebd1ec3b3e22e5cb5dbc900bba4c4ca3e9df41fd3155995bd0af2adbc52ea4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2fadf5430bdda594a758",
+      "title": "清平乐",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "36ee042e9c6c9085c5f664fe5d5232e121c4821ac1496d7a086a08235404e7c9",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fd376d06f9c3cf1bc56d",
+      "title": "武陵春",
+      "author": "李清照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "47fac9767cf80dc8070c92efa01614056fbc7f386bf339b0f05ec4198330f60b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "83aa86be0f3cf3954578",
+      "title": "醉花阴",
+      "author": "李清照",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "56cb8203685da81bed86d2a7758ec87f39bce76cbc5a1bad727f0f98650a2c25",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "2901c8ff31d12ccd43d9",
+      "title": "凤凰台上忆吹箫",
+      "author": "李清照",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "e985f2dbfe7fcba650e664e1dfb63a7640c5d26bfdca777f754811837ea23610",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "a43e990563b091f7585d",
+      "title": "北陂杏花",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "5c682ea07397802cf4a8d6ac62702a120b0513a4fd6d090171d130d898206880",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1a2ba78e7cc41a8654ac",
+      "title": "清平乐",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8e12736ce8ce4a162b31507fdd29144526d9369ad9cdb9887296d5a9dff21b86",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "21395dfcc8a487f1265b",
+      "title": "千秋岁引",
+      "author": "王安石",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "eaf037e5732c14c508f56d23e51254099d584f34f6a80c088871258458a9e034",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "1e45bdac6a5a10e3a74e",
+      "title": "山石",
+      "author": "韩愈",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "077b6689c1491b1b0b80033fc9e63586c5b310b5fa570d98984469c3d9286eef",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b0970fd9470ed52f5fe1",
+      "title": "八月十五夜赠张功曹",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "13d7acd74726c7d2df2c73ead326678c3ff3895c3b08fba9ca8ca825a37d17d3",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "014bf3d92442020c3b21",
+      "title": "谒衡岳庙遂宿岳寺题门楼",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "36c9aa3a222b2137624e234b82a5e4f1e1bb4da14f2b462abe449bf4ab5104e8",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "304a06643a660561df6a",
+      "title": "石鼓歌",
+      "author": "韩愈",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "e084210c209549e880cca5a0982caad9bf24c4e028a36eccafa32f8739d834d2",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "1d01b32ee79c03e00a12",
+      "title": "条山苍",
+      "author": "韩愈",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b496b34d269942147e50c899e35f9dc653d18fbc1c9bf4b210cf86d1e7f6b5ad",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ebab30287f7b7bfff24e",
+      "title": "奉和虢州刘给事使君三堂新题二十一咏 北楼",
+      "author": "韩愈",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "9a014860058cdfdb9c05f3860114c8ad03128100c62b66f70479aa93acd80deb",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "e0cd6ac01b6c40405591",
+      "title": "奉和虢州刘给事使君三堂新题二十一咏 北湖",
+      "author": "韩愈",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "8be662533e16f8e1f1e38820fea4c1c6e664efedf08291f3b8b930a64d4ba426",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "cea9e78dbbb36bed4a03",
+      "title": "赵平甫幽居八操 筠居操",
+      "author": "杨万里",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "a828b3a5e1817e9a0912421b577f29bc9a052ca7af4c713dd5e82626dad207cd",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "44087875c408ffaad2e1",
+      "title": "赵平甫幽居八操 龟潭操",
+      "author": "杨万里",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "6c62f8e5eb02ec493f0c76414e826a81364b8dd175e844db3895abad9810ed30",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "3967cc32ce860c5b979f",
+      "title": "七月二十三日题李亨之墨梅",
+      "author": "杨万里",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "482e46e6d7140847323d31ac8726b4da704703a02bb971f466d61bff2a1a98b7",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9a38c8b6d3bbd13a9da2",
+      "title": "七月十四日雨后毗陵郡圃荷桥上纳凉",
+      "author": "杨万里",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "6035f7496746b14a72e753224ba0c97b1808ae62677177c315024ce53f6ad170",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "96f1462727066d558913",
+      "title": "春宫曲",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "157c02ff301e8ecb4d6c14e89680d1c514e911f1ed71916bab3b030abbd08e24",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "81db2fc14269c0b38e7d",
+      "title": "相和歌辞 长信怨 二",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1464d218f34a021e6d51231ebec26fefef5db20aae66405c00ca6b0eef7fea30",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c14c0cdb61984eb43214",
+      "title": "芙蓉楼送辛渐二首 一",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f435e93ff1d6672663903e51c7bf5ffecb2f7418e1da000414ed9fe83fac4d65",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9bb58604b2f0928bdc6f",
+      "title": "闺怨",
+      "author": "王昌龄",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3b85ed0b1ae4b51f031e3a76e92af71e43a63522c9524c1e3c21c0995afa7e95",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "84da240132f9c0b427fb",
+      "title": "塞下曲四首 一",
+      "author": "王昌龄",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "1a6b165fa8925c257a79f5b40dccac629a1205d5eb0d7d44f68f77e5fa0809e6",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "888ee82e4cc220d29c4c",
+      "title": "塞下曲四首 二",
+      "author": "王昌龄",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "bed2b64b843e23fbbe5efb52bcabf10744f1d666da461b24cab930c315c18cff",
+      "decision_record_groups": [
+        "disputed_reading_records",
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "5d0809ecc6598d5083ff",
+      "title": "归园田居（其三）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "cfcd1cd6811d3d19cdcf2021c8c5bb6c9b3f4d2969e8755cf042cbd291d42b26",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "993a3fcc983fa7e7de7b",
+      "title": "读山海经（其十）",
+      "author": "陶渊明",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "68a2a91412d725f72f7aea830ca34df681915cdaff35a6c936b3420bfd7aeea0",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "e0b4b9c64ebd2b71113c",
+      "title": "饮酒（其七）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c3919cbe229dc82510004bd4fbf0b0c4b0e85b8507ce2dc44947a75e94813d4d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "cc70c9d3f8f234008129",
+      "title": "杂诗（其一）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "dd6f6f58fbca4cbcd71d33f418e2386dcc33df0553746840d1d1b3448fee370e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4728fa7627f0a779bb56",
+      "title": "读山海经（其一）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bb8bb2e7a1a1bb47249e566a53bcdb7b1887d9cb28cfcd5eb27fda8ca327ea06",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c5a0521ca9b05f93969b",
+      "title": "归园田居（其五）",
+      "author": "陶渊明",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "ef4556a3ae481ef4c6a49098d6853933dbd0d8b44dcb46e4f49b8856d1bf44dc",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "59d6b89fdddfd5eda0a9",
+      "title": "归园田居（其二）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b764e99c59ebb5b58262604fb02fb624f586028fd0fe7838e8128a8642d25df1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "88cc272992f7ea83e975",
+      "title": "移居（其一）",
+      "author": "陶渊明",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "86aea7c0b9f0afa54a5a9f80a1efa6bca3074a763c5ce652b9cf1432161a8275",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "697021cd43180fb85199",
+      "title": "寄左省杜拾遗",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e31b5ebc3d0a44bb10dd958f5b363f4a0f7d43c8da4ef4a1991805670a34ab29",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a547c57ddb7c1716ae58",
+      "title": "奉和中书舍人贾至早朝大明宫",
+      "author": "岑参",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "8f0325c2a90d40eabbf7617ab978d52da5acde4986c5b82b6b94966383d0edf9",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "13e50b050488383abd13",
+      "title": "与高适薛据慈恩寺浮图",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fb140e28dbfd4272d17ab7eb1d8471498030a7912e22be96e39e6a2926f57b44",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "68e2df9e046cadfb4490",
+      "title": "走马川行奉送出师西征",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2ed0ecc126665fa69692b1dcd1828870a22ffa5741755cf1e5f5f00c3c1547de",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a81e55239d61e469fc5d",
+      "title": "轮台歌奉送封大夫出师西征",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "db7501c40e8a808a983ac5deac2542343f0483ca52fe717465ff88c7936b688d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a3a749854daa9d086704",
+      "title": "叹白发",
+      "author": "岑参",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "2abf838bb591019e31cfff0628bf129ac510504505403aca79a2af0cab02e478",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "e40cdb76534cd44563e4",
+      "title": "失题",
+      "author": "岑参",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b96ef74200eecf7175f04bcf53983282fa048851de46cb9e02cd7902f5ff81b0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "231d9bb8153083d2d0b5",
+      "title": "南园十三首 五",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "62e4ae1757a7fa0423c7ff6d517782a8d9c0de13f2ef7577cf695123d3f993cf",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5ada35274563d948f10a",
+      "title": "天上谣",
+      "author": "李贺",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "fb6d0dea63820a2a89dc6f7cb72a296dfa6a25bdb14f5363a303e83888fde3ee",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "eb980c3a504747e1ab31",
+      "title": "赠陈商",
+      "author": "李贺",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "4df19b2d512c3af0f16dde3feb91f358736a7e6828f8a117225f9cbd42476da0",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "47ec3536da25be59c529",
+      "title": "京城",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "87b68247ad608fbfab88250744817059e72ae76899336c93c413b736655dd5a4",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a9f8381164b9bf0c84a2",
+      "title": "代崔家送客",
+      "author": "李贺",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "f200d7386cb880c337de839cfd4f701f77a95b8c135b8daa9a06c7aa98ffc65b",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "69eba92d7241abe811b8",
+      "title": "塘上行",
+      "author": "李贺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a42d49cac961ca433e5ee19c8cfd41e7a756dd49c83c34f18b5f67ed4b77daad",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b273792ba040e94339f6",
+      "title": "将发",
+      "author": "李贺",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "1a49a616a940bbd40ae6ff1e4599f564060bbe3c742a07f9ad55ed923ca65e21",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "ef857f7ba4bf415c63ff",
+      "title": "与诸子登岘山",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "21dd2cc225b062b0f8d78b191d70ae2292a12eed4e20afced3ea011c359a8f64",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9d3bb007fad190520316",
+      "title": "宿业师山房期丁大不至",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "61b3fb87f9d7c4058b596da95b14bf92528ca09246ae3acc091304153beb82ed",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7439d8c23604cea1252d",
+      "title": "宿桐庐江寄广陵旧游",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "78ab5c4ba64111527f1cc39bc5ca3e99a5dcd1fc4cd17fefcdc1f888f4385ad3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "12ba1df4b36f1709b1d1",
+      "title": "岁暮归南山",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f19a22746f712e08d591718557fd334b371ef0e19fe2955769db3b4df760f5aa",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "bc9fcbb3ad9718ca8242",
+      "title": "岁除夜有怀",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a82d49435bdb13165d28c4c3efd95ff8015fb72292161591107406812c7b82f2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5b6df00786bb803bd382",
+      "title": "早寒江上有怀",
+      "author": "孟浩然",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "9bef6df6af95f1d1c9eead328fad5e14c2c1bbe627ee849939000109523d528c",
+      "decision_record_groups": [
+        "disputed_reading_records",
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "95f50579decd4cf2c332",
+      "title": "望洞庭湖赠张丞相",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "edac2ec957b2c21b38b2c0ea147766b1f02daf0afca7454c32336c76a78a4e51",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b26976b56f39b37f0666",
+      "title": "望江南·多少恨",
+      "author": "李煜",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7227cb1434254234ea9df379d0ec815776a37b4a4f8435fb5bef3aaa07f7018e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "995f62a4dfacf94e54df",
+      "title": "相见欢·林花谢了春红",
+      "author": "李煜",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "annotated_variants_supported_pending_single_edition_confirmation",
+      "current_text_sha256": "db3fcae607443237d088a566cdb4df6e96139c4e6afa22eff95d5ccdc1fb9b5b",
+      "decision_record_groups": [
+        "explicit_variant_annotation_matches"
+      ]
+    },
+    {
+      "work_id": "bf66b382ce89589cb993",
+      "title": "长相思·一重山",
+      "author": "李煜",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "pending_edition_or_excerpt_review",
+      "current_text_sha256": "06e798e9ae0968c20b25166c10d8d1d593f1db6fd1f7b5ade1c0ebef62bc07d3",
+      "decision_record_groups": [],
+      "note": "寒雁、塞雁均见网络整理材料；尚未取得可确认当前寒字的可靠底本原页，暂保留并待核。",
+      "sources": [
+        "https://www.mswh.cc/gushici-nantang/ci-39.html",
+        "https://zh.wikisource.org/zh-hans/御選歷代詩餘_(四庫全書本)/全覽1"
+      ]
+    },
+    {
+      "work_id": "cde0f5b78b37a0b1d1ec",
+      "title": "清平乐·别来春半",
+      "author": "李煜",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1300cda552fe35a7056055019561f26e1f7270a4450949709156daca4cb0cb71",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "64c4285d4e2277e29ab1",
+      "title": "乌夜啼·昨夜风兼雨",
+      "author": "李煜",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "88b44573017efa7b2c8e21de970041050433d14906a36556fa2998499ca2db5c",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "7fb138165144c1de81fd",
+      "title": "浪淘沙令·帘外雨潺潺",
+      "author": "李煜",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "10357c9af047adc9eb33c14fd3ab6a82ba6f4e92fc72c3d0bbf22b6cd9247de2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "473bd3da275cb65e8ad3",
+      "title": "虞美人·风回小院庭芜绿",
+      "author": "李煜",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "0003cef73fc336b6f58d3ffdd5d23c6d4a2d24f81f764b289cf9dea58947168f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "af6891312d8ab0ab250f",
+      "title": "破阵子·四十年来家国",
+      "author": "李煜",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "827d884a9b97c21ebfa6654b2a2be1da23110f6a2f4753e3bec80019963b15c6",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "7ed5fda5c6c5d298b70d",
+      "title": "少年游",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ef152d2f7faa021c689f6e14ef7b2dd0d6017af08767835f8fe63435b8d969f1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "dfd3cd19ac7652b77252",
+      "title": "凤栖梧・蝶恋花",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "70b5742b815cec27daf0234f3a88c361d0ab34915ea18eb0b479a9e53ed435eb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0ae162601bc937915f74",
+      "title": "鹤冲天",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d5855051ed0aadcffabdd9b00ac692ba0ee7d784083579213239e7b3a9969ea2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a688ffe6e3c1ecdf3034",
+      "title": "八声甘州",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "23c35fdd5970289cf5cdfed16a15681b94955ea0e430481a9d91a6d9ed53f02e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1a429e343e8a938d5494",
+      "title": "定风波",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b23deca80371bb0d48538c2ebf698d0b6e6e310c918dc57f519ff3f3d0c77251",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d2d0f7cece0840d8a3a1",
+      "title": "玉蝴蝶",
+      "author": "柳永",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "ac49362d568b61d4c96ef19f61830f6d78e4ce9a4743173426f420b63244e9d7",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "3715cba411787dad0540",
+      "title": "夜半乐",
+      "author": "柳永",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "9b4c49e43b1ed46de7d57c94cc476fa4158ef2c3d0706c55452e35ece9d0bd3f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "02c3cf3bc436a1256c7a",
+      "title": "采莲令",
+      "author": "柳永",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fd33b99666966993c7cd68378d03862f900b3083d725533f5c81dfe60c06a062",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "61f3fa2cc9998b880161",
+      "title": "山中",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1485ccdcaf03daaa8471bc03dfba2e1955df36262d460aa789433a9af62c30d3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "f07b6190b186b3eff8ad",
+      "title": "江亭夜月送别二首 一",
+      "author": "王勃",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "0382ea61b59601a6d498b4f33c0d74bcc38b7e6dc1f59981904ac84507d79ce2",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "a1806bf67ac2b75abc88",
+      "title": "羁春",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a9959f1c97d93536afbdd3aa649a5246065d172f1e50ebdfbdb3f445c2649663",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5496bba7730536af348d",
+      "title": "秋江送别二首 一",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4d939bb18edb40d72174516624e51c53159da6aad1e217167dcf52b790e2cfb0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0f36985660f72ef827fa",
+      "title": "蜀中九日",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4e9bef599f24734e58efd2a18d8b1a6dd37e117b8bf80e64d96ef5e4180872c9",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4b471e4899fe3b061b70",
+      "title": "杂曲",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "475c9a181e8200db40b8346bf5c36d254c6386151a2c57c7d13506534f2b092a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "829983deb436ddb33f6c",
+      "title": "别薛华",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f6b0266a518797d17c7940936d5f60315ab9f90eb61a2b1eb8bd8f670ba20165",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "476cf65580bf324f651a",
+      "title": "滕王阁",
+      "author": "王勃",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "43fa7d9fa95f339c1e47e8fc94877787750dc762facd5afbd9b459f482d43bc3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "bee6c2dd25296912af58",
+      "title": "临江二首 一",
+      "author": "王勃",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "28e2bcfe33d4050bd19056d3cce3d01ff0f1d03aad2b62dc91a818694a08f78f",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "8766accea89d59b27f31",
+      "title": "题袁氏别业",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "132db487d81ad4882171edaeceff261f4dc327095f24278b85acaebcd69f51b5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "229fed02d0a64819d81f",
+      "title": "回乡偶书二首 二",
+      "author": "贺知章",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "c815f2a203aa2714881d1912c4389684f4ac85572ab1d3f7fe25008b9d992f22",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "c66e0232c42d8f868bfa",
+      "title": "相和歌辞 采莲曲",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a4f4e84ab6c05c5ab3d4a5cad65669cf0c8b52a36976f1cbfdf52324e8c1ef20",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6ea7d0b2c5d68d13ac8a",
+      "title": "放达诗",
+      "author": "贺知章",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "57dab473f34293f574d84b45636944b84701828f87e4471740b093fbe85c9234",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "cf79b27655453ac027a4",
+      "title": "唐禅社首乐章 顺和",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0e3d7d0fa970099ba909b4d17ea5368ba4870d2f122a89ec24f32c5b17d2e45c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "8cf23af5913220ec8dfa",
+      "title": "送人之军",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ae323a608857f24fa09b72f736b78ef22f9d61edfe361182447a74cde6da7900",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "933014ceb0dd3778c624",
+      "title": "奉和御制春台望",
+      "author": "贺知章",
+      "prior_status": "source_located_pending_full_collation",
+      "status": "manual_alignment_with_scope_and_variant_notes",
+      "current_text_sha256": "a649489d215f0cb3aee88730ae9f6986109fe0699f7c3aa9dc00c0a4bd398103",
+      "decision_record_groups": [
+        "full_alignment_records"
+      ]
+    },
+    {
+      "work_id": "d58eb5cfb258330c8b20",
+      "title": "答朝士",
+      "author": "贺知章",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6e74893677db9be7017539a01b4b4794916b1ca3b24816f68ce4e3dfdbbfe4d2",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "26f2e906ab8adc84a08d",
+      "title": "送别",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "aeaffe30ae4a9273e5a51a74402bcad3f85afc44ec3bcf9a4305f553770593db",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fae26caa09d090ba1b2b",
+      "title": "九日送别",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "bb5e8c2991032332340bf433be868f0b818a27bb18fbc9a6d46dd03b90e91c5c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d761fe7d40cabbf472c0",
+      "title": "凉州词二首” 二",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d9f0c27cf0a5eeb20e9e5f27e83e53db32d1647b3865a7968bc1a64d2261f8cc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4ad54e7bc871b130bb2f",
+      "title": "宴词",
+      "author": "王之涣",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6b5c1c52f60d06581394caf6b4faf18eebc07511dd7c98e680d779d092071346",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "779178a1d3799157c407",
+      "title": "步出夏门行 土不同",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "57f925cc617acf9c6b5107344297cf0b2e1cee060d7f117890fe03f683a75fb6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "94391a2cefad9d571f07",
+      "title": "蒿里行",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1ef3de421ccea53ed6ed218e58fe748e01568dd2ab14e2adf3747cad8dfe81c9",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4aae14154c23075fe0d3",
+      "title": "苦寒行",
+      "author": "曹操",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "17d987345c75d9c887b90561d8f8a5fc117c48058100ea494d05e8b6ec2505af",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "627a8cf2c23b38043fbd",
+      "title": "度关山",
+      "author": "曹操",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "4d563569c4a0e304e4653d43bcbb47a1208a7f0f349c459c6df91b3988474e84",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "8b21728631c2399164c0",
+      "title": "气出唱 其二",
+      "author": "曹操",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "9e3a5c5e096c4462a9a9e140649051c4817ca551334ecdec74a49be5e250b1b2",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "73a6833068e48326a563",
+      "title": "秋胡行 其一",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "c91f6844c1548e74f372e44c127009787db0fe525121a7d811b14749c6568388",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0460133e0417595ea157",
+      "title": "谣俗词",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b850be27d228f3bc5df5d41f948c3762119d5f767d89826dbf06a0b9358b8e5f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3f8e00add68056801906",
+      "title": "赤枣子·风淅淅",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4eba0f6f874f65193fbbcc72eb50196b9b34c88e9d512438d750124ed7d8a2d1",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "079951ce7d260985dfb9",
+      "title": "长相思·山一程",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "6b875e9d685153280296a6bba450b0c1cf2cf6f59d07acd0a041b1acc86f9eba",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b10c815741188da52c06",
+      "title": "浣溪沙·残雪凝辉冷画屏",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "250be05740c6401f8334822c0e8228dec0eeab0c1b2aff73132a07d90031dbfb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9a9146c70cca040a469b",
+      "title": "浣溪沙·谁念西风独自凉",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fa28cf93a4d473bb3ce6f04866c63a1ff53de6934b98b982074502d60cacb0d0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "9e00ef535329a8fc6645",
+      "title": "采桑子·明月多情应笑我",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "36232b4594b5c24109c4d005bc7e9ad8496ef6464977d59be639087742349697",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d3f7aa6e314e46bed2b6",
+      "title": "画堂春·一生一代一双人",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "61f160d9b4dfeff13836e4d546439765f24fbb28fa5566624e7981ea8f9d3f29",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "003d4be61831b654b483",
+      "title": "木兰花令·拟古决绝词",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d2074f49d88a89f0d28fcb11c5f486016168a40d5bd318c48d7cebff7d79a877",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fe98019ae075abc1c944",
+      "title": "蝶恋花·辛苦最怜天上月",
+      "author": "纳兰性德",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "a0f117e1691042c83fce5f607104af2b4e099e328a2ffdc241457910f820d2fe",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "69e398882c4f98374f18",
+      "title": "望江南·咏弦月",
+      "author": "纳兰性德",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "b0acd89ac81729b4a6766f7ff5a4747bdc4f486e32d77b8a1aeb259810e87998",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6a422afebc83223895c7",
+      "title": "江南",
+      "author": "汉乐府",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f8d796f52443f0eef01e63ffa637d636911a5de65c204ba5706f07d297b30fdd",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "053877d0990e5a256438",
+      "title": "所见",
+      "author": "袁枚",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "e07fb2eec62a5068f84d5344b55f9b50694d994d6a0f98f260c83f8c53db64eb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0d7c1feabd09f9769e29",
+      "title": "画鸡",
+      "author": "唐寅",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "9984e5f4cd45ab1c71693c965d29b3582163199047e39448fa51265aa82bbb7c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "78b5c59eafed4dbad391",
+      "title": "敕勒歌",
+      "author": "北朝民歌",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d5a878cd4fe4f4c248da1fbfe1fe12f1e3d103b7e3eaa68a49cb82d9525877dc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c4a486fb6371404b5720",
+      "title": "雪梅",
+      "author": "卢钺",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4f79ddc915890cdb4269deb540a853bce379805723be02a50c8d302bf3a823bc",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a5f05d17c92c2830d008",
+      "title": "别董大",
+      "author": "高适",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "d5bc06be75283ffaf7885c0f6b0ac7e7703d9172e89ea7ad7034d372f1b375b6",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "4977246cd50eb45d04ff",
+      "title": "清平乐·村居",
+      "author": "辛弃疾",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "be5957c989acb951c9bc6640e4af6889a786e0400af10bdcd3a536b5bc0a4c2b",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "ae97a98656581b18da07",
+      "title": "卜算子·咏梅",
+      "author": "毛泽东",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0cb89622a6d365712a622ee9365c0fd1a01bbc18be1f1915cd8cab0819dae66a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "71bf4bce8df7676d4df1",
+      "title": "渔歌子",
+      "author": "张志和",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4c143ebcfa0def8fce95c0e2abb415040d4d212815353c0df701a8b711fcfce0",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6417b7fac0833b37b192",
+      "title": "稚子弄冰",
+      "author": "杨万里",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "3a7a1412beffcd9555548c2bd7aebac02cfb9513a00ab2bd74284e293a522314",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "4f0349da677abc357518",
+      "title": "七律·长征",
+      "author": "毛泽东",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "799425aa07af69565e6847d3ab68df5a8a6e57adfa577f50484171898f7abf5e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e5499d0195e5b91ed420",
+      "title": "过故人庄",
+      "author": "孟浩然",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "3151cb408603ba6e2e5461b4e2ddba8dc6c4fab26e9e1a8aae556c249373d25c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "b54080b63cf291b61bf8",
+      "title": "十五夜望月",
+      "author": "王建",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "aa2f903ffc2cfddaafa1518921fefe376e010a589945e3f070f3d588eea6fa8f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "956ce0551613de0caef7",
+      "title": "长歌行",
+      "author": "汉乐府",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8a6441c6a7b7b84f52dc9fe5bf1e11896e6e6e73336246ff6a6670c9a8048494",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "6ff9b8bdecdd29d861ed",
+      "title": "卜算子·送鲍浩然之浙东",
+      "author": "王观",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "313175abd5116eafba0161e5958537832e2f0fcdfb04bd1c5562a2ce4379b95a",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "337eab0951d18746373b",
+      "title": "活板",
+      "author": "沈括",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "f836bbd40b5563fd0c48bb0dd810dddead1f5b312cbb34274da9981fad4ecae1",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "0749f838863dfa1c7fae",
+      "title": "庭中有奇树",
+      "author": "佚名",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "fcfc8c5ef2371731e42fc5ec9ae81c56a8e0a9185763377d3b49929cdae3a989",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "0d106def1f92ddc99cf8",
+      "title": "得道多助，失道寡助",
+      "author": "孟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "69b9b6eeb95f059db705237c7b1d3b1371908ef97ac6606eab355c8ea58be97d",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "16c3e235d1955b8d6267",
+      "title": "富贵不能淫",
+      "author": "孟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "7cfb6b23f9ceadab56632e6e0bf18b98684cc4503295740761254e9bab2c5a14",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "464de006563315667886",
+      "title": "生于忧患，死于安乐",
+      "author": "孟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "ecf818a5a92b35bc4e21466cb64cf2c0d5206552339825382f134e6d4bbeef83",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "c5a8edd646dc81400819",
+      "title": "北冥有鱼",
+      "author": "庄子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "85f9cedfc9d807c31642f8226ac5dedf1e61f62ee45515092f3a93c1eb22f166",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3b8311ba2ac96c457953",
+      "title": "过松源晨炊漆公店（其五）",
+      "author": "杨万里",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "c01ba5c5f5e4fbbb858e857fadf0fa45782d190737dbec513448bd1c3f08e8be",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "5eb7d643328fa03898e9",
+      "title": "琵琶行并序",
+      "author": "白居易",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "acaceced5c4b5edde981c969070e2cdf206affda6446f2f05b11836460b26f9f",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "08ee72da581d7a756fa4",
+      "title": "沁园春·长沙",
+      "author": "毛泽东",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "a1186a61c6c05761e0c75e345c312b9cd1366bd4631c41302f697165372587ab",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "817df832f0b73ba882b4",
+      "title": "短歌行",
+      "author": "曹操",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "34664c3bc8878a1d5defa190433d413db56d0b7c8824a0f7667f2dbfc721908c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "efa83f2cf195ef10637b",
+      "title": "归园田居（其一）",
+      "author": "陶渊明",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "8107e062be0646d67887013cbc795fe53913add64bfc982094a7d18a7050c6af",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "fb462540af878efdc32d",
+      "title": "登高",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "24f81a0bf43fdfe277bf42719d818d4f94fefb55a0141f190614156553c5f17f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "48d646108af0796f44f4",
+      "title": "涉江采芙蓉",
+      "author": "佚名",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "70a067d7df52644f0a856bf901dd5032a291ca5958112a3780813e99d84588eb",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "3d8c4e7acf773736a053",
+      "title": "桂枝香·金陵怀古",
+      "author": "王安石",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f3843d26a78e86d67a4a71def87e902ce737d97e43217a65d77043a466db9a8c",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "e6f1f5c817cee1357208",
+      "title": "念奴娇·过洞庭",
+      "author": "张孝祥",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "5732a0272231323ecc174ad9e7ff1c8c729fca814ca2da19d879a11b5db15342",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "57d41f75e1909c2ca231",
+      "title": "齐桓晋文之事",
+      "author": "孟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "1a8fb76778bf5cf8f240f958d5f80c70818563dda4d138bab457ab61abd5f43e",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "73c2eff18286a7ee5feb",
+      "title": "庖丁解牛",
+      "author": "庄子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "067ab0a026bca8e4c567ba56edbacb7e24ec818a2cc13e58354048d591d18c38",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "7fcb5e8be69869cfa94d",
+      "title": "答司马谏议书",
+      "author": "王安石",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "27dace9be78679a9eaf4fd7a9e6e98001f1fd7fbbcb090ea893d9703ecfa69bc",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "8119e0ea8ff43fdee590",
+      "title": "无衣",
+      "author": "佚名",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "59546af31bb1d05ba69159f74921eaf7618ef48c20f4f80d753bc69754efaaaa",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5f33b7c70edade993446",
+      "title": "江城子·乙卯正月二十日夜记梦",
+      "author": "苏轼",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "4491f5ee7e50f548c56f10648de581d1c90d1b9071170e79502b14805709eaef",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "2922866921564dda7560",
+      "title": "人皆有不忍人之心",
+      "author": "孟子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "0669d8b5342a2dcfdad420ede49eb53a59ff47139cb0f2f83fa9c3044c2a74c3",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "1ae6319e7c2f657eab22",
+      "title": "《老子》四章",
+      "author": "老子",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "18fc1c55c06119a3701543155f434d91d8e3bf1b381cb28485a7c65a9530b950",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "a56632f419db6293295c",
+      "title": "五石之瓠",
+      "author": "庄子",
+      "prior_status": "remaining_difference_pending_edition_review",
+      "status": "reported_differences_reviewed_not_full_edition_certification",
+      "current_text_sha256": "aebf05c43940af230210b069978cef349935b009102ad8b08de82bdd8bc99fe0",
+      "decision_record_groups": [
+        "disputed_reading_records"
+      ]
+    },
+    {
+      "work_id": "b5ee71d889b8ef2c449f",
+      "title": "书愤",
+      "author": "陆游",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "f2a886110d940994003b5114df0d10d5a4ec566de13d86adf3f5b0c4352a682f",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "5457473d1f72a1328383",
+      "title": "拟行路难（其四）",
+      "author": "鲍照",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "2d8c0283d537eb5d9e997eb8413aa90eb2e71a84de9194b242e305e1001a8de5",
+      "decision_record_groups": []
+    },
+    {
+      "work_id": "d0a9a9c111947337078a",
+      "title": "客至",
+      "author": "杜甫",
+      "prior_status": "normalized_text_match_not_authority_certification",
+      "status": "prior_normalized_match_not_recertified_today",
+      "current_text_sha256": "29e94d505469addf50737d7296d66b38e89cc9632846698f9fc8e4733ac2a6b1",
+      "decision_record_groups": []
+    }
+  ]
+}

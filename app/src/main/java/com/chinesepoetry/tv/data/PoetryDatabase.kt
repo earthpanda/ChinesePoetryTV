@@ -90,6 +90,11 @@ interface PoetryDao {
         WHERE c.kind=:kind GROUP BY c.id ORDER BY c.display_order""")
     suspend fun categories(kind: String): List<CategorySummary>
 
+    @Query("""SELECT c.id,c.name,c.kind,COUNT(wc.work_id) AS count FROM categories c
+        JOIN work_categories wc ON c.id=wc.category_id
+        WHERE c.kind=:kind GROUP BY c.id ORDER BY c.display_order,c.id LIMIT :limit OFFSET :offset""")
+    suspend fun categoriesPage(kind: String,limit: Int,offset: Int): List<CategorySummary>
+
     @Query("""SELECT w.id,w.title,w.author,substr(w.body,1,70) AS preview
         FROM work_categories wc JOIN works w ON w.id=wc.work_id
         WHERE wc.category_id=:categoryId ORDER BY wc.display_order,w.id LIMIT :limit OFFSET :offset""")
@@ -102,6 +107,11 @@ interface PoetryDao {
         JOIN game_questions q ON c.id=q.category_id
         WHERE c.kind=:kind GROUP BY c.id ORDER BY c.display_order""")
     suspend fun gameCategories(kind: String): List<CategorySummary>
+
+    @Query("""SELECT c.id,c.name,c.kind,COUNT(q.id) AS count FROM categories c
+        JOIN game_questions q ON c.id=q.category_id
+        WHERE c.kind=:kind GROUP BY c.id ORDER BY c.display_order,c.id LIMIT :limit OFFSET :offset""")
+    suspend fun gameCategoriesPage(kind: String,limit: Int,offset: Int): List<CategorySummary>
 
     @Query("SELECT * FROM game_questions WHERE category_id=:categoryId AND id!=:previousId ORDER BY RANDOM() LIMIT 1")
     suspend fun nextQuestion(categoryId: String, previousId: String): GameQuestion?

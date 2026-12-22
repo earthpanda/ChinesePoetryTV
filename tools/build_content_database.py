@@ -15,7 +15,8 @@ from game_content import generate as generate_games
 from flying_content import generate as generate_flying,write_assets as write_flying_assets
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_FILES = ('catalog.json', 'poets.json', 'theme-labels.json', 'provenance.json', 'game-rules.json')
+SOURCE_FILES = ('catalog.json', 'poets.json', 'theme-labels.json', 'provenance.json', 'game-rules.json',
+                'text-review-corrections.json')
 REQUIRED_THEMES = ('山水田园', '四季风物', '思乡', '送别', '边塞', '咏物', '怀古')
 STAGES = ('小学', '初中', '高中')
 
@@ -35,6 +36,15 @@ def build(source: Path, output: Path, report_path: Path):
         digest.update(name.encode() + b'\0' + (ROOT / name).read_bytes() + b'\0')
     fingerprint = digest.hexdigest()
     works = docs['catalog.json']['works']
+    corrections = {row['work_id']: row for row in docs['text-review-corrections.json']['changes']}
+    work_lookup = {work['work_id']: work for work in works}
+    for work_id, review in corrections.items():
+        if work_id not in work_lookup or not review['sources']:
+            raise ValueError(f'Invalid text review reference: {work_id}')
+        body = '\n'.join(work_lookup[work_id]['paragraphs'])
+        for change in review['changes']:
+            if body.count(change['after']) < change['occurrences']:
+                raise ValueError(f'Reviewed text is missing: {work_id} {change["after"]}')
     poets = docs['poets.json']['poets']
     flying_index,flying_tracks=generate_flying(works,poets,docs['game-rules.json'])
     labels = docs['theme-labels.json']['assignments']
@@ -75,6 +85,9 @@ def build(source: Path, output: Path, report_path: Path):
                 if origin_id not in origins:
                     raise ValueError(f'Missing provenance: {origin_id}')
                 provenance.append(origins[origin_id])
+            if w['work_id'] in corrections:
+                provenance.append({'text_review': corrections[w['work_id']],
+                                   'review_scope': 'specified_phrases_only'})
             db.execute('INSERT INTO works VALUES (?,?,?,?,?,?)', (
                 w['work_id'], w['title'], w['author'], '\n'.join(w['paragraphs']),
                 w['review_status'], compact(provenance)))
@@ -174,12 +187,25 @@ def build(source: Path, output: Path, report_path: Path):
             expected_ids = [row[0] for row in db.execute(
                 'SELECT work_id FROM work_categories WHERE category_id=? ORDER BY display_order,work_id', (category_id,))]
             pages = []
-            for offset in range(0, len(expected_ids), 40):
+            for offset in range(0, len(expected_ids), 20):
                 pages.extend(row[0] for row in db.execute(
                     'SELECT w.id FROM work_categories wc JOIN works w ON w.id=wc.work_id '
-                    'WHERE wc.category_id=? ORDER BY wc.display_order,w.id LIMIT 40 OFFSET ?', (category_id, offset)))
+                    'WHERE wc.category_id=? ORDER BY wc.display_order,w.id LIMIT 20 OFFSET ?', (category_id, offset)))
             if pages != expected_ids or len(pages) != len(set(pages)):
                 raise ValueError('Category paging lost or repeated works')
+        for kind in sorted({row[2] for row in category_rows}):
+            join_table, foreign_key = ('game_questions', 'category_id') if kind == 'chain' else ('work_categories', 'category_id')
+            query = (f'SELECT c.id FROM categories c JOIN {join_table} child '
+                     f'ON c.id=child.{foreign_key} WHERE c.kind=? GROUP BY c.id ORDER BY c.display_order,c.id')
+            expected = [row[0] for row in db.execute(query, (kind,))]
+            actual = []
+            for offset in range(0, len(expected), 20):
+                lookahead = [row[0] for row in db.execute(query + ' LIMIT 21 OFFSET ?', (kind, offset))]
+                if (len(lookahead) > 20) != (offset + 20 < len(expected)):
+                    raise ValueError('Directory paging returned an invalid next-page flag')
+                actual.extend(lookahead[:20])
+            if actual != expected or len(actual) != len(set(actual)):
+                raise ValueError('Directory paging lost or repeated categories')
         # Query shape used by the app must use the category-first index.
         plan = db.execute('EXPLAIN QUERY PLAN SELECT w.id,w.title FROM work_categories wc '
             'JOIN works w ON w.id=wc.work_id WHERE wc.category_id=? ORDER BY wc.display_order LIMIT 40', ('theme:0',)).fetchall()
@@ -198,8 +224,8 @@ def build(source: Path, output: Path, report_path: Path):
                     'database_sha256': hashlib.sha256(output.read_bytes()).hexdigest()}
         output.with_suffix('.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         report = {**manifest, 'checks': ['integrity_check', 'foreign_keys', 'all_text_round_trip',
-                   'category_coverage', 'poet_references', 'all_author_visibility', 'zhang_ruoxu_entry',
-                   'indexed_category_paging', 'all_category_pages', 'chinese_title_and_body_search'],
+                   'category_coverage', 'poet_references', 'all_author_visibility', 'zhang_ruoxu_entry', 'reviewed_text_phrases',
+                   'indexed_category_paging', 'all_category_pages', 'all_directory_pages', 'chinese_title_and_body_search'],
                   'categories': [{'kind': k, 'name': n, 'count': c} for k, n, c in counts],
                   'source_hashes': {k: hashlib.sha256(v).hexdigest() for k, v in raw.items()}}
         if room_checked:

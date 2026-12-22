@@ -9,15 +9,12 @@ import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.doOnNextLayout
 import androidx.core.view.isVisible
 import androidx.core.view.ViewCompat
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.recyclerview.widget.GridLayoutManager
-import androidx.recyclerview.widget.RecyclerView
 import com.chinesepoetry.tv.R
 import com.chinesepoetry.tv.databinding.ActivityBrowseBinding
 import kotlinx.coroutines.launch
@@ -31,7 +28,8 @@ class BrowseActivity : AppCompatActivity() {
     private val readerPositions = Bundle()
     private var renderedKey = ""
     private var restoreFocus = true
-    private val cards = CardAdapter(::openCard) { focusIds.putString(renderedKey, it) }
+    private val cards by lazy { PoetryResultsAdapter(::openCard,{ _ -> },retry={ model.loadMore(true) },
+        loadMore={ model.loadMore() },showHeadings=false,focused={ focusIds.putString(renderedKey,it.id) }) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -43,7 +41,6 @@ class BrowseActivity : AppCompatActivity() {
         binding = ActivityBrowseBinding.inflate(layoutInflater)
         setContentView(binding.root)
         loading=PoetryLoadingIndicator.attach(binding.root)
-        binding.grid.layoutManager = GridLayoutManager(this, 3)
         binding.grid.adapter = cards
         binding.grid.itemAnimator = null
         binding.favorite.setOnClickListener { model.toggleFavorite() }
@@ -51,12 +48,6 @@ class BrowseActivity : AppCompatActivity() {
         binding.reader.setOnClickListener { model.toggleFavorite() }
         binding.readerPage.setOnClickListener { model.toggleFavorite() }
         binding.retry.setOnClickListener { restoreFocus = true; model.reload() }
-        binding.grid.addOnScrollListener(object : RecyclerView.OnScrollListener() {
-            override fun onScrolled(recyclerView: RecyclerView, dx: Int, dy: Int) {
-                val layout = recyclerView.layoutManager as GridLayoutManager
-                if (layout.findLastVisibleItemPosition() >= cards.itemCount - 9) model.loadMore()
-            }
-        })
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
                 back()
@@ -116,17 +107,18 @@ class BrowseActivity : AppCompatActivity() {
         super.onSaveInstanceState(outState)
     }
 
-    private fun openCard(row: CardRow) {
+    private fun openCard(id: String) {
         val current = model.state.value
+        val category=current.categories.firstOrNull { it.id==id }
         if(current.kind=="flying") {
-            startActivity(Intent(this,FlyingActivity::class.java).putExtra("categoryId",row.id))
+            startActivity(Intent(this,FlyingActivity::class.java).putExtra("categoryId",id))
             return
         }
         if (current.kind == "chain") {
-            startActivity(Intent(this, GameActivity::class.java).putExtra("categoryId", row.id).putExtra("categoryName", row.title))
+            startActivity(Intent(this, GameActivity::class.java).putExtra("categoryId", id).putExtra("categoryName", category?.name.orEmpty()))
             return
         }
-        if (current.categoryId == null) model.openCategory(row.id, row.title) else model.openWork(row.id)
+        if (current.categoryId == null) category?.let { model.openCategory(it.id,it.name) } else model.openWork(id)
     }
 
     private fun render(state: BrowserState) {
@@ -134,7 +126,7 @@ class BrowseActivity : AppCompatActivity() {
             rememberPosition()
             renderedKey = state.key
             restoreFocus = true
-            cards.submitList(emptyList())
+            cards.show(LibraryState()) {}
         }
         binding.heading.isVisible = state.workId == null
         binding.root.setBackgroundColor(ContextCompat.getColor(this,if(state.workId!=null) R.color.reader_paper else R.color.home_paper))
@@ -182,17 +174,13 @@ class BrowseActivity : AppCompatActivity() {
             CardRow(it.id, it.title, firstVerse(it.preview))
         }
         val key = state.key
-        cards.submitList(rows) {
-            if (renderedKey != key || !restoreFocus || rows.isEmpty()) return@submitList
+        cards.show(LibraryState(rows=rows,hasMore=state.hasMore,loadingMore=state.loadingMore,pageError=state.pageError)) {
+            if (renderedKey != key || !restoreFocus || rows.isEmpty()) return@show
             @Suppress("DEPRECATION")
             val saved = positions.getParcelable<Parcelable>(key)
             val target = rows.indexOfFirst { it.id == focusIds.getString(key) }.coerceAtLeast(0)
             if (saved != null) binding.grid.layoutManager?.onRestoreInstanceState(saved)
-            binding.grid.doOnNextLayout {
-                if (renderedKey == key) binding.grid.findViewHolderForAdapterPosition(target)?.itemView?.requestFocus()
-            }
-            if (saved == null) binding.grid.scrollToPosition(target)
-            binding.grid.requestLayout()
+            cards.focusWork(rows[target].id,target) { renderedKey==key && binding.grid.isVisible }
             restoreFocus = false
         }
     }

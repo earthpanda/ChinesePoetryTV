@@ -21,7 +21,8 @@ sealed class PoetryResultRow(val key: String) {
 
 class PoetryResultsAdapter(private val openWork: (String)->Unit, private val openAuthor: (HomeTile)->Unit,
                            private val retry: ()->Unit, private val loadMore: ()->Unit = {},
-                           private val showHeadings: Boolean=true) : ListAdapter<PoetryResultRow,RecyclerView.ViewHolder>(Diff) {
+                           private val showHeadings: Boolean=true,
+                           private val focused: (CardRow)->Unit = {}) : ListAdapter<PoetryResultRow,RecyclerView.ViewHolder>(Diff) {
     init { stateRestorationPolicy=StateRestorationPolicy.PREVENT_WHEN_EMPTY }
     private val prepared=ArrayDeque<PoetryWorkCard>()
     private var grid: PoetryVerticalGridView?=null
@@ -208,6 +209,12 @@ class PoetryResultsAdapter(private val openWork: (String)->Unit, private val ope
                     val position=bindingAdapterPosition
                     if(position!=RecyclerView.NO_POSITION) (getItem(position) as? PoetryResultRow.Poems)
                         ?.cards?.getOrNull(index)?.let { openWork(it.id) }
+                }
+                card.setOnFocusChangeListener { view,hasFocus ->
+                    view.updatePoetryFocus()
+                    val position=bindingAdapterPosition
+                    if(hasFocus && position!=RecyclerView.NO_POSITION)
+                        (getItem(position) as? PoetryResultRow.Poems)?.cards?.getOrNull(index)?.let(focused)
                 }
             }
         }

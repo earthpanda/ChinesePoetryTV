@@ -1,0 +1,1910 @@
+{
+  "date": "2026-12-21",
+  "scope": "442 works; automated reference comparison plus explicitly reviewed phrase corrections. Text equality is not proof of an authoritative edition. Unresolved works remain pending.",
+  "before_catalog_sha256": "729ad207ba3b00072107b9b11f107206a4f9b027740bb935f53637a26239e36c",
+  "changed_works": 88,
+  "changes": [
+    {
+      "work_id": "989afc65ad0c25ab2c90",
+      "title": "回乡偶书二首 一",
+      "author": "贺知章",
+      "changes": [
+        {
+          "before": "乡音难改",
+          "after": "乡音无改",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "a7f135530ec93f5d9e8e",
+      "title": "凉州词",
+      "author": "王之涣",
+      "changes": [
+        {
+          "before": "春光不度",
+          "after": "春风不度",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "24412e06506cd6d30d10",
+      "title": "黄鹤楼送孟浩然之广陵",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "碧山尽",
+          "after": "碧空尽",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "7395101eb5f32649098b",
+      "title": "早发白帝城",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "猨声啼不尽",
+          "after": "猿声啼不住",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%97%A9%E7%99%BC%E7%99%BD%E5%B8%9D%E5%9F%8E",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "9e4c7a56677cbd259547",
+      "title": "望天门山",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "至北回",
+          "after": "至此回",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%A4%A9%E9%96%80%E5%B1%B1"
+      ]
+    },
+    {
+      "work_id": "4a92f16bbce32869b712",
+      "title": "江畔独步寻花七绝句 五",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "嬾困",
+          "after": "懒困",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%B1%9F%E7%95%94%E7%8D%A8%E6%AD%A5%E5%B0%8B%E8%8A%B1%E4%B8%83%E7%B5%B6%E5%8F%A5"
+      ]
+    },
+    {
+      "work_id": "f1740c22d9de377a81f0",
+      "title": "枫桥夜泊",
+      "author": "张继",
+      "changes": [
+        {
+          "before": "江枫渔父",
+          "after": "江枫渔火",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%A5%93%E6%A9%8B%E5%A4%9C%E6%B3%8A",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "04fde7843cb0a1eb58e7",
+      "title": "江雪",
+      "author": "柳宗元",
+      "changes": [
+        {
+          "before": "万迳",
+          "after": "万径",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%B1%9F%E9%9B%AA",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "892f5bbc022cd1c2b908",
+      "title": "元日",
+      "author": "王安石",
+      "changes": [
+        {
+          "before": "东风送暖",
+          "after": "春风送暖",
+          "kind": "通行版本",
+          "occurrences": 1
+        },
+        {
+          "before": "争插新桃",
+          "after": "总把新桃",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%85%83%E6%97%A5%20%28%E7%8E%8B%E5%AE%89%E7%9F%B3%29"
+      ]
+    },
+    {
+      "work_id": "d3280aee01f86ecb0f50",
+      "title": "泊船瓜洲",
+      "author": "王安石",
+      "changes": [
+        {
+          "before": "锺山",
+          "after": "钟山",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%B3%8A%E8%88%B9%E7%93%9C%E6%B4%B2"
+      ]
+    },
+    {
+      "work_id": "6fe1fdc607fc9e951526",
+      "title": "题西林壁",
+      "author": "苏轼",
+      "changes": [
+        {
+          "before": "高低总不同",
+          "after": "高低各不同",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81%20%28%E8%98%87%E8%BB%BE%29"
+      ]
+    },
+    {
+      "work_id": "b25b60f97defada406b8",
+      "title": "杜少府之任蜀州",
+      "author": "王勃",
+      "changes": [
+        {
+          "before": "比隣",
+          "after": "比邻",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "在岐路",
+          "after": "在歧路",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "306fe612ca162a0262e0",
+      "title": "使至塞上",
+      "author": "王维",
+      "changes": [
+        {
+          "before": "逢候吏",
+          "after": "逢候骑",
+          "kind": "采用教材及通行版本",
+          "occurrences": 1,
+          "note": "候吏见顾可久本、唐诗品汇等异文记录，不判作无据错字；本项目统一采用候骑。"
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E4%BD%BF%E8%87%B3%E5%A1%9E%E4%B8%8A",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://www.pinshiwen.com/shiji/wangwei/20200822288312.html"
+      ]
+    },
+    {
+      "work_id": "49f35261c8e20ded877b",
+      "title": "行路难三首 一",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "投筯",
+          "after": "投箸",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "拔劒",
+          "after": "拔剑",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "多岐路",
+          "after": "多歧路",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "a608e75286535f59c85f",
+      "title": "茅屋为秋风所破歌",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "沈塘坳",
+          "after": "沉塘坳",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "南邨",
+          "after": "南村",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "倚仗自叹息",
+          "after": "倚杖自叹息",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "骄儿",
+          "after": "娇儿",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "床床屋漏",
+          "after": "床头屋漏",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf",
+        "https://zh.wikisource.org/wiki/%E8%8C%85%E5%B1%8B%E7%82%BA%E7%A7%8B%E9%A2%A8%E6%89%80%E7%A0%B4%E6%AD%8C"
+      ]
+    },
+    {
+      "work_id": "db417f910f45356addce",
+      "title": "酬乐天扬州初逢席上见赠",
+      "author": "刘禹锡",
+      "changes": [
+        {
+          "before": "闻篴赋",
+          "after": "闻笛赋",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "沈舟",
+          "after": "沉舟",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E9%85%AC%E6%A8%82%E5%A4%A9%E6%8F%9A%E5%B7%9E%E5%88%9D%E9%80%A2%E5%B8%AD%E4%B8%8A%E8%A6%8B%E8%B4%88",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "527cc759f468954e87ee",
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "changes": [
+        {
+          "before": "干戈落落",
+          "after": "干戈寥落",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "风抛絮",
+          "after": "风飘絮",
+          "kind": "通行版本",
+          "occurrences": 1
+        },
+        {
+          "before": "身世飘摇",
+          "after": "身世浮沉",
+          "kind": "通行版本",
+          "occurrences": 1
+        },
+        {
+          "before": "皇恐",
+          "after": "惶恐",
+          "kind": "字形规范",
+          "occurrences": 2
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E9%81%8E%E9%9B%B6%E4%B8%81%E6%B4%8B",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "title": "春江花月夜",
+      "author": "张若虚",
+      "changes": [
+        {
+          "before": "遶芳甸",
+          "after": "绕芳甸",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "月裴回",
+          "after": "月徘徊",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "沈沈",
+          "after": "沉沉",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf",
+        "https://zh.wikisource.org/wiki/%E6%98%A5%E6%B1%9F%E8%8A%B1%E6%9C%88%E5%A4%9C%20%28%E5%BC%B5%E8%8B%A5%E8%99%9B%29"
+      ]
+    },
+    {
+      "work_id": "c8dd8d6451314bc23248",
+      "title": "蜀道难",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "噫吁戏",
+          "after": "噫吁嚱",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "猨猱",
+          "after": "猿猱",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "砅厓",
+          "after": "砯崖",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "劒阁",
+          "after": "剑阁",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3%20%28%E6%9D%8E%E7%99%BD%29",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "2ca834f0893444b41bb2",
+      "title": "梦游天姥吟留别",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "云霓明灭",
+          "after": "云霞明灭",
+          "kind": "通行版本",
+          "occurrences": 1
+        },
+        {
+          "before": "可覩",
+          "after": "可睹",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "清猨啼",
+          "after": "清猿啼",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "石扇",
+          "after": "石扉",
+          "kind": "通行版本",
+          "occurrences": 1
+        },
+        {
+          "before": "怳惊起",
+          "after": "恍惊起",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "别君去时",
+          "after": "别君去兮",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E5%A4%A2%E9%81%8A%E5%A4%A9%E5%A7%A5%E5%90%9F%E7%95%99%E5%88%A5",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "f0e8388c792e14efe4ee",
+      "title": "将进酒",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "讙谑",
+          "after": "欢谑",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92%20%28%E6%9D%8E%E7%99%BD%29",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "162b3bfaa67e9958570b",
+      "title": "蜀相",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "映堦",
+          "after": "映阶",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E8%9C%80%E7%9B%B8",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "4a6bef30b312af1cf9dd",
+      "title": "李凭箜篌引",
+      "author": "李贺",
+      "changes": [
+        {
+          "before": "空白凝云",
+          "after": "空山凝云",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "凤皇呌",
+          "after": "凤凰叫",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "女娲链石",
+          "after": "女娲炼石",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "梦入坤山",
+          "after": "梦入神山",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E6%9D%8E%E6%86%91%E7%AE%9C%E7%AF%8C%E5%BC%95",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "6e9c189a0b82ab52c82c",
+      "title": "鹊桥仙",
+      "author": "秦观",
+      "changes": [
+        {
+          "before": "若是长久时",
+          "after": "若是久长时",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E9%B5%B2%E6%A9%8B%E4%BB%99%20%28%E7%A7%A6%E8%A7%80%29"
+      ]
+    },
+    {
+      "work_id": "cb01cfafba41fcd33a85",
+      "title": "小儿垂钓",
+      "author": "胡令能",
+      "changes": [
+        {
+          "before": "穉子",
+          "after": "稚子",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%B0%8F%E5%85%92%E5%9E%82%E9%87%A3"
+      ]
+    },
+    {
+      "work_id": "df9f4b65201d6d91334f",
+      "title": "闻官军收河南河北",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "劒外",
+          "after": "剑外",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E8%81%9E%E5%AE%98%E8%BB%8D%E6%94%B6%E6%B2%B3%E5%8D%97%E6%B2%B3%E5%8C%97",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "6d3a14c91aef841fee9e",
+      "title": "江南逢李龟年",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "歧王",
+          "after": "岐王",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%B1%9F%E5%8D%97%E9%80%A2%E6%9D%8E%E9%BE%9C%E5%B9%B4",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "bc3156aeb72e8c73366b",
+      "title": "渡荆门送别",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "仍连",
+          "after": "仍怜",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%B8%A1%E8%8D%8A%E9%96%80%E9%80%81%E5%88%A5",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "0be4a7d83c304c74ebb2",
+      "title": "石壕吏",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "石壕邨",
+          "after": "石壕村",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "附书致",
+          "after": "附书至",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "无完帬",
+          "after": "无完裙",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E7%9F%B3%E5%A3%95%E5%90%8F",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "39e780a4a86850a78f4d",
+      "title": "送友人",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "遶东城",
+          "after": "绕东城",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E9%80%81%E5%8F%8B%E4%BA%BA%20%28%E6%9D%8E%E7%99%BD%29"
+      ]
+    },
+    {
+      "work_id": "f94f05d9b491fbc9dd87",
+      "title": "月夜忆舍弟",
+      "author": "杜甫",
+      "changes": [
+        {
+          "before": "秋边一雁",
+          "after": "边秋一雁",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "寄书长不避",
+          "after": "寄书长不达",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%9C%88%E5%A4%9C%E6%86%B6%E8%88%8D%E5%BC%9F"
+      ]
+    },
+    {
+      "work_id": "9385f9b8b9c0b035b9cb",
+      "title": "定风波",
+      "author": "苏轼",
+      "changes": [
+        {
+          "before": "向来潇洒处",
+          "after": "向来萧瑟处",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "7cd5150f4f751ed69c47",
+      "title": "月下独酌四首 一",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "月裴回",
+          "after": "月徘徊",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E6%9C%88%E4%B8%8B%E7%8D%A8%E9%85%8C%E5%9B%9B%E9%A6%96",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "43ace1d90c603bc0abdf",
+      "title": "长恨歌",
+      "author": "白居易",
+      "changes": [
+        {
+          "before": "劒阁",
+          "after": "剑阁",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "宫叶满阶红不埽",
+          "after": "落叶满阶红不扫",
+          "kind": "通行版本及字形规范",
+          "occurrences": 1,
+          "note": "宫叶有底本支持，不判作无据错字；本项目采用落叶这一通行读法，同时把埽规范为扫。"
+        },
+        {
+          "before": "棃",
+          "after": "梨",
+          "kind": "字形规范",
+          "occurrences": 2
+        },
+        {
+          "before": "展转思",
+          "after": "辗转思",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "求之徧",
+          "after": "求之遍",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "起裴回",
+          "after": "起徘徊",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "玉容寂莫",
+          "after": "玉容寂寞",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "恨緜緜",
+          "after": "恨绵绵",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://m.gushiwen.cn/mingju/juv_abd148152cca.aspx",
+        "https://www.classicalchineseliterature.org/article.php?article=%E9%95%B7%E6%81%A8%E6%AD%8C&class=0&lang=cs&p=0",
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=21325&la=0",
+        "https://zh.wikisource.org/zh-hans/長恨歌"
+      ]
+    },
+    {
+      "work_id": "a06a195b83ba03646078",
+      "title": "阿房宫赋",
+      "author": "杜牧",
+      "changes": [
+        {
+          "before": "尽态极姘",
+          "after": "尽态极妍",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E9%98%BF%E6%88%BF%E5%AE%AE%E8%B3%A6",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm",
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "30756393b85eb8e324a0",
+      "title": "岳阳楼记",
+      "author": "范仲淹",
+      "changes": [
+        {
+          "before": "日星隐耀",
+          "after": "日星隐曜",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "浮光耀金",
+          "after": "浮光跃金",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "宠辱皆忘",
+          "after": "宠辱偕忘",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98"
+      ]
+    },
+    {
+      "work_id": "e0f5847bae59811f72df",
+      "title": "五代史伶官传序",
+      "author": "欧阳修",
+      "changes": [
+        {
+          "before": "逸豫可以忘身",
+          "after": "逸豫可以亡身",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E4%BA%94%E4%BB%A3%E5%8F%B2%E4%BC%B6%E5%AE%98%E5%82%B3%E5%BA%8F"
+      ]
+    },
+    {
+      "work_id": "c711405b155059c6e464",
+      "title": "石钟山记",
+      "author": "苏轼",
+      "changes": [
+        {
+          "before": "至其夜",
+          "after": "至莫夜",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "山人栖鹘",
+          "after": "山上栖鹘",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "魏献子",
+          "after": "魏庄子",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E7%9F%B3%E9%90%98%E5%B1%B1%E8%A8%98",
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "843689be89a2c7ff033b",
+      "title": "少年中国说",
+      "author": "梁启超",
+      "changes": [
+        {
+          "before": "风尘吸张",
+          "after": "风尘翕张",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.lib.sjtu.edu.cn/uploadfile/2015/0508/20150508041026268.pdf",
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/106737-01.pdf"
+      ]
+    },
+    {
+      "work_id": "e349beaf810a659676b5",
+      "title": "十五从军征",
+      "author": "佚名",
+      "changes": [
+        {
+          "before": "作飰",
+          "after": "作饭",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://bridge.chinese.cn/test/questions?page=99",
+        "https://www.ecsponline.com/yz/B0F8399B7C439407BBF4874227A4E3EFB000.pdf"
+      ]
+    },
+    {
+      "work_id": "86411bd21c95ea39ea56",
+      "title": "观书有感",
+      "author": "朱熹",
+      "changes": [
+        {
+          "before": "问渠哪得",
+          "after": "问渠那得",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E8%A7%80%E6%9B%B8%E6%9C%89%E6%84%9F"
+      ]
+    },
+    {
+      "work_id": "230e0236db38d890a749",
+      "title": "前赤壁赋",
+      "author": "苏轼",
+      "changes": [
+        {
+          "before": "此非曹孟德之困于周郎之诗乎",
+          "after": "此非曹孟德之诗乎",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "此非孟德者乎",
+          "after": "此非孟德之困于周郎者乎",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "之所共食",
+          "after": "之所共适",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm"
+      ]
+    },
+    {
+      "work_id": "4f54c75ef5cf8e408063",
+      "title": "六国论",
+      "author": "苏洵",
+      "changes": [
+        {
+          "before": "自牧以谗诛",
+          "after": "洎牧以谗诛",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "天下之大，下而",
+          "after": "天下之大，而",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems_highschool.json",
+        "https://zh.wikisource.org/wiki/%E5%85%AD%E5%9C%8B%E8%AB%96%20%28%E8%98%87%E6%B4%B5%29"
+      ]
+    },
+    {
+      "work_id": "8a8f57a4a01830b4344d",
+      "title": "问刘十九",
+      "author": "白居易",
+      "changes": [
+        {
+          "before": "小火垆",
+          "after": "小火炉",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%95%8F%E5%8A%89%E5%8D%81%E4%B9%9D"
+      ]
+    },
+    {
+      "work_id": "2e4326d49c585404a0a1",
+      "title": "为有",
+      "author": "李商隐",
+      "changes": [
+        {
+          "before": "金龟壻",
+          "after": "金龟婿",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E7%82%BA%E6%9C%89"
+      ]
+    },
+    {
+      "work_id": "83aa86be0f3cf3954578",
+      "title": "醉花阴",
+      "author": "李清照",
+      "changes": [
+        {
+          "before": "东篱把洒",
+          "after": "东篱把酒",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E9%86%89%E8%8A%B1%E9%99%B0%20%28%E6%9D%8E%E6%B8%85%E7%85%A7%29",
+        "https://zsb.jift.edu.cn/info/1146/2642.htm"
+      ]
+    },
+    {
+      "work_id": "9bb58604b2f0928bdc6f",
+      "title": "闺怨",
+      "author": "王昌龄",
+      "changes": [
+        {
+          "before": "夫壻",
+          "after": "夫婿",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://article.xuexi.cn/html/9247622565283394213.html",
+        "https://doosho.com/cn/82/10/258"
+      ]
+    },
+    {
+      "work_id": "a547c57ddb7c1716ae58",
+      "title": "奉和中书舍人贾至早朝大明宫",
+      "author": "岑参",
+      "changes": [
+        {
+          "before": "劒佩",
+          "after": "剑佩",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/奉和中書舍人賈至早朝大明宮"
+      ]
+    },
+    {
+      "work_id": "ef857f7ba4bf415c63ff",
+      "title": "与诸子登岘山",
+      "author": "孟浩然",
+      "changes": [
+        {
+          "before": "羊公碑字在",
+          "after": "羊公碑尚在",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E8%88%87%E8%AB%B8%E5%AD%90%E7%99%BB%E5%B3%B4%E5%B1%B1"
+      ]
+    },
+    {
+      "work_id": "95f50579decd4cf2c332",
+      "title": "望洞庭湖赠张丞相",
+      "author": "孟浩然",
+      "changes": [
+        {
+          "before": "空有羡鱼情",
+          "after": "徒有羡鱼情",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "a688ffe6e3c1ecdf3034",
+      "title": "八声甘州",
+      "author": "柳永",
+      "changes": [
+        {
+          "before": "霜风凄惨",
+          "after": "霜风凄紧",
+          "kind": "内容订正",
+          "occurrences": 1
+        },
+        {
+          "before": "妆楼望",
+          "after": "妆楼颙望",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%85%AB%E8%81%B2%E7%94%98%E5%B7%9E%20%28%E6%9F%B3%E6%B0%B8%29",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf"
+      ]
+    },
+    {
+      "work_id": "1a429e343e8a938d5494",
+      "title": "定风波",
+      "author": "柳永",
+      "changes": [
+        {
+          "before": "腻云。",
+          "after": "腻云亸。",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%AE%9A%E9%A2%A8%E6%B3%A2%20%28%E6%9F%B3%E6%B0%B8%29"
+      ]
+    },
+    {
+      "work_id": "003d4be61831b654b483",
+      "title": "木兰花令·拟古决绝词",
+      "author": "纳兰性德",
+      "changes": [
+        {
+          "before": "却道故心人易变",
+          "after": "却道故人心易变",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://lib.jit.edu.cn/__local/E/74/C0/D23E37DD822888A197E9CA73470_F3201F90_68B1C9.pdf",
+        "https://shishuguan.com/works/work-674a2a8ad76278cc6555c928d5693b04"
+      ]
+    },
+    {
+      "work_id": "ab772de99ad93484b077",
+      "title": "蒹葭",
+      "author": "《诗经》",
+      "changes": [
+        {
+          "before": "白露未曦",
+          "after": "白露未晞",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm",
+        "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf",
+        "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E8%92%B9%E8%91%AD"
+      ]
+    },
+    {
+      "work_id": "36f5b8644ed3cf8ade84",
+      "title": "古朗月行",
+      "author": "李白",
+      "changes": [
+        {
+          "before": "飞在白云端",
+          "after": "飞在青云端",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E5%8F%A4%E6%9C%97%E6%9C%88%E8%A1%8C"
+      ]
+    },
+    {
+      "work_id": "b4b88419ab2d27b2bffd",
+      "title": "赠刘景文",
+      "author": "苏轼",
+      "changes": [
+        {
+          "before": "正是橙黄橘绿时",
+          "after": "最是橙黄橘绿时",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.pep.com.cn/xw/zt/hd/zjywjytbskjc/201905/t20190516_1938202.html",
+        "https://www.classicalchineseliterature.org/article.php?article=%E8%B4%88%E5%8A%89%E6%99%AF%E6%96%87&class=0&lang=cs&p=0",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "738cfa55ba66fdc88d8a",
+      "title": "夏日绝句",
+      "author": "李清照",
+      "changes": [
+        {
+          "before": "生当为人杰，死亦作鬼雄",
+          "after": "生当作人杰，死亦为鬼雄",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://dev98.oa.henanyuexue.com/static/szjc-resources/pdf/a/y/1/4.pdf",
+        "https://www.artype.cn/detail?id=5079",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "c3762356355b9fdd622c",
+      "title": "村晚",
+      "author": "雷震",
+      "changes": [
+        {
+          "before": "草满寒塘",
+          "after": "草满池塘",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E6%9D%91%E6%99%9A"
+      ]
+    },
+    {
+      "work_id": "b0193459b5f4d1d73493",
+      "title": "游园不值",
+      "author": "叶绍翁",
+      "changes": [
+        {
+          "before": "应嫌屐齿",
+          "after": "应怜屐齿",
+          "kind": "教材版本",
+          "occurrences": 1
+        },
+        {
+          "before": "十扣柴门九不开",
+          "after": "小扣柴扉久不开",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.pep.com.cn/bks/xxyw/jzjd/202505/W020250531384508951141.pdf",
+        "https://zh.wikisource.org/zh-hans/遊園不值",
+        "https://zy.21cnjy.com/14761683",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "b7d78ed5f4b66844a487",
+      "title": "如梦令",
+      "author": "李清照",
+      "changes": [
+        {
+          "before": "沈醉",
+          "after": "沉醉",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "ac0f6c9535e4bb4aebbb",
+      "title": "杂曲歌辞 浪淘沙 八",
+      "author": "刘禹锡",
+      "changes": [
+        {
+          "before": "沙沈",
+          "after": "沙沉",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E6%B5%AA%E6%B7%98%E6%B2%99%E4%B9%9D%E9%A6%96"
+      ]
+    },
+    {
+      "work_id": "1e45bdac6a5a10e3a74e",
+      "title": "山石",
+      "author": "韩愈",
+      "changes": [
+        {
+          "before": "疎粝",
+          "after": "疏粝",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E5%B1%B1%E7%9F%B3"
+      ]
+    },
+    {
+      "work_id": "b0970fd9470ed52f5fe1",
+      "title": "八月十五夜赠张功曹",
+      "author": "韩愈",
+      "changes": [
+        {
+          "before": "一桮",
+          "after": "一杯",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "搥大鼓",
+          "after": "捶大鼓",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "追廻",
+          "after": "追回",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "君歌且休听我歌，我歌今与君殊科。",
+          "after": "君歌且休听我歌，我歌今与君殊科。\n一年明月今宵多，人生由命非由他。\n有酒不饮奈明何！",
+          "kind": "补全缺失结尾",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://zh.wikisource.org/wiki/%E5%85%AB%E6%9C%88%E5%8D%81%E4%BA%94%E5%A4%9C%E8%B4%88%E5%BC%B5%E5%8A%9F%E6%9B%B9",
+        "https://www.gushiwen.cn/mingju/juv_a7d7ff7edfb4.aspx",
+        "https://zh.wikisource.org/wiki/八月十五夜贈張功曹"
+      ]
+    },
+    {
+      "work_id": "304a06643a660561df6a",
+      "title": "石鼓歌",
+      "author": "韩愈",
+      "changes": [
+        {
+          "before": "劒",
+          "after": "剑",
+          "kind": "字形规范",
+          "occurrences": 2
+        },
+        {
+          "before": "众僊",
+          "after": "众仙",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "博士徴",
+          "after": "博士征",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "氊包",
+          "after": "毡包",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E7%9F%B3%E9%BC%93%E6%AD%8C%20%28%E9%9F%93%E6%84%88%29"
+      ]
+    },
+    {
+      "work_id": "81db2fc14269c0b38e7d",
+      "title": "相和歌辞 长信怨 二",
+      "author": "王昌龄",
+      "changes": [
+        {
+          "before": "裴回",
+          "after": "徘徊",
+          "kind": "字形规范",
+          "occurrences": 1
+        },
+        {
+          "before": "鵶",
+          "after": "鸦",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E9%95%B7%E4%BF%A1%E6%80%A8%20%28%E7%8E%8B%E6%98%8C%E9%BD%A1%29"
+      ]
+    },
+    {
+      "work_id": "c14c0cdb61984eb43214",
+      "title": "芙蓉楼送辛渐二首 一",
+      "author": "王昌龄",
+      "changes": [
+        {
+          "before": "寒雨连天夜入湖",
+          "after": "寒雨连江夜入吴",
+          "kind": "教材版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json",
+        "https://www.pep.com.cn/rjdt/mtbd/202307/t20230718_1984406.shtml"
+      ]
+    },
+    {
+      "work_id": "5ada35274563d948f10a",
+      "title": "天上谣",
+      "author": "李贺",
+      "changes": [
+        {
+          "before": "鵞管",
+          "after": "鹅管",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E5%A4%A9%E4%B8%8A%E8%AC%A0"
+      ]
+    },
+    {
+      "work_id": "eb980c3a504747e1ab31",
+      "title": "赠陈商",
+      "author": "李贺",
+      "changes": [
+        {
+          "before": "劒",
+          "after": "剑",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E8%B4%88%E9%99%B3%E5%95%86"
+      ]
+    },
+    {
+      "work_id": "7ed5fda5c6c5d298b70d",
+      "title": "少年游",
+      "author": "柳永",
+      "changes": [
+        {
+          "before": "高柳乱蝉栖",
+          "after": "高柳乱蝉嘶",
+          "kind": "通行版本",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/少年遊_(柳永)",
+        "https://file.xdf.cn/uploads/200920/1506_200920150132YqODsmyornRtin41.pdf",
+        "https://zh.wikisource.org/wiki/%E5%AE%8B%E8%A9%9E%E4%B8%89%E7%99%BE%E9%A6%96"
+      ]
+    },
+    {
+      "work_id": "cf79b27655453ac027a4",
+      "title": "唐禅社首乐章 顺和",
+      "author": "贺知章",
+      "changes": [
+        {
+          "before": "黄只",
+          "after": "黄祇",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315480.pdf",
+        "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7112"
+      ]
+    },
+    {
+      "work_id": "0749f838863dfa1c7fae",
+      "title": "庭中有奇树",
+      "author": "佚名",
+      "changes": [
+        {
+          "before": "但感物候时",
+          "after": "但感别经时",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://m.pep.com.cn/zt/ysywjc/sfsd/8s/201807/t20180704_1926291.shtml",
+        "https://lib.zufe.edu.cn/Home/ServiceDetail/5533",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "6248eabdee24a62595cf",
+      "title": "离骚",
+      "author": "屈原",
+      "changes": [
+        {
+          "before": "汨余若将不及",
+          "after": "汩余若将不及",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.gushiwen.cn/mingju/juv.aspx?id=30b23d76b7b5",
+        "https://zh.wikisource.org/zh-hans/離騷"
+      ]
+    },
+    {
+      "work_id": "5fae0309461b1cd7031a",
+      "title": "曹刿论战",
+      "author": "左丘明",
+      "changes": [
+        {
+          "before": "犠牲玉帛",
+          "after": "牺牲玉帛",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/曹劌論戰",
+        "https://raw.githubusercontent.com/xuegushi/gushi_k12/main/src/data/poems.json"
+      ]
+    },
+    {
+      "work_id": "9c066bb35fe23aeb181b",
+      "title": "谏太宗十思疏",
+      "author": "魏征",
+      "changes": [
+        {
+          "before": "弘兹九得",
+          "after": "弘兹九德",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://tsjyb.jsbc.edu.cn/_upload/article/files/2f/d8/8876382a4235a2ad2c776bf79103/baa3393f-891f-4325-bf2c-614e100b1dbc.pdf",
+        "https://www.zzcsjr.edu.cn/info/1027/3042.htm"
+      ]
+    },
+    {
+      "work_id": "7f012338b60a103b6d93",
+      "title": "梅岭三章",
+      "author": "陈毅",
+      "changes": [
+        {
+          "before": "投生革命即为家",
+          "after": "投身革命即为家",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://gz.people.com.cn/n2/2020/0227/c375236-33833368.html",
+        "https://wxjfw.cwxu.edu.cn/info/1035/1760.htm"
+      ]
+    },
+    {
+      "work_id": "993a3fcc983fa7e7de7b",
+      "title": "读山海经（其十）",
+      "author": "陶渊明",
+      "changes": [
+        {
+          "before": "徒没在昔心，良晨讵可待",
+          "after": "徒设在昔心，良辰讵可待",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/049931-01.pdf",
+        "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf"
+      ]
+    },
+    {
+      "work_id": "0ae162601bc937915f74",
+      "title": "鹤冲天",
+      "author": "柳永",
+      "changes": [
+        {
+          "before": "且恁偎红翠",
+          "after": "且恁偎红倚翠",
+          "kind": "内容订正",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.guwendao.net/mingju/juv_2b9493f10934.aspx",
+        "https://xbbjb.swu.edu.cn/__local/4/B4/96/D7B5735FC0A1DBC5A73DDC6C55A_3E27A8B6_1E6FDEF.pdf?e=.pdf"
+      ]
+    },
+    {
+      "work_id": "6c718cb4a3c89c462c64",
+      "title": "劝学",
+      "author": "荀子",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "蛇蟮之穴",
+          "after": "蛇鳝之穴",
+          "kind": "字形规范",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=44",
+        "https://www.gushiwen.cn/mingju/juv.aspx?id=7268d10de47d"
+      ]
+    },
+    {
+      "work_id": "88cc272992f7ea83e975",
+      "title": "移居（其一）",
+      "author": "陶渊明",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "疑义相与析",
+          "after": "疑义相与析。",
+          "kind": "补全句末标点",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://zh.wikisource.org/zh/江西通志_(四庫全書本)/卷147",
+        "https://www.classicalchineseliterature.org/article.php?article=%E7%A7%BB%E5%B1%85%E4%BA%8C%E9%A6%96&class=0&lang=ct&p=0"
+      ]
+    },
+    {
+      "work_id": "b273792ba040e94339f6",
+      "title": "将发",
+      "author": "李贺",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "[濩]落将行去",
+          "after": "濩落将行去",
+          "kind": "移除混入正文的校勘括号",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315773.pdf#page=3",
+        "https://www.diyifanwen.net/gushici/shiwen/100874/"
+      ]
+    },
+    {
+      "work_id": "8bc4644542e6da70c0f2",
+      "title": "邹忌讽齐王纳谏",
+      "author": "刘向",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "63c464a7f19dce2ef2ee",
+      "title": "屈原列传",
+      "author": "司马迁",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "34f2e4d0d2e83435828b",
+      "title": "陈情表",
+      "author": "李密",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 2,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "66eb2bc13e8485ca8177",
+      "title": "桃花源记",
+      "author": "陶渊明",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "ccbdda35cbff93003338",
+      "title": "临江仙·夜登小阁，忆洛中旧游",
+      "author": "陈与义",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "馀",
+          "after": "余",
+          "kind": "通用规范字形",
+          "occurrences": 1,
+          "note": "逐篇核对均为余数、余下或余韵义，不涉及人名；不是不分语境的全库替换。"
+        }
+      ],
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html",
+        "https://ctext.org/dictionary.pl?char=%E9%A6%80&if=gb&remap=gb"
+      ]
+    },
+    {
+      "work_id": "d0e85df267fe6c40d175",
+      "title": "愚公移山",
+      "author": "列子",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "吾与汝俱平险",
+          "after": "吾与汝毕力平险",
+          "kind": "采用教材及通行读法",
+          "occurrences": 1
+        },
+        {
+          "date": "2026-12-22",
+          "before": "无垄断焉",
+          "after": "无陇断焉",
+          "kind": "采用教材用字",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://jyj.jiyuan.gov.cn/jyjx/jxyj/P020240305530155909338.pdf#page=93",
+        "https://zh.wikisource.org/zh-hans/列子集釋/卷05"
+      ]
+    },
+    {
+      "work_id": "6861e5c4ebd96cafd845",
+      "title": "苏武传",
+      "author": "班固",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "单于愈益欲降，乃幽武",
+          "after": "单于愈益欲降之，乃幽武",
+          "kind": "补足所指代词",
+          "occurrences": 1
+        }
+      ],
+      "sources": [
+        "https://wxy.ahnu.edu.cn/__local/F/C6/3E/D723F7EF60033569335F0091F3F_092E9551_E8886.pdf#page=6",
+        "https://jw.xzhmu.edu.cn/info/1027/3444.htm"
+      ]
+    },
+    {
+      "work_id": "337eab0951d18746373b",
+      "title": "活板",
+      "author": "沈括",
+      "changes": [
+        {
+          "date": "2026-12-22",
+          "before": "殊不沾污。",
+          "after": "殊不沾污。\n升死，其印为予群从所得，至今保藏。",
+          "kind": "补齐所采用选本结尾",
+          "occurrences": 1,
+          "note": "保留原有五代时开头的选本文字，补入出版社公开选本的末句。保藏、宝藏、余/予在其他选本中另有差异；不把不同节选范围都称作错字。"
+        }
+      ],
+      "sources": [
+        "https://sjs.com.cn/Images/attached/file/20140526/20140526153828_1662.pdf#page=36",
+        "https://www.renrendoc.com/paper/113326733.html"
+      ]
+    }
+  ],
+  "latest_review_date": "2026-12-22"
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataset_sha256": "8dcfe22332b1bc974cab9a9da0b39cc22c0c1404a59d57aa1fd8489ff1604715",
+  "dataset_sha256": "d2389d002f12b21a27188ac5b423deca7818da249121000a7e698038d51963a2",
   "categories": [
     {
       "id": "flying:花",
@@ -78,11 +78,11 @@
       "id": "flying:雨",
       "name": "雨",
       "file": "u96e8.json",
-      "count": 44,
+      "count": 43,
       "displayOrder": 6,
       "difficulties": [
         15,
-        15,
+        14,
         14
       ]
     },
@@ -210,10 +210,10 @@
       "id": "flying:湖",
       "name": "湖",
       "file": "u6e56.json",
-      "count": 13,
+      "count": 12,
       "displayOrder": 17,
       "difficulties": [
-        5,
+        4,
         4,
         4
       ]

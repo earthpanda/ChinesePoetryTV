@@ -1,0 +1,2824 @@
+{
+  "date": "2026-12-22",
+  "scope": "11 previously unaligned works; selected disputed readings and source-parser corrections",
+  "before_catalog_sha256": "7fdb38a7e3878d1ed901c806ec3cf8a56115cb055fdffbdc884c714fa3d3e94c",
+  "after_catalog_sha256": "6f4ab56519638f252c15a1c356c037d315cccf1b1284dd892c5130ecbd1572dd",
+  "full_alignment_records": [
+    {
+      "work_id": "b6f4b3a7b148947f5224",
+      "title": "冬夜读书示子聿八首  其三",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://www.lib.tongji.edu.cn/index.php?classid=11979&newsid=32740&t=show",
+        "https://yanjiu.sizhengwang.cn/previewdoc/data/reslib/2019/0403/11/114135_5632029_HHkxEpf.pdf"
+      ],
+      "reference_text": "古人学问无遗力，少壮工夫老始成。纸上得来终觉浅，绝知此事要躬行。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "高校图书馆页面列出原典全文和出版来源；仅核对组诗第三首，不拼入其余七首。"
+    },
+    {
+      "work_id": "7dace2fa52c48695383d",
+      "title": "赠别二首 一",
+      "status": "manual_alignment_with_documented_variants",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://m.gushiwen.cn/gushiwen_ee40af0039.aspx",
+        "https://www.clemson.edu/cah/academics/languages/files/events/declamation/poems/chinese-poems-2022.pdf"
+      ],
+      "reference_text": "娉娉褭褭十三余，豆蔻梢头二月初。春风十里扬州路，卷上珠帘总不如。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "褭褭与袅袅是字形差异，保留现有褭褭；没有把组诗第二首误作本首内容。"
+    },
+    {
+      "work_id": "ebab30287f7b7bfff24e",
+      "title": "奉和虢州刘给事使君三堂新题二十一咏 北楼",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://www.hnwomen.com.cn/_upload/article/files/41/0c/5f6d7bef424dae8ca27059792b79/b0d8c6d3-c160-447b-a840-83cefce94dc3.pdf#page=46",
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315724.pdf#page=10"
+      ],
+      "reference_text": "郡楼乘晓上，尽日不能回。晚色将秋至，长风送月来。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "对齐全唐诗卷343第57首；两份电子文本同属全唐诗底本，不宣称为两个独立底本。"
+    },
+    {
+      "work_id": "e0cd6ac01b6c40405591",
+      "title": "奉和虢州刘给事使君三堂新题二十一咏 北湖",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://www.hnwomen.com.cn/_upload/article/files/41/0c/5f6d7bef424dae8ca27059792b79/b0d8c6d3-c160-447b-a840-83cefce94dc3.pdf#page=44",
+        "https://epaper.voc.com.cn/hnrb/images/2023-08/11/10/2023081110_pdf.pdf"
+      ],
+      "reference_text": "闻说游湖棹，寻常到此回。应留醒心处，准拟醉时来。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "对齐全唐诗卷343第48首，并核对报刊中的完整引诗。"
+    },
+    {
+      "work_id": "9a38c8b6d3bbd13a9da2",
+      "title": "七月十四日雨后毗陵郡圃荷桥上纳凉",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://www.shidianguji.com/book/SBCK225/chapter/SBCK225_25",
+        "https://www.sou-yun.cn/Query.aspx?id=124767&type=poem1"
+      ],
+      "reference_text": "荷叶迎风听，荷花过雨看。移床桥上坐，堕我镜中寒。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "对齐诚斋集荆溪集中的完整五言绝句；匹配失败来自长标题，不是正文缺失。"
+    },
+    {
+      "work_id": "88cc272992f7ea83e975",
+      "title": "移居（其一）",
+      "status": "manual_alignment_with_documented_variants",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://zh.wikisource.org/zh/江西通志_(四庫全書本)/卷147",
+        "https://www.classicalchineseliterature.org/article.php?article=%E7%A7%BB%E5%B1%85%E4%BA%8C%E9%A6%96&class=0&lang=ct&p=0"
+      ],
+      "reference_text": "昔欲居南村，非为卜其宅。闻多素心人，乐与数晨夕。怀此颇有年，今日从兹役。敝庐何必广，取足蔽床席。邻曲时时来，抗言谈在昔。奇文共欣赏，疑义相与析。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "当前敝庐有底本支持；另一校录作敞庐，不反向覆盖。末句缺少句号另行订正。"
+    },
+    {
+      "work_id": "a3a749854daa9d086704",
+      "title": "叹白发",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://www.hnwomen.com.cn/_upload/article/files/41/0c/5f6d7bef424dae8ca27059792b79/a1a978f8-edad-4ce3-a776-e27d2b86793f.pdf#page=15",
+        "https://m.gushiju.net/shici/9422"
+      ],
+      "reference_text": "白发生偏速，交人不奈何。今朝两鬓上，更较数茎多。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "对齐全唐诗卷201第41首；未据现代语感把交人改成教人。"
+    },
+    {
+      "work_id": "f07b6190b186b3eff8ad",
+      "title": "江亭夜月送别二首 一",
+      "status": "manual_full_text_alignment",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://m.gushiwen.cn/shiwenv_2716352a4189.aspx",
+        "https://www.whcbs.com/Upload/BookReadFile/202004/bf3eb37ddeec4f7d84aafe8a841801df.pdf#page=152"
+      ],
+      "reference_text": "江送巴南水，山横塞北云。津亭秋月夜，谁见泣离群。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "对齐组诗第一首；出版方整本PDF未成功直接打开，只作索引辅助，全文核对采用可查看的原文。"
+    },
+    {
+      "work_id": "bee6c2dd25296912af58",
+      "title": "临江二首 一",
+      "status": "manual_alignment_with_documented_variants",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/臨江",
+        "https://zidian.openi.cn/shiwen/226475.html"
+      ],
+      "reference_text": "泛泛东流水，飞飞北上尘。归骖将别櫂，俱是倦游人。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "櫂与棹为字形差异，现有櫂在全唐诗校录中有据；保留组诗第一首。"
+    },
+    {
+      "work_id": "933014ceb0dd3778c624",
+      "title": "奉和御制春台望",
+      "status": "manual_alignment_with_documented_variants",
+      "decision": "保留当前正文",
+      "sources": [
+        "https://shicizhi.com/FENG-HE-YU-ZHI-CHUN-TAI-WANG_tangshi_7f3ef0961eefe5a3",
+        "https://www.gushiwen.cn/shiwenv.aspx?id=ba241bbd0908"
+      ],
+      "reference_text": "青阳布王道，玄览陶真性。欣若天下春，高逾域中圣。神臯类观赏，帝里如悬镜。缭绕八川浮，迢嶢双阙映。晓色徧昭阳，晴云卷建章。华滋的皪丹青树，颢气氤氲金玉堂。尚有灵蛇下鄜畤，还徵瑞宝入陈仓。自昔秦奢汉穷武，后庭万余宫百数。旗回五丈殿千门，连绵南隥出西垣。广画螓蛾夸窈窕，罗生玳瑁象崑仑。廼睠天晴兴隐恤，古来土木良非一。荆临章观赵丛台，何如尧阶将禹室。层栏䆗窱下龙舆，清管逶迤半绮疏。一听南风引鸾舞，长谣北极仰鹑居。",
+      "comparison": "简繁归一化后的汉字逐字比较；标点单独核对",
+      "note": "14段全部对齐。神臯/神皋、徧/遍、廼睠/乃眷和䆗窱/窈窕有字形或用词差异，当前底本文字有对应来源，不仅凭更常见就覆盖。"
+    },
+    {
+      "work_id": "6c718cb4a3c89c462c64",
+      "title": "劝学",
+      "status": "manual_excerpt_alignment_with_documented_variants",
+      "decision": "保留节选范围，蛇蟮规范为蛇鳝",
+      "sources": [
+        "https://zh.wikisource.org/wiki/荀子/勸學篇",
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=44",
+        "https://www.classicalchineseliterature.org/article.php?article=%E5%8B%B8%E5%AD%B8%EF%BC%88%E7%AF%80%E9%8C%84%EF%BC%89&lang=cs"
+      ],
+      "scope": "本项目所收录三段节选，共70个分句；不是完整荀子劝学篇。",
+      "comparison": "按句对齐，比较用字形映射仅用于审校，不改变应用展示；68句可在古籍正文中匹配，另外两句由高校教学选本支持。",
+      "documented_variants": [
+        "青/靑",
+        "高/髙",
+        "步/歩",
+        "无以至千里/无以千里",
+        "蟹六跪而二螯/蟹跪而二螯",
+        "蛇蟮/蛇鳝/蛇蟺"
+      ],
+      "note": "先剥离古籍注释再比对，未把注释加入正文；不因其他选本较短而删除现有尾段。"
+    }
+  ],
+  "additional_correction_work_ids": [
+    "6c718cb4a3c89c462c64",
+    "88cc272992f7ea83e975",
+    "b273792ba040e94339f6",
+    "8bc4644542e6da70c0f2",
+    "63c464a7f19dce2ef2ee",
+    "34f2e4d0d2e83435828b",
+    "66eb2bc13e8485ca8177",
+    "a06a195b83ba03646078",
+    "c711405b155059c6e464",
+    "ccbdda35cbff93003338",
+    "d0e85df267fe6c40d175",
+    "6861e5c4ebd96cafd845",
+    "337eab0951d18746373b"
+  ],
+  "limitations": [
+    "手工对齐不等于全部现行教材版本认证。",
+    "同一底本的两份电子文本不计作两个独立版本。",
+    "剩余差异继续分为有据异文、对照材料错误和证据不足，不自动覆盖。"
+  ],
+  "disputed_reading_records": [
+    {
+      "work_id": "64bb0ea9572be51c9139",
+      "title": "题临安邸",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "薰、熏在此处的温暖和煦义相通；不据另一选本把原文薰判成错字。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=7423&la=0&powerMode=0"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "薰",
+          "new": "熏",
+          "context": "舞几时休暖风薰得游人醉直把"
+        }
+      ]
+    },
+    {
+      "work_id": "fafda40d967473f29360",
+      "title": "渔家傲",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "彷佛、仿佛是词形差异；原典电子校录含当前读法。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=36481",
+        "https://zh.wikisource.org/zh-hans/漁家傲_(李清照)"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "彷",
+          "new": "仿",
+          "context": "河欲转千帆舞彷佛梦魂归帝所"
+        }
+      ]
+    },
+    {
+      "work_id": "60e8c3602b59e3f1c86b",
+      "title": "小石潭记",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "佩、珮在玉饰义相通，本句指玉佩与玉环；不改当前佩环。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=27651"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "佩",
+          "new": "珮",
+          "context": "竹闻水声如鸣佩环心乐之伐竹"
+        }
+      ]
+    },
+    {
+      "work_id": "5ada35274563d948f10a",
+      "title": "天上谣",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "同为玉饰义，佩缨有据，不必反改作珮缨。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=27651",
+        "https://zh.wikisource.org/zh-hans/天上謠"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "佩",
+          "new": "珮",
+          "context": "落仙妾采香垂佩缨秦妃卷帘北"
+        }
+      ]
+    },
+    {
+      "work_id": "230e0236db38d890a749",
+      "title": "前赤壁赋",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "尊是酒器的本字，可写举匏尊；樽是另一写法。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9670&la=0&powerMode=0"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "尊",
+          "new": "樽",
+          "context": "叶之扁舟举匏尊以相属寄蜉蝣"
+        }
+      ]
+    },
+    {
+      "work_id": "d22c49a559762481c9ee",
+      "title": "赠别二首 二",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "尊在此为酒器、酒筵义，尊前与樽前不作为内容错误处理。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9670&la=0&powerMode=0",
+        "https://m.gushiwen.cn/gushiwen_ee40af0039.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "尊",
+          "new": "樽",
+          "context": "似总无情唯觉尊前笑不成蜡烛"
+        }
+      ]
+    },
+    {
+      "work_id": "988166cdd056bb05226a",
+      "title": "唐雎不辱使命",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "谕有明白、了解义，寡人谕矣有据，不强改为喻。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=11702"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "谕",
+          "new": "喻",
+          "context": "何至于此寡人谕矣夫韩魏灭亡"
+        }
+      ]
+    },
+    {
+      "work_id": "9224f0599ea4a26559c7",
+      "title": "项脊轩志",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "堦是階的异体，当前简体阶正确。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=48618&la=0"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "阶",
+          "new": "堦",
+          "context": "万籁有声而庭阶寂寂小鸟时来"
+        }
+      ]
+    },
+    {
+      "work_id": "6efb7e4f220e5e84543a",
+      "title": "季氏将伐颛臾",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "顚是顛的异体，当前简体颠正确。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-50557&la=1"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "颠",
+          "new": "顚",
+          "context": "者止危而不持颠而不扶则将焉"
+        }
+      ]
+    },
+    {
+      "work_id": "64c4285d4e2277e29ab1",
+      "title": "乌夜啼·昨夜风兼雨",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "攲、欹在倾斜义的异体关系有字书依据，保留攲枕。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=59454"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "攲",
+          "new": "欹",
+          "context": "声烛残漏断频攲枕起坐不能平"
+        }
+      ]
+    },
+    {
+      "work_id": "4aae14154c23075fe0d3",
+      "title": "苦寒行",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "坂、阪在山坡义相通，羊肠坂不必反改。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=48276&la=0"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "坂",
+          "new": "阪",
+          "context": "哉何巍巍羊肠坂诘屈车轮为之"
+        }
+      ]
+    },
+    {
+      "work_id": "627a8cf2c23b38043fbd",
+      "title": "度关山",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "皋、臯为异体，现用皋陶不改。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=64403&q=1"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "皋",
+          "new": "臯",
+          "context": "丹书无普赦赎皋陶甫侯何有失"
+        }
+      ]
+    },
+    {
+      "work_id": "8b21728631c2399164c0",
+      "title": "气出唱 其二",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "溪、谿为异体，现用溪谷不改。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=24656&q=1"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "溪",
+          "new": "谿",
+          "context": "邦历登高山临溪谷乘云而行行"
+        }
+      ]
+    },
+    {
+      "work_id": "361d1e2ab3f2d011dce0",
+      "title": "宿新市徐公店",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "通用规范字表说明迳是径的异体；本处不是姓名或地名专用字，保留径。",
+      "sources": [
+        "https://www.moe.gov.cn/ewebeditor/uploadfile/2013/08/30/20130830084520417.pdf#page=3"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "径",
+          "new": "迳",
+          "context": "篱落疏疏一径深树头新绿未"
+        }
+      ]
+    },
+    {
+      "work_id": "ccbdda35cbff93003338",
+      "title": "临江仙·夜登小阁，忆洛中旧游",
+      "status": "normalized_in_canonical_source",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "已按一般余数义把馀规范为余；不是诗意或内容纠错。",
+      "sources": [
+        "https://news.hubeidaily.net/pc/c_2366795.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "馀",
+          "new": "余",
+          "context": "笛到天明二十馀年如一梦此身"
+        }
+      ]
+    },
+    {
+      "work_id": "9147c09f72a03ecf0383",
+      "title": "四时田园杂兴六十首 夏日田园杂兴十二绝 其七",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "绩麻是搓麻线，教材正文及注释均有据；不能改成织麻。",
+      "sources": [
+        "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/d07f9c81-80c3-41ec-bc74-fc92ae867c18.pkg/pdf.pdf#page=8",
+        "https://www.gushiwen.cn/mingju/juv_12e618417184.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "绩",
+          "new": "织",
+          "context": "昼出耘田夜绩麻村庄儿女各"
+        }
+      ]
+    },
+    {
+      "work_id": "6417b7fac0833b37b192",
+      "title": "稚子弄冰",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "钲、铮有不同选本，当前钲见原文及异文注释，保留当前版本。",
+      "sources": [
+        "https://m.gushiwen.cn/shiwenv_4bb194abd528.aspx",
+        "https://www.fx361.com/page/2021/0530/23262796.shtml"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "钲",
+          "new": "铮",
+          "context": "彩丝穿取当银钲敲成玉磬穿林"
+        }
+      ]
+    },
+    {
+      "work_id": "d65d0f92fc35bb6bc41b",
+      "title": "登飞来峰",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "自缘有教育主管部门公开样卷和通行原文支持，不改成只缘。",
+      "sources": [
+        "https://jyt.gxzf.gov.cn/zntj/W020230131636742070682.pdf#page=6",
+        "https://www.gushiwen.cn/shiwenv_4a272f472fee.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "自",
+          "new": "只",
+          "context": "畏浮云遮望眼自缘身在最高层"
+        }
+      ]
+    },
+    {
+      "work_id": "a608e75286535f59c85f",
+      "title": "茅屋为秋风所破歌",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "茅飞度江中的度有高校学术资料引诗支持，并非必须作渡。",
+      "sources": [
+        "https://www.lhp.sdu.edu.cn/__local/3/13/59/C68F3876E4AC23892D766B4A9A3_BA2EF4C2_3E1CF9.pdf#page=12",
+        "https://zh.wikisource.org/zh-hans/茅屋為秋風所破歌"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "度",
+          "new": "渡",
+          "context": "上三重茅茅飞度江洒江郊高者"
+        }
+      ]
+    },
+    {
+      "work_id": "67ab03c1277506fce863",
+      "title": "左迁至蓝关示侄孙湘",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "圣朝见全唐诗卷344第36首和学术古诗文平台；圣明是另一版本。",
+      "sources": [
+        "https://www.hnwomen.com.cn/_upload/article/files/41/0c/5f6d7bef424dae8ca27059792b79/b0d8c6d3-c160-447b-a840-83cefce94dc3.pdf#page=66",
+        "https://www.classicalchineseliterature.org/article.php?article=%E5%B7%A6%E9%81%B7%E8%87%B3%E8%97%8D%E9%97%9C%E7%A4%BA%E5%A7%AA%E5%AD%AB%E6%B9%98&lang=cs"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "朝",
+          "new": "明",
+          "context": "路八千欲为圣朝除弊事肯将衰"
+        }
+      ]
+    },
+    {
+      "work_id": "7ce6322d55713e160a60",
+      "title": "声声慢",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "忺摘、堪摘在李清照集笺注中有明确版本校记，保留忺摘。",
+      "sources": [
+        "https://doosho.com/cn/462/1/53",
+        "https://zh.wikisource.org/zh-hans/聲聲慢_(李清照)"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "忺",
+          "new": "堪",
+          "context": "悴损如今有谁忺摘守着窗儿独"
+        }
+      ]
+    },
+    {
+      "work_id": "83aa86be0f3cf3954578",
+      "title": "醉花阴",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "人似黄花瘦见宋人词话引文，另本作人比，不能只凭常见程度判似为错字。",
+      "sources": [
+        "https://mokk.cn/works/zuihuayin",
+        "https://doosho.com/cn/462/1/19"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "似",
+          "new": "比",
+          "context": "魂帘卷西风人似黄花瘦"
+        }
+      ]
+    },
+    {
+      "work_id": "adf8698873df04f674da",
+      "title": "墨梅",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "池头树有高校教学选本支持；不自动改成另一版本的池边树。",
+      "sources": [
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=17",
+        "https://zh.wikisource.org/zh-hans/墨梅"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "头",
+          "new": "边",
+          "context": "我家洗砚池头树朵朵花开淡"
+        }
+      ]
+    },
+    {
+      "work_id": "1b0e9e3413f1aa85d105",
+      "title": "石灰吟",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "粉身碎骨和粉骨碎身见不同教材、选本，保留当前版本。",
+      "sources": [
+        "https://lcsjyy.lcedu.cn/studio/index.php?id=117887&isShowShareBtn=true&r=studiowechat%2Falbum%2Fview&sid=300477",
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=17"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "骨碎",
+          "context": "焚烧若等闲粉身碎骨浑不怕"
+        },
+        {
+          "old": "碎骨",
+          "new": "",
+          "context": "烧若等闲粉身碎骨浑不怕要留清"
+        }
+      ]
+    },
+    {
+      "work_id": "229fed02d0a64819d81f",
+      "title": "回乡偶书二首 二",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "半销磨见大学研究中心公开引诗及全唐诗卷112，不判作消磨的误字。",
+      "sources": [
+        "https://whyjzx.nwu.edu.cn/info/1028/1404.htm",
+        "https://ctext.org/text.pl?if=en&node=127374&remap=gb"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "销",
+          "new": "消",
+          "context": "多近来人事半销磨唯有门前镜"
+        }
+      ]
+    },
+    {
+      "work_id": "84da240132f9c0b427fb",
+      "title": "塞下曲四首 一",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "尘沙老见全唐诗卷140第2首；沙尘是另一读法。幽幷的幷、并为字形差异，保留当前文字。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315821.pdf#page=1",
+        "https://zh.wikisource.org/zh-hans/塞下曲_(蟬鳴空桑林)"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "幷",
+          "new": "并",
+          "context": "黄芦草从来幽幷客皆共尘沙老"
+        },
+        {
+          "old": "",
+          "new": "沙",
+          "context": "来幽幷客皆共尘沙老莫学游"
+        },
+        {
+          "old": "沙",
+          "new": "",
+          "context": "幽幷客皆共尘沙老莫学游侠儿"
+        }
+      ]
+    },
+    {
+      "work_id": "888ee82e4cc220d29c4c",
+      "title": "塞下曲四首 二",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "黄尘足今古见全唐诗和原典异文，不能根据漏字的对照文本删除足。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315821.pdf#page=1",
+        "https://zh.wikisource.org/zh-hans/塞下曲_(飲馬渡秋水)"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "足",
+          "new": "",
+          "context": "言意气高黄尘足今古白骨乱蓬"
+        }
+      ]
+    },
+    {
+      "work_id": "5b6df00786bb803bd382",
+      "title": "早寒江上有怀",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "我家襄水上见全唐诗卷160第29首及行迹考；襄水曲是另一版本，不删除襄字。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315841.pdf#page=5",
+        "https://yangtze.silkroadinfo.org.cn/2021/3/20210330150942747%E5%AD%9F%E6%B5%A9%E7%84%B6%E8%A1%8C%E8%BF%B9%E8%80%83.pdf"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "襄",
+          "new": "",
+          "context": "风江上寒我家襄水上遥隔楚云"
+        }
+      ]
+    },
+    {
+      "work_id": "6b89bbc21568bfcfda87",
+      "title": "梁甫行",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "草野、草墅有明确异文记载，当前草野也见高校论文引诗。",
+      "sources": [
+        "https://m.gushiwen.cn/shiwenv_7ddbcf2c2131.aspx",
+        "https://ygx.sxu.edu.cn/db/%E5%AD%A6%E4%BD%8D/Y3307332.pdf#page=54"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "野",
+          "new": "墅",
+          "context": "海民寄身于草野妻子象禽兽行"
+        }
+      ]
+    },
+    {
+      "work_id": "c5a0521ca9b05f93969b",
+      "title": "归园田居（其五）",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "双鸡见高校学位论文和陶诗全集电子文本，不仅凭只鸡更熟悉而替换。",
+      "sources": [
+        "https://ygx.sxu.edu.cn/db/%E5%AD%A6%E4%BD%8D/Y1123326.pdf#page=44",
+        "https://www.shigeku.com/shiku/gs/taoyuanming.htm"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "双",
+          "new": "只",
+          "context": "足漉我新熟酒双鸡招近局日入"
+        }
+      ]
+    },
+    {
+      "work_id": "993a3fcc983fa7e7de7b",
+      "title": "读山海经（其十）",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "猛志故常在见笺注陶渊明集正文及国家图书馆刊物引诗；固是另一读法。",
+      "sources": [
+        "https://www.shidianguji.com/book/SBCK117/chapter/SBCK117_66",
+        "https://www.nlc.cn/upload/attachments/2024-03-19/82040b30.pdf#page=2"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "故",
+          "new": "固",
+          "context": "天舞干戚猛志故常在同物既无"
+        }
+      ]
+    },
+    {
+      "work_id": "a9f8381164b9bf0c84a2",
+      "title": "代崔家送客",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "马蹄为全唐诗及李贺诗歌集注校录用字，不据对照资料改成马啼。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315773.pdf",
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1316424.pdf"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "蹄",
+          "new": "啼",
+          "context": "行盖柳烟下马蹄白翩翩恐随行"
+        }
+      ]
+    },
+    {
+      "work_id": "b273792ba040e94339f6",
+      "title": "将发",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "濩落见全唐诗等文本；只移除混入正文的括号，不把濩改成䕶或护。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315773.pdf#page=3",
+        "https://www.diyifanwen.net/gushici/shiwen/100874/"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "濩",
+          "new": "䕶",
+          "context": "东床卷席罢濩落将行去秋白"
+        }
+      ]
+    },
+    {
+      "work_id": "f844901c9f8c5b929e33",
+      "title": "诫子书",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "治性有完整原文和版本研究支持，冶性是另一读法。",
+      "sources": [
+        "https://www.gushiwen.cn/shiwenv_c0509bfa84a1.aspx",
+        "https://www.sohu.com/a/789335905_100098090"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "治",
+          "new": "冶",
+          "context": "精险躁则不能治性年与时驰意"
+        }
+      ]
+    },
+    {
+      "work_id": "ceeec789e9d82385b8c9",
+      "title": "陈太丘与友期行",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "友人便怒曰见教育科研机构试题原文，不根据古籍另一节录删除曰。",
+      "sources": [
+        "https://szteacher.suzhou.edu.cn/News.aspx?ID=99625&NTID=65",
+        "https://szteacher.suzhou.edu.cn/News.aspx?ID=99256&NTID=65"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "曰",
+          "new": "",
+          "context": "已去友人便怒曰非人哉与人期"
+        }
+      ]
+    },
+    {
+      "work_id": "57fcc91d41b3238b729d",
+      "title": "穿井得一人",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "有闻而传之者曰有学术论文和公开引用支持，保留曰。",
+      "sources": [
+        "https://journal.bit.edu.cn/sk/cn/article/pdf/preview/20060203.pdf#page=4",
+        "https://www.hhvc.edu.cn/jjjcc/info/1016/2877.htm"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "曰",
+          "new": "",
+          "context": "有闻而传之者曰丁氏穿井得一"
+        }
+      ]
+    },
+    {
+      "work_id": "c30be1a10edbf42bee9d",
+      "title": "大道之行也",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "鳏为无妻之人，有大学图书馆、学者公开引文支持，古籍矜在本句通鳏，不强制反改。",
+      "sources": [
+        "https://lib.njtech.edu.cn/dfiles/14333/upload_files/attach/201605_LibraryJournal.pdf#page=44",
+        "https://news.ruc.edu.cn/1954863489333800962.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "鳏",
+          "new": "矜",
+          "context": "所用幼有所长鳏寡孤独废疾者"
+        }
+      ]
+    },
+    {
+      "work_id": "7fcb5e8be69869cfa94d",
+      "title": "答司马谏议书",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "尤在于名实有高校公开选文支持，不据省于的另一版本删字。",
+      "sources": [
+        "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=126",
+        "https://zh.wikisource.org/zh-hans/答司馬諫議書"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "于",
+          "new": "",
+          "context": "儒者所争尤在于名实名实已明"
+        }
+      ]
+    },
+    {
+      "work_id": "c8f01c9e769072adbb59",
+      "title": "马说",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "教材编写组明确解答祗在古文仅仅义字形无误；本句不一律替换为祇。",
+      "sources": [
+        "https://jx.people.com.cn/n2/2020/0325/c355213-33902734.html",
+        "https://lx-public.oss-cn-beijing.aliyuncs.com/www/lewen/pdf/%E5%88%9D%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E6%9C%AC/%E8%AF%AD%E6%96%87%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=129"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "祗",
+          "new": "祇",
+          "context": "有故虽有名马祗辱于奴隶人之"
+        }
+      ]
+    },
+    {
+      "work_id": "3ad6ca1fecdca9151636",
+      "title": "杂曲歌辞 竹枝 一",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "还有情见全唐诗、大学学者引用，不改成也有情。",
+      "sources": [
+        "https://iqh.ruc.edu.cn/old/zglsdlyj/lsdl_lzjj/xqzmddlyj/cbdc32ea41ab403fa8169f1f8f6e2164.htm",
+        "https://www.wenmai.net/quantangshi/poems/1842"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "还",
+          "new": "也",
+          "context": "边雨道是无情还有情"
+        }
+      ]
+    },
+    {
+      "work_id": "b29b9aaf54491ce47aad",
+      "title": "菩萨蛮",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "愁予见唐宋名家词选校注和原文异文说明，保留予。",
+      "sources": [
+        "https://longyusheng.org/ci/xinqiji/9.html",
+        "https://www.gushiwen.cn/mingju/juv_22578b1f2acb.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "予",
+          "new": "余",
+          "context": "流去江晚正愁予山深闻鹧鸪"
+        }
+      ]
+    },
+    {
+      "work_id": "3b8311ba2ac96c457953",
+      "title": "过松源晨炊漆公店（其五）",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "政入、围子、放出均见教材原文及注释，不据另一版本换成正入、圈子、放过。",
+      "sources": [
+        "https://lx-public.oss-cn-beijing.aliyuncs.com/www/lewen/pdf/%E5%88%9D%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E6%9C%AC/%E8%AF%AD%E6%96%87%E4%B8%83%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=176",
+        "https://dk.guizhou.gov.cn/dkwh_23827/gzdk/202508/P020250827375029481479.pdf#page=1"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "政",
+          "new": "正",
+          "context": "得行人错喜欢政入万山围子里"
+        },
+        {
+          "old": "围",
+          "new": "圈",
+          "context": "喜欢政入万山围子里一山放出"
+        },
+        {
+          "old": "出",
+          "new": "过",
+          "context": "围子里一山放出一山拦"
+        }
+      ]
+    },
+    {
+      "work_id": "af6891312d8ab0ab250f",
+      "title": "破阵子·四十年来家国",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "销磨见学术论文引词和词集，不按消磨单一版本反改。",
+      "sources": [
+        "https://xuebao.scau.edu.cn/sk/hnny_sh/article/pdf/201801014#page=9",
+        "https://sou-yun.cn/CharInClause.aspx?c=%E6%B2%89&p=0&t=Ci"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "销",
+          "new": "消",
+          "context": "臣虏沈腰潘鬓销磨最是仓皇辞"
+        }
+      ]
+    },
+    {
+      "work_id": "d2d0f7cece0840d8a3a1",
+      "title": "玉蝴蝶",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "远信见课程原文及注解，音信是另一选文用词；保留远信。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=200463750&knowledgeId=108595368&rtag="
+      ],
+      "reviewed_differences": [
+        {
+          "old": "远",
+          "new": "音",
+          "context": "湘念双燕难凭远信指暮天空识"
+        }
+      ]
+    },
+    {
+      "work_id": "b0970fd9470ed52f5fe1",
+      "title": "八月十五夜赠张功曹",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "清朝班是完整七字诗句，见大学公开诗选；对照工具把朝移位属于文本差异拆分，不移动正文。",
+      "sources": [
+        "https://faculty.sites.iastate.edu/jia/files/inline-files/hanyu.pdf#page=1",
+        "https://www.cngwzj.com/gushi/TangDai/21596/"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "朝",
+          "context": "者还涤瑕荡垢清朝班州家申"
+        },
+        {
+          "old": "朝",
+          "new": "",
+          "context": "还涤瑕荡垢清朝班州家申名使"
+        }
+      ]
+    },
+    {
+      "work_id": "473bd3da275cb65e8ad3",
+      "title": "虞美人·风回小院庭芜绿",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "尊前有词集校注支持；校记又明确全唐诗等作难禁，不改成尊罍、难任。本项仅说明这两处有据，不宣称当前全文来自同一个底本。",
+      "sources": [
+        "https://doosho.com/cn/464/2/24",
+        "https://ctext.org/wiki.pl?chapter=497286&if=gb"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "前",
+          "new": "罍",
+          "context": "年笙歌未散尊前在池面冰初解"
+        },
+        {
+          "old": "禁",
+          "new": "任",
+          "context": "清霜残雪思难禁"
+        }
+      ]
+    },
+    {
+      "work_id": "fe98019ae075abc1c944",
+      "title": "蝶恋花·辛苦最怜天上月",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "一夕如环、夕夕有大学公开引诗支持，对照文本的昔昔不作为替换依据。",
+      "sources": [
+        "https://buaa.edu.cn/info/1076/8553.htm",
+        "https://artype.cn/detail?id=33169"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "夕",
+          "new": "昔",
+          "context": "最怜天上月一夕如环夕夕都成"
+        },
+        {
+          "old": "夕夕",
+          "new": "昔昔",
+          "context": "上月一夕如环夕夕都成玦若似月"
+        }
+      ]
+    },
+    {
+      "work_id": "2901c8ff31d12ccd43d9",
+      "title": "凤凰台上忆吹箫",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "这回去也见词谱及选本；者回为另一字形用法，不反改这。",
+      "sources": [
+        "https://wuyabook.com/works/cipai/details/cipai%3A%E8%AF%8D%E7%89%8C%3A%E5%87%A4%E5%87%B0%E5%8F%B0%E4%B8%8A%E5%BF%86%E5%90%B9%E7%AE%AB",
+        "https://www.pinshiwen.com/gsdq/scjs/2019052155732.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "这",
+          "new": "者",
+          "context": "不是悲秋明朝这回去也千万遍"
+        }
+      ]
+    },
+    {
+      "work_id": "596b6dadf2595aab0e65",
+      "title": "南乡子",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "衮衮在水势义同滚滚，有完整词文及字典释义支持。",
+      "sources": [
+        "https://m.cidianwang.com/mingju/5/55347939378.htm",
+        "https://shishuguan.com/works/work-971577d963648ded5878d0766e50c3e9"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "衮衮",
+          "new": "滚滚",
+          "context": "悠悠不尽长江衮衮流年少万兜鍪"
+        }
+      ]
+    },
+    {
+      "work_id": "2ca834f0893444b41bb2",
+      "title": "梦游天姥吟留别",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "著、着在相应穿着或生长、开花用法存在字形关系；保留现有着，不全局修改著作等不同语义。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=38170",
+        "https://ccj.pku.edu.cn/Article/DownLoad?id=271011647&type=ArticleFile#page=5"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "着",
+          "new": "著",
+          "context": "荡漾清猿啼脚着谢公屐身登青"
+        }
+      ]
+    },
+    {
+      "work_id": "148162954512bf350baf",
+      "title": "杂诗三首 二",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "著、着在相应穿着或生长、开花用法存在字形关系；保留现有着，不全局修改著作等不同语义。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=38170",
+        "https://ccj.pku.edu.cn/Article/DownLoad?id=271011647&type=ArticleFile#page=5"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "着",
+          "new": "著",
+          "context": "日绮窗前寒梅着花未"
+        }
+      ]
+    },
+    {
+      "work_id": "6ea7d0b2c5d68d13ac8a",
+      "title": "放达诗",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "囘为回的异体，现有回是通用字形，不反改古字。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=7398",
+        "https://zdic.net/hans/%E5%9B%98"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "回",
+          "new": "囘",
+          "context": "真好些一醉一回颠"
+        }
+      ]
+    },
+    {
+      "work_id": "a547c57ddb7c1716ae58",
+      "title": "奉和中书舍人贾至早朝大明宫",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "佩、珮在玉饰义相通；凤皇是凤凰的古写，词典收录本字及古籍例句，保留当前凤皇池。",
+      "sources": [
+        "https://dict.variants.moe.edu.tw/dictView.jsp?ID=27651",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=37730"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "佩",
+          "new": "珮",
+          "context": "拥千官花迎剑佩星初落柳拂旌"
+        },
+        {
+          "old": "皇",
+          "new": "凰",
+          "context": "露未干独有凤皇池上客阳春一"
+        }
+      ]
+    },
+    {
+      "work_id": "f0e8388c792e14efe4ee",
+      "title": "将进酒",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "君莫停、侧耳听、不愿醒在全唐诗及大学公开诗选中同时出现，不把另一校本的杯、倾、复当作唯一正确。",
+      "sources": [
+        "https://www.hnwomen.com.cn/_upload/article/files/41/0c/5f6d7bef424dae8ca27059792b79/535cab73-7016-4ce4-97df-1eddb8d966da.pdf#page=17",
+        "https://suigeneris.bard.edu/archive/suigeneris2019.pdf#page=15"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "君",
+          "new": "杯",
+          "context": "丹丘生将进酒君莫停与君歌一"
+        },
+        {
+          "old": "侧",
+          "new": "倾",
+          "context": "一曲请君为我侧耳听钟鼓馔玉"
+        },
+        {
+          "old": "愿",
+          "new": "复",
+          "context": "贵但愿长醉不愿醒古来圣贤皆"
+        }
+      ]
+    },
+    {
+      "work_id": "1cdf12bd9b7737be1934",
+      "title": "春江花月夜",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "秖相似与望相似属于版本差异；祇、秖同为只义的古字写法，有原文及字形说明支持，保留当前版本。",
+      "sources": [
+        "https://shicizhi.com/Sentence/129c738cedf52925",
+        "https://www.hklacc.com/attachment/download/1733986328dCdrw.pdf#page=21",
+        "https://jx.people.com.cn/n2/2020/0325/c355213-33902734.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "秖",
+          "new": "望",
+          "context": "穷已江月年年秖相似不知江月"
+        }
+      ]
+    },
+    {
+      "work_id": "d0e398ca8ef2eee4ba63",
+      "title": "晚春",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "本首是组诗中的另一首晚春；谁收、祗能见完整诗文，收/収为字形差异，不能用更常见的草树知春版本替代整首。",
+      "sources": [
+        "https://shicizhi.com/Sentence/b3b86727f630c4e5",
+        "https://jx.people.com.cn/n2/2020/0325/c355213-33902734.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "收",
+          "new": "収",
+          "context": "谁收春色将归去慢"
+        },
+        {
+          "old": "祗",
+          "new": "只",
+          "context": "红半不存榆荚祗能随柳絮等闲"
+        }
+      ]
+    },
+    {
+      "work_id": "358e85fbfb7ad8ffa847",
+      "title": "送东阳马生序",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "论辨中的辨通辩，现行选文亦作论辨；不必反改成论辩。",
+      "sources": [
+        "https://hexa.gavin.pub/guwen/kewen/17",
+        "https://m.cidianwang.com/cd/l/lunbian125710.htm"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "辨",
+          "new": "辩",
+          "context": "甚畅达与之论辨言和而色夷自"
+        }
+      ]
+    },
+    {
+      "work_id": "3715cba411787dad0540",
+      "title": "夜半乐",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "渡万壑、浣沙、丁宁均见乐章集公开校录；高校选文又支持渡、丁宁。保留有据读法，不强制替换另一字形。",
+      "sources": [
+        "https://ivantsoi.myds.me/web/schoolebook/pdf/028100.pdf#page=72",
+        "https://rwxy.zjgsu.edu.cn/_upload/article/files/64/bf/29a09efe48b29843df6b73bdce0a/bdfc51cb-60e2-419c-a2d5-3fdc7d2ac2b2.pdf#page=5",
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=46883&la=0&powerMode=0"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "渡",
+          "new": "度",
+          "context": "叶乘兴离江渚渡万壑千岩越溪"
+        },
+        {
+          "old": "沙",
+          "new": "纱",
+          "context": "边两两三三浣沙游女避行客含"
+        },
+        {
+          "old": "丁宁",
+          "new": "叮咛",
+          "context": "萍难驻叹后约丁宁竟何据惨离怀"
+        }
+      ]
+    },
+    {
+      "work_id": "a56632f419db6293295c",
+      "title": "五石之瓠",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "聚族而谋曰见高校选本及古籍引用，另一教材作谋之曰；不因一字不同判作缺字。",
+      "sources": [
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=60",
+        "https://www.shidianguji.com/mid-page/7710364912195043338"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "之",
+          "context": "百金聚族而谋曰我世世为洴"
+        }
+      ]
+    },
+    {
+      "work_id": "7f012338b60a103b6d93",
+      "title": "梅岭三章",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "多出的文字是作者题注及三章序号，政府公开引文含相同题注，不能当正文污染删除。",
+      "sources": [
+        "https://www.jzgjcy.gov.cn/jzgxjcy/c110131/202104/8c581e9af52145088dcdeccc30ae85a3.shtml",
+        "https://yht.nanjing.gov.cn/rednanjing/hsbb/202504/t20250410_5120611.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "一九三六年冬梅山被围余伤病伏丛莽间二十余日虑不得脱得诗三首留衣底旋围解其一",
+          "new": "",
+          "context": "一九三六年冬梅山被围余伤病伏丛莽间二十余日虑不得脱得诗三首留衣底旋围解其一断头今日意如"
+        },
+        {
+          "old": "其二",
+          "new": "",
+          "context": "旗十万斩阎罗其二南国烽烟正十"
+        },
+        {
+          "old": "其三",
+          "new": "",
+          "context": "报飞来当纸钱其三投身革命即为"
+        }
+      ]
+    },
+    {
+      "work_id": "5eb7d643328fa03898e9",
+      "title": "琵琶行并序",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "本项目题名含并序，序文见出版社公开原文第4—5页；对照材料仅选诗，不能因此删除现有序文。",
+      "sources": [
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/103454-01.pdf#page=4"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "元和十年予左迁九江郡司马明年秋送客湓浦口闻舟中夜弹琵琶者听其音铮铮然有京都声问其人本长安倡女尝学琵琶于穆曹二善才年长色衰委身为贾人妇遂命酒使快弹数曲曲罢悯然自叙少小时欢乐事今漂沦憔悴转徙于江湖间予出官二年恬然自安感斯人言是夕始觉有迁谪意因为长句歌以赠之凡六百一十六言命曰琵琶行",
+          "new": "",
+          "context": "元和十年予左迁九江郡司马明年秋送客湓浦口闻舟中夜弹琵琶者听其音铮铮然有京都声问其人本长安倡女尝学琵琶于穆曹二善才年长色衰委身为贾人妇遂命酒使快弹数曲曲罢悯然自叙少小时欢乐事今漂沦憔悴转徙于江湖间予出官二年恬然自安感斯人言是夕始觉有迁谪意因为长句歌以赠之凡六百一十六言命曰琵琶行浔阳江头夜送"
+        }
+      ]
+    },
+    {
+      "work_id": "a06a195b83ba03646078",
+      "title": "阿房宫赋",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "已规范馀为余。其余所报有不得见、取掠、嗟夫、秦复爱均见古文观止本；与教材另一版本有别，保留现有选本。",
+      "sources": [
+        "https://www.shidianguji.com/book/SDZJ0641/chapter/1kf9lxionytd2",
+        "https://guwenguanzhi.cn/docs/juan_qi_liu_chao_tang_wen/a-fang-gong-fu/"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "馀",
+          "new": "余",
+          "context": "房出覆压三百馀里隔离天日骊"
+        },
+        {
+          "old": "得",
+          "new": "",
+          "context": "而望幸焉有不得见者三十六年"
+        },
+        {
+          "old": "取",
+          "new": "剽",
+          "context": "精英几世几年取掠其人倚叠如"
+        },
+        {
+          "old": "夫",
+          "new": "乎",
+          "context": "也非天下也嗟夫使六国各爱其"
+        },
+        {
+          "old": "",
+          "new": "使",
+          "context": "人则足以拒秦秦复爱六国之"
+        }
+      ]
+    },
+    {
+      "work_id": "bf1281734249bb51eb08",
+      "title": "滕王阁序",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "层峦、见机及请洒潘江等在原文和校记中有据；廻、鴈、慙属字形差异，末尾比对错位不等于正文缺失。不拼入另外收录的滕王阁诗。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/滕王閣序",
+        "https://ivantsoi.myds.me/web/schoolebook/pdf/082046.pdf#page=107"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "峦",
+          "new": "台",
+          "context": "天人之旧馆层峦耸翠上出重霄"
+        },
+        {
+          "old": "回",
+          "new": "廻",
+          "context": "渚穷岛屿之萦回桂殿兰宫即冈"
+        },
+        {
+          "old": "雁",
+          "new": "鴈",
+          "context": "响穷彭蠡之滨雁阵惊寒声断衡"
+        },
+        {
+          "old": "见机",
+          "new": "安贫",
+          "context": "明时所赖君子见机达人知命老当"
+        },
+        {
+          "old": "惭",
+          "new": "慙",
+          "context": "遇奏流水以何惭呜乎胜地不常"
+        },
+        {
+          "old": "请洒潘江各倾陆海云尔",
+          "new": "豫章故郡洪都新府",
+          "context": "均赋四韵俱成请洒潘江各倾陆海云尔"
+        }
+      ]
+    },
+    {
+      "work_id": "5fae0309461b1cd7031a",
+      "title": "曹刿论战",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "古文观止公开原文不含十年春，且作遂入见、小惠未遍、刿曰可矣，与当前所报差异处一致；不据左传另一节录混改。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82026809&rtag=",
+        "https://www.moshuyuan.com/chapter/jibu/gu-wen-guan-zhi/juan-yi-zhou-wen/cao-gui-lun-zhan.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "十年春",
+          "context": "齐师伐我公将"
+        },
+        {
+          "old": "遂",
+          "new": "乃",
+          "context": "者鄙未能远谋遂入见问何以战"
+        },
+        {
+          "old": "遍",
+          "new": "徧",
+          "context": "人对曰小惠未遍民弗从也公曰"
+        },
+        {
+          "old": "刿",
+          "new": "",
+          "context": "辙登轼而望之刿曰可矣遂逐齐"
+        }
+      ]
+    },
+    {
+      "work_id": "21395dfcc8a487f1265b",
+      "title": "千秋岁引",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "担阁、思量着见宋人选本和文化研究院完整引词，阁不必改成搁。",
+      "sources": [
+        "https://www.shidianguji.com/book/SBCK322/chapter/1kma0e8f8dhyr",
+        "https://chiculture.org.hk/sc/china-five-thousand-years/3961"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "阁",
+          "new": "搁",
+          "context": "无奈被他情担阁可惜风流总闲"
+        },
+        {
+          "old": "着",
+          "new": "著",
+          "context": "时酒醒后思量着"
+        }
+      ]
+    },
+    {
+      "work_id": "dbaf6ba114dbf0ccbbbe",
+      "title": "燕歌行",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "旌斾、鬬、恒、玉筯均有古籍和公共典藏释文支持；不凭字形少见而改成另一选本文字。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=19000004957&indexCode=MOCCOLLECTIONS",
+        "https://zh.wikisource.org/wiki/唐詩品彚_(四庫全書本)/卷29"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "斾",
+          "new": "旆",
+          "context": "伐鼓下榆关旌斾逶迤碣石间校"
+        },
+        {
+          "old": "鬬",
+          "new": "斗",
+          "context": "草腓孤城落日鬬兵稀身当恩遇"
+        },
+        {
+          "old": "恒",
+          "new": "常",
+          "context": "兵稀身当恩遇恒轻敌力尽关山"
+        },
+        {
+          "old": "筯",
+          "new": "箸",
+          "context": "远戍辛勤久玉筯应啼别离后少"
+        }
+      ]
+    },
+    {
+      "work_id": "014bf3d92442020c3b21",
+      "title": "谒衡岳庙遂宿岳寺题门楼",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "迳、桮、暎、朣胧有完整原文支持，属于原典字形或选本差异；不把朣胧误判成必须作瞳胧。",
+      "sources": [
+        "https://shicizhi.com/Sentence/5cf5f24f5ec4d748",
+        "https://www.qiwentop.com/shi-zang/shi-ji/yu-ding-quan-tang-shi/338/"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "迳",
+          "new": "径",
+          "context": "下马拜松柏一迳趋灵宫粉墙丹"
+        },
+        {
+          "old": "桮",
+          "new": "杯",
+          "context": "伺能鞠躬手持桮珓导我掷云此"
+        },
+        {
+          "old": "暎",
+          "new": "映",
+          "context": "上高阁星月掩暎云朣胧猿鸣钟"
+        },
+        {
+          "old": "朣",
+          "new": "瞳",
+          "context": "阁星月掩暎云朣胧猿鸣钟动不"
+        }
+      ]
+    },
+    {
+      "work_id": "c81196639590bd14ed53",
+      "title": "氓",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "士二其行有学术论文引诗和完整诗文支持；二、贰为不同选本所用，不判二为漏笔。",
+      "sources": [
+        "https://journal.ujn.edu.cn/rc-pub/front/front-article/download/40581522/lowqualitypdf/%E7%89%A7%E8%A7%92%E6%82%A6%E5%AD%90%E3%80%8A%E8%AF%97%E7%BB%8F%E3%80%8B%E5%AD%A6%E7%A0%94%E7%A9%B6%E8%BF%B0%E8%AF%84.pdf#page=6",
+        "https://laoduwu.com/books/shijing/guofeng/wei-feng/mang/"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "二",
+          "new": "贰",
+          "context": "裳女也不爽士二其行士也罔极"
+        }
+      ]
+    },
+    {
+      "work_id": "e6f1f5c817cee1357208",
+      "title": "念奴娇·过洞庭",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "玉鉴、岭海、肝肺见高校选本，沧溟见出版社公开选本及大学出版物；四处均有据，保留现有版本，不宣称四处等于同一底本全文认证。",
+      "sources": [
+        "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=79",
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/053885-01.pdf#page=47",
+        "https://www.usj.edu.mo/wp-content/uploads/2023/11/%E9%99%88%E9%B9%A4%E8%89%AF%E7%94%BB%E5%86%8C-1117-min.pdf#page=7"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "鉴",
+          "new": "界",
+          "context": "无一点风色玉鉴琼田三万顷着"
+        },
+        {
+          "old": "海",
+          "new": "表",
+          "context": "与君说应念岭海经年孤光自照"
+        },
+        {
+          "old": "肺",
+          "new": "胆",
+          "context": "年孤光自照肝肺皆冰雪短发萧"
+        },
+        {
+          "old": "溟",
+          "new": "浪",
+          "context": "襟袖冷稳泛沧溟空阔尽挹西江"
+        }
+      ]
+    },
+    {
+      "work_id": "9c066bb35fe23aeb181b",
+      "title": "谏太宗十思疏",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "古文观止短本有据；不拼入旧唐书长本额外段落。凡昔并非可仅据OCR外观改凡百，有古文观止校录和出版物转载支持。其余短本文字与公开课程对应，仅课程将九德误录为九得处不采纳。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027018&rtag=",
+        "https://ctext.org/wiki.pl?chapter=288805&if=en&remap=gb",
+        "https://paper.people.com.cn/rmwz/html/2012-07/01/content_1101522.htm?div=-1"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "安",
+          "new": "治",
+          "context": "不厚而思国之安臣虽下愚知其"
+        },
+        {
+          "old": "",
+          "new": "将崇极天之峻永保无疆之休",
+          "context": "重居域中之大不念居安思危"
+        },
+        {
+          "old": "",
+          "new": "德不处其厚情不胜其欲",
+          "context": "思危戒奢以俭斯亦伐根以求"
+        },
+        {
+          "old": "昔",
+          "new": "百",
+          "context": "而欲流长也凡昔元首承天景命"
+        },
+        {
+          "old": "",
+          "new": "莫不殷忧而道著功成而德衰有",
+          "context": "元首承天景命善始者实繁克"
+        },
+        {
+          "old": "",
+          "new": "能",
+          "context": "命善始者实繁克终者盖寡岂"
+        },
+        {
+          "old": "",
+          "new": "其",
+          "context": "克终者盖寡岂取之易守之难"
+        },
+        {
+          "old": "盖",
+          "new": "昔取之而有余今守之而不足何也夫",
+          "context": "之易守之难乎盖在殷忧必竭诚"
+        },
+        {
+          "old": "胡",
+          "new": "吴",
+          "context": "以傲物竭诚则胡越为一体傲物"
+        },
+        {
+          "old": "振",
+          "new": "震",
+          "context": "虽董之以严刑振之以威怒终苟"
+        },
+        {
+          "old": "",
+          "new": "奔车朽索其可忽乎君人者",
+          "context": "覆舟所宜深慎诚能见可欲则"
+        },
+        {
+          "old": "盈",
+          "new": "溢",
+          "context": "冲而自牧惧满盈则思江海下百"
+        },
+        {
+          "old": "弘",
+          "new": "宏",
+          "context": "滥刑总此十思弘兹九德简能而"
+        },
+        {
+          "old": "并用",
+          "new": "争驰君臣无事可以尽豫游之乐可以养松乔之寿鸣琴",
+          "context": "者效其忠文武并用垂拱而治何必"
+        },
+        {
+          "old": "",
+          "new": "不言",
+          "context": "文武并用垂拱而治何必劳神"
+        },
+        {
+          "old": "治",
+          "new": "化",
+          "context": "武并用垂拱而治何必劳神苦思"
+        },
+        {
+          "old": "百",
+          "new": "下",
+          "context": "必劳神苦思代百司之职役哉"
+        },
+        {
+          "old": "之",
+          "new": "",
+          "context": "神苦思代百司之职役哉"
+        },
+        {
+          "old": "",
+          "new": "聪明之耳目亏无为之大道",
+          "context": "代百司之职役哉"
+        }
+      ]
+    },
+    {
+      "work_id": "f3425c84c459dc1aea7f",
+      "title": "西塞山怀古",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "西晋楼船、枕江流同见全唐诗卷359第64首；王濬、寒流为另一选本异文，保留当前读法。",
+      "sources": [
+        "https://www.chinakongzi.org/kzsf/wxxs/mingpian/quantangshi/200705/t20070522_12659.htm",
+        "https://www.guwendao.net/mingju/juv_44fa35ee809f.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "西晋",
+          "new": "王濬",
+          "context": "西晋楼船下益州金"
+        },
+        {
+          "old": "江",
+          "new": "寒",
+          "context": "事山形依旧枕江流今逢四海为"
+        }
+      ]
+    },
+    {
+      "work_id": "eb980c3a504747e1ab31",
+      "title": "赠陈商",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "已、仞、戛见全唐诗及集注文本，巳不作为替换依据；𣙙、樕为异体关系，保留有据字形。",
+      "sources": [
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315773.pdf#page=5",
+        "https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1316424.pdf#page=26",
+        "https://zdic.net/hans/%F0%A3%99%99"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "已",
+          "new": "巳",
+          "context": "聊饮酒秪今道已塞何必须白首"
+        },
+        {
+          "old": "仞",
+          "new": "仭",
+          "context": "阳皱太华五千仞劈地抽森秀旁"
+        },
+        {
+          "old": "戛",
+          "new": "戞",
+          "context": "古无寸寻一上戛牛斗公卿纵不"
+        },
+        {
+          "old": "𣙙",
+          "new": "樕",
+          "context": "白昼逢霜作朴𣙙得气为春柳礼"
+        }
+      ]
+    },
+    {
+      "work_id": "30756393b85eb8e324a0",
+      "title": "岳阳楼记",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "所报欤和不含末尾日期的节录范围均见公开古文观止课程；另一原典含日期不等于本项目漏字。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027147&rtag="
+      ],
+      "reviewed_differences": [
+        {
+          "old": "欤",
+          "new": "乎",
+          "context": "天下之乐而乐欤噫微斯人吾谁"
+        },
+        {
+          "old": "",
+          "new": "时六年九月十五日",
+          "context": "斯人吾谁与归"
+        }
+      ]
+    },
+    {
+      "work_id": "e0f5847bae59811f72df",
+      "title": "五代史伶官传序",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "所报未见贼、不含作伶官传的收尾均见公开古文观止课程；课程另将亡身误录作忘身，不跟随修改。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027153&rtag="
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "及",
+          "context": "应仓皇东出未见贼而士卒离"
+        },
+        {
+          "old": "",
+          "new": "作伶官传",
+          "context": "岂独伶人也哉"
+        }
+      ]
+    },
+    {
+      "work_id": "c711405b155059c6e464",
+      "title": "石钟山记",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "所报枹、硿硿然、涵澹、不含大与笑等读法见古文观止课程；馀已规范为余。课程新出现的其夜、山人、魏献子不作为本项目替换依据。",
+      "sources": [
+        "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027171&rtag="
+      ],
+      "reviewed_differences": [
+        {
+          "old": "枹",
+          "new": "桴",
+          "context": "函胡北音清越枹止响腾馀韵徐"
+        },
+        {
+          "old": "馀",
+          "new": "余",
+          "context": "清越枹止响腾馀韵徐歇自以为"
+        },
+        {
+          "old": "然",
+          "new": "焉",
+          "context": "一二扣之硿硿然余固笑而不信"
+        },
+        {
+          "old": "澹",
+          "new": "淡",
+          "context": "深微波入焉涵澹澎湃而为此也"
+        },
+        {
+          "old": "",
+          "new": "大",
+          "context": "间将入港口有石当中流可坐"
+        },
+        {
+          "old": "",
+          "new": "笑",
+          "context": "叹郦元之简而李渤之陋也"
+        }
+      ]
+    },
+    {
+      "work_id": "fb59fb28b38e2b5bd905",
+      "title": "卖炭翁",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "一车炭千余斤与一车炭重千余斤有明确异文；直在价格义通值，现有值可保留，不因不同选本统一反改。",
+      "sources": [
+        "https://www.classicalchineseliterature.org/article.php?article=%E8%B3%A3%E7%82%AD%E7%BF%81&class=0&lang=cs&p=0",
+        "https://www.5068.com/yuwen/a199979.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "",
+          "new": "重",
+          "context": "牵向北一车炭千余斤宫使驱"
+        },
+        {
+          "old": "值",
+          "new": "直",
+          "context": "系向牛头充炭值"
+        }
+      ]
+    },
+    {
+      "work_id": "304a06643a660561df6a",
+      "title": "石鼓歌",
+      "status": "current_reading_attested",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "科、斫、纽、檐、趁、辨等见全唐诗，祗在只义和着在著手义有字形依据；故宫公开史料亦支持斫断，不改砍断。",
+      "sources": [
+        "https://ctext.org/text.pl?if=en&node=173045&remap=gb",
+        "https://www.dpm.org.cn/Uploads/File/2018/06/15/u5b2375328e5b0.pdf#page=9",
+        "https://zh.wikisource.org/zh-hans/五百家注昌黎文集_(四庫全書本)/卷05"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "科",
+          "new": "蝌",
+          "context": "字体不类隶与科年深岂免有缺"
+        },
+        {
+          "old": "斫",
+          "new": "砍",
+          "context": "免有缺画快剑斫断生蛟鼍鸾翔"
+        },
+        {
+          "old": "纽",
+          "new": "钮",
+          "context": "柯金绳铁索锁纽壮古鼎跃水龙"
+        },
+        {
+          "old": "祗",
+          "new": "祇",
+          "context": "裹可立致十鼓祗载数骆驼荐诸"
+        },
+        {
+          "old": "檐",
+          "new": "簷",
+          "context": "平不颇大厦深檐与盖覆经历久"
+        },
+        {
+          "old": "着",
+          "new": "著",
+          "context": "火牛砺角谁复着手为摩挲日销"
+        },
+        {
+          "old": "趁",
+          "new": "趂",
+          "context": "吟哦羲之俗书趁姿媚数纸尚可"
+        },
+        {
+          "old": "辨",
+          "new": "辩",
+          "context": "此上论列愿借辨口如悬河石鼓"
+        }
+      ]
+    },
+    {
+      "work_id": "d0e85df267fe6c40d175",
+      "title": "愚公移山",
+      "status": "normalized_in_canonical_source",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "现已按教育部门公开课文和列子集释，采用毕力平险、无陇断焉，其余正文及作品标识保留。",
+      "sources": [
+        "https://jyj.jiyuan.gov.cn/jyjx/jxyj/P020240305530155909338.pdf#page=93",
+        "https://zh.wikisource.org/zh-hans/列子集釋/卷05"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "俱",
+          "new": "毕力",
+          "context": "而谋曰吾与汝俱平险指通豫南"
+        },
+        {
+          "old": "垄",
+          "new": "陇",
+          "context": "之南汉之阴无垄断焉"
+        }
+      ]
+    },
+    {
+      "work_id": "6248eabdee24a62595cf",
+      "title": "离骚",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "结茞、偷乐在现有完整离骚校录中都有对应文字；茝、媮为另一选本文字，保留当前读法。本项不据读音相似推导全库替换。",
+      "sources": [
+        "https://guwendu.cn/read/chuci/0",
+        "https://www.guwenxuexi.com/classical/9068.html",
+        "https://book.tradifar.com/zh-hans/chapters/2877"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "茞",
+          "new": "茝",
+          "context": "伤掔木根以结茞兮贯薜荔之落"
+        },
+        {
+          "old": "偷",
+          "new": "媮",
+          "context": "韶兮聊假日以偷乐陟升皇之赫"
+        }
+      ]
+    },
+    {
+      "work_id": "a4aff20dc7fa2ef23111",
+      "title": "木兰诗",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "旦辞、胡骑鸣、愿驰千里足、帖花黄、火伴、惊忙和双兔等在教材或古籍校记中有据；唯/惟为虚词字形差异，保留当前读法，不拼成另一校本的愿借明驼。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/木蘭",
+        "https://www.gushiwen.cn/gushiwen_d075b40e82.aspx",
+        "https://ydywhjy.yxlearning.com/uploads/262/file/public/202309/20230928164246_9b05h9mn4p.pdf#page=55"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "唯",
+          "new": "惟",
+          "context": "织不闻机杼声唯闻女叹息问女"
+        },
+        {
+          "old": "旦",
+          "new": "朝",
+          "context": "头北市买长鞭旦辞爷娘去暮宿"
+        },
+        {
+          "old": "鸣",
+          "new": "声",
+          "context": "但闻燕山胡骑鸣啾啾万里赴戎"
+        },
+        {
+          "old": "驰",
+          "new": "借明驼",
+          "context": "不用尚书郎愿驰千里足送儿还"
+        },
+        {
+          "old": "帖",
+          "new": "贴",
+          "context": "窗理云鬓对镜帖花黄出门看火"
+        },
+        {
+          "old": "火",
+          "new": "伙",
+          "context": "帖花黄出门看火伴火伴皆惊忙"
+        },
+        {
+          "old": "火",
+          "new": "伙",
+          "context": "黄出门看火伴火伴皆惊忙同行"
+        },
+        {
+          "old": "忙",
+          "new": "惶",
+          "context": "火伴火伴皆惊忙同行十二年不"
+        },
+        {
+          "old": "双",
+          "new": "两",
+          "context": "朔雌兔眼迷离双兔傍地走安能"
+        }
+      ]
+    },
+    {
+      "work_id": "a884eef7c01d3a871237",
+      "title": "谏逐客书",
+      "status": "current_reading_attested",
+      "scope": "reported_differences_with_edition_caveat",
+      "decision": "保留当前正文",
+      "note": "缪、丕豹、从、昭虞、太山、仇均在皇霸文纪本或注释中有据；不把通假、古名或另一校本用字当成新增错字，不整篇替换。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/皇霸文紀_(四庫全書本)/卷12",
+        "https://www.gushiwen.cn/shiwenv_2a6f10fb5dec.aspx"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "缪",
+          "new": "穆",
+          "context": "窃以为过矣昔缪公求士西取由"
+        },
+        {
+          "old": "丕",
+          "new": "邳",
+          "context": "迎蹇叔于宋来丕豹公孙支于晋"
+        },
+        {
+          "old": "缪",
+          "new": "穆",
+          "context": "者不产于秦而缪公用之并国二"
+        },
+        {
+          "old": "从",
+          "new": "纵",
+          "context": "壤遂散六国之从使之西面事秦"
+        },
+        {
+          "old": "昭",
+          "new": "韶",
+          "context": "声也郑卫桑间昭虞武象者异国"
+        },
+        {
+          "old": "太",
+          "new": "泰",
+          "context": "强则士勇是以太山不让土壤故"
+        },
+        {
+          "old": "仇",
+          "new": "雠",
+          "context": "敌国损民以益仇内自虚而外树"
+        }
+      ]
+    },
+    {
+      "work_id": "337eab0951d18746373b",
+      "title": "活板",
+      "status": "normalized_in_canonical_source",
+      "scope": "reported_differences",
+      "decision": "保留当前正文",
+      "note": "五代时开头有出版社选本支持，保留该读法，并补齐同一公开选本结尾的升死、其印为予群从所得、至今保藏；不换成自冯瀛王的另一版本。",
+      "sources": [
+        "https://sjs.com.cn/Images/attached/file/20140526/20140526153828_1662.pdf#page=36",
+        "https://www.renrendoc.com/paper/113326733.html"
+      ],
+      "reviewed_differences": [
+        {
+          "old": "五代时",
+          "new": "自冯瀛王",
+          "context": "人尚未盛为之五代时始印五经已后"
+        },
+        {
+          "old": "",
+          "new": "升死其印为余群从所得至今宝藏",
+          "context": "自落殊不沾污"
+        }
+      ]
+    },
+    {
+      "work_id": "cea9e78dbbb36bed4a03",
+      "title": "赵平甫幽居八操 筠居操",
+      "status": "reference_parser_false_positive",
+      "scope": "normalized_full_text",
+      "decision": "保留当前正文",
+      "note": "原对照中差异列表为空；修正比对资料的语言转换模板解析后全文归一化一致，不修改应用正文。",
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E8%AA%A0%E9%BD%8B%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7045"
+      ],
+      "reviewed_differences": []
+    },
+    {
+      "work_id": "44087875c408ffaad2e1",
+      "title": "赵平甫幽居八操 龟潭操",
+      "status": "reference_parser_false_positive",
+      "scope": "normalized_full_text",
+      "decision": "保留当前正文",
+      "note": "原对照中差异列表为空；修正比对资料的语言转换模板解析后全文归一化一致，不修改应用正文。",
+      "sources": [
+        "https://zh.wikisource.org/wiki/%E8%AA%A0%E9%BD%8B%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7045"
+      ],
+      "reviewed_differences": []
+    }
+  ],
+  "explicit_variant_annotation_matches": [
+    {
+      "work_id": "fafda40d967473f29360",
+      "title": "渔家傲",
+      "matches": [
+        {
+          "page_title": "漁家傲 (李清照)",
+          "revision": 11094121,
+          "documented_alternatives": [
+            [
+              "转",
+              "渡",
+              "曙"
+            ],
+            [
+              "漫",
+              "谩",
+              "复"
+            ],
+            [
+              "取",
+              "往"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=11094121"
+      ]
+    },
+    {
+      "work_id": "43ace1d90c603bc0abdf",
+      "title": "长恨歌",
+      "matches": [
+        {
+          "page_title": "長恨歌",
+          "revision": 13395276,
+          "documented_alternatives": [
+            [
+              "皇",
+              "王"
+            ],
+            [
+              "㝢",
+              "宇"
+            ],
+            [
+              "闺",
+              "窻"
+            ],
+            [
+              "未",
+              "不"
+            ],
+            [
+              "眸",
+              "头"
+            ],
+            [
+              "颜",
+              "冠"
+            ],
+            [
+              "暖度",
+              "里暖"
+            ],
+            [
+              "宴",
+              "寝"
+            ],
+            [
+              "闲",
+              "容"
+            ],
+            [
+              "后",
+              "汉"
+            ],
+            [
+              "粧",
+              "妆"
+            ],
+            [
+              "侍",
+              "待"
+            ],
+            [
+              "姊妹弟兄",
+              "姐妹兄弟"
+            ],
+            [
+              "看",
+              "听"
+            ],
+            [
+              "华"
+            ],
+            [
+              "无",
+              "知"
+            ],
+            [
+              "娥",
+              "蛾"
+            ],
+            [
+              "面",
+              "眼"
+            ],
+            [
+              "看",
+              "首"
+            ],
+            [
+              "血泪",
+              "泪血"
+            ],
+            [
+              "纡",
+              "回"
+            ],
+            [
+              "阁",
+              "合"
+            ],
+            [
+              "峨",
+              "蛾"
+            ],
+            [
+              "下",
+              "上"
+            ],
+            [
+              "人行",
+              "行人"
+            ],
+            [
+              "铃",
+              "猿"
+            ],
+            [
+              "日",
+              "地"
+            ],
+            [
+              "泥",
+              "尘"
+            ],
+            [
+              "夜",
+              "日"
+            ],
+            [
+              "苑",
+              "内"
+            ],
+            [
+              "宫",
+              "落"
+            ],
+            [
+              "孤",
+              "秋"
+            ],
+            [
+              "成",
+              "能"
+            ],
+            [
+              "鼓",
+              "漏"
+            ],
+            [
+              "翡翠衾寒",
+              "旧枕故衾"
+            ],
+            [
+              "道",
+              "方"
+            ],
+            [
+              "辗转思",
+              "展转恩"
+            ],
+            [
+              "空",
+              "云"
+            ],
+            [
+              "阁",
+              "殿"
+            ],
+            [
+              "中",
+              "上",
+              "间"
+            ],
+            [
+              "字太真",
+              "字玉真",
+              "名玉妃"
+            ],
+            [
+              "西",
+              "两"
+            ],
+            [
+              "里",
+              "下"
+            ],
+            [
+              "魂",
+              "中"
+            ],
+            [
+              "屏",
+              "钩"
+            ],
+            [
+              "逦迤",
+              "迤逦"
+            ],
+            [
+              "鬓",
+              "髻",
+              "鬟"
+            ],
+            [
+              "飘飖",
+              "飘飘"
+            ],
+            [
+              "睇",
+              "涕"
+            ],
+            [
+              "绝",
+              "歇"
+            ],
+            [
+              "望",
+              "视",
+              "问"
+            ],
+            [
+              "唯将",
+              "空持"
+            ],
+            [
+              "股",
+              "钴"
+            ],
+            [
+              "令",
+              "教"
+            ],
+            [
+              "作",
+              "为"
+            ],
+            [
+              "绝",
+              "尽"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=13395276"
+      ]
+    },
+    {
+      "work_id": "d85fcee2b67cc37c1e6e",
+      "title": "秋夕",
+      "matches": [
+        {
+          "page_title": "秋夕 (杜牧)",
+          "revision": 2629627,
+          "documented_alternatives": [
+            [
+              "银",
+              "红"
+            ],
+            [
+              "天",
+              "瑶"
+            ],
+            [
+              "阶",
+              "街"
+            ],
+            [
+              "卧",
+              "坐"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=2629627"
+      ]
+    },
+    {
+      "work_id": "fa2d29f6327edbf6a1c4",
+      "title": "满江红",
+      "matches": [
+        {
+          "page_title": "滿江紅 (怒髮衝冠)",
+          "revision": 10355339,
+          "documented_alternatives": [
+            [
+              "饥"
+            ],
+            [
+              "飡",
+              "餐"
+            ],
+            [
+              "金",
+              "天"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=10355339"
+      ]
+    },
+    {
+      "work_id": "adf8698873df04f674da",
+      "title": "墨梅",
+      "matches": [
+        {
+          "page_title": "墨梅",
+          "revision": 1336380,
+          "documented_alternatives": [
+            [
+              "我",
+              "吾"
+            ],
+            [
+              "头",
+              "边"
+            ],
+            [
+              "个个",
+              "朵朵"
+            ],
+            [
+              "好颜色",
+              "颜色好"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=1336380"
+      ]
+    },
+    {
+      "work_id": "2b14faeebfc17569e2ff",
+      "title": "秋夕",
+      "matches": [
+        {
+          "page_title": "秋夕 (杜牧)",
+          "revision": 2629627,
+          "documented_alternatives": [
+            [
+              "银",
+              "红"
+            ],
+            [
+              "天",
+              "瑶"
+            ],
+            [
+              "阶",
+              "街"
+            ],
+            [
+              "卧",
+              "坐"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=2629627"
+      ]
+    },
+    {
+      "work_id": "888ee82e4cc220d29c4c",
+      "title": "塞下曲四首 二",
+      "matches": [
+        {
+          "page_title": "塞下曲 (飲馬渡秋水)",
+          "revision": 1393103,
+          "documented_alternatives": [
+            [
+              "昔",
+              "当"
+            ],
+            [
+              "长",
+              "龙"
+            ],
+            [
+              "足",
+              "漏",
+              "是"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=1393103"
+      ]
+    },
+    {
+      "work_id": "5b6df00786bb803bd382",
+      "title": "早寒江上有怀",
+      "matches": [
+        {
+          "page_title": "早寒江上有懷",
+          "revision": 1982998,
+          "documented_alternatives": [
+            [
+              "南",
+              "初"
+            ],
+            [
+              "襄",
+              "湘",
+              "江"
+            ],
+            [
+              "上",
+              "曲"
+            ],
+            [
+              "云",
+              "山"
+            ],
+            [
+              "孤",
+              "归"
+            ],
+            [
+              "际",
+              "外"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=1982998"
+      ]
+    },
+    {
+      "work_id": "995f62a4dfacf94e54df",
+      "title": "相见欢·林花谢了春红",
+      "matches": [
+        {
+          "page_title": "南唐二主詞",
+          "revision": 2491985,
+          "documented_alternatives": [
+            [
+              "相留",
+              "留人"
+            ]
+          ]
+        }
+      ],
+      "scope": "全文可由该页明确异文注释中的读法组成；不证明来自同一个独立底本。",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?oldid=2491985"
+      ]
+    }
+  ],
+  "public_course_alignment_records": [
+    {
+      "work_id": "34f2e4d0d2e83435828b",
+      "title": "陈情表",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027012&rtag=",
+      "equal": true,
+      "reference_text": "臣密言：臣以险衅，夙遭闵凶。生孩六月，慈父见背。行年四岁，舅夺母志。\n祖母刘，愍臣孤弱，躬亲抚养。臣少多疾病，九岁不行，零丁孤苦，至於成立。既无叔伯，终鲜兄弟。门衰祚薄，晚有儿息。外无期功强近之亲，内无应门五尺之童，茕茕孑立，形影相吊。而刘夙婴疾病，常在床蓐。臣侍汤药，未尝废离。\n\n逮奉圣朝，沐浴清化。前太守臣逵，察臣孝廉。后刺史臣荣，举臣秀才。臣以供养无主，辞不赴命。诏书特下，拜臣郎中，寻蒙国恩，除臣洗马。猥以微贱，当侍东宫，非臣陨首所能上报。臣具以表闻，辞不就职。诏书切峻，责臣逋慢，郡县逼迫，催臣上道。州司临门，急於星火。臣欲奉诏奔驰，则以刘病日笃，欲苟顺私情，则告诉不许。臣之进退，实为狼狈。\n\n伏惟圣朝以孝治天下，凡在故老，犹蒙矜育，况臣孤苦，特为尤甚。且臣少事伪朝，历职郎署，本图宦达，不矜名节。今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀？但以刘日薄西山，气息奄奄，人命危浅，朝不虑夕。臣无祖母，无以至今日，祖母无臣，无以终馀年。母孙二人，更相为命，是以区区不能废远。臣密今年四十有四，祖母刘今年九十有六，是臣尽节於陛下之日长，报刘之日短也。乌鸟私情，愿乞终养。\n臣之辛苦，非独蜀之人士及二州牧伯所见明知，皇天后土，实所共鉴。愿陛下矜愍愚诚，听臣微志。庶刘侥幸，卒保馀年，臣生当陨首，死当结草。臣不胜犬马怖惧之情，谨拜表以闻。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "ed204c3003160f08cb9b",
+      "title": "兰亭集序",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82023596&rtag=",
+      "equal": true,
+      "reference_text": "永和九年，岁在癸丑。暮春之初，会於会稽山阴之兰亭，修禊事也。群贤毕至，少长咸集。此地有崇山峻岭，茂林修竹。又有清流激湍，映带左右，引以为流觞曲水。列坐其次，虽无丝竹管弦之盛，一觞一咏，亦足以畅叙幽情。是日也，天朗气清，惠风和畅。仰观宇宙之大，俯察品类之盛，所以游目骋怀，足以极视听之娱，信可乐也！\n\n夫人之相与，俯仰一世。或取诸怀抱，晤言一室之内；或因寄所托，放浪形骸之外。虽取舍万殊，静躁不同，当其欣於所遇，暂得於己，快然自足，曾不知老之将至。及其所之既倦，情随事迁，感慨系之矣。向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期於尽？古人云：“死生亦大矣”，岂不痛哉！\n\n每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之於怀。固知一死生为虚诞，齐彭殇为妄作。后之视今，亦犹今之视昔，悲夫！故列叙时人，录其所述。虽世殊事异，所以兴怀，其致一也。后之览者，亦将有感於斯文。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "66eb2bc13e8485ca8177",
+      "title": "桃花源记",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027015&rtag=",
+      "equal": true,
+      "reference_text": "晋太元中，武陵人捕鱼为业。缘溪行，忘路之远近。忽逢桃花林，夹岸数百步，中无杂树，芳草鲜美，落英缤纷。渔人甚异之，复前行，欲穷其林。\n林尽水源，便得一山。山有小口，彷佛若有光，便舍船从口入。初极狭，才通人。复行数十步，豁然开朗。土地平旷，屋舍俨然，有良田、美池、桑竹之属。\n\n阡陌交通，鸡犬相闻。其中往来种作，男女衣著，悉如外人。黄发垂髫，并怡然自乐。见渔人，乃大惊，问所从来，具答之。便要还家，设酒杀鸡作食。村中闻有此人，咸来问讯。自云先世避秦时乱，率妻子邑人来此绝境，不复出焉，遂与外人间隔。问今是何世，乃不知有汉，无论魏、晋。此人一一为具言所闻，皆叹惋。馀人各复延至其家，皆出酒食。停数日，辞去。此中人语云：“不足为外人道。”\n\n既出，得其船，便扶向路，处处志之。及郡下，诣太守，说如此。太守即遣人随其往，寻向所志，遂迷，不复得路。\n\n南阳刘子骥，高尚士也。闻之，欣然规往。未果，寻病终。后遂无问津者。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "0cde3fe7909d93dd782b",
+      "title": "归去来兮辞",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027014&rtag=",
+      "equal": true,
+      "reference_text": "归去来兮，田园将芜，胡不归！既自以心为形役，奚惆怅而独悲！悟已往之不谏，知来者之可追。实迷途其未远，觉今是而昨非。舟摇摇以轻扬，风飘飘而吹衣。问征夫以前路，恨晨光之熹微。乃瞻衡宇，载欣载奔。僮仆欢迎，稚子候门。三径就荒，松菊犹存。携幼入室，有酒盈樽。引壶觞以自酌，眄庭柯以怡颜。倚南窗以寄傲，审容膝之易安。园日涉以成趣，门虽设而常关。策扶老以流憩，时矫首而遐观。云无心以出岫，鸟倦飞而知还。景翳翳以将入，抚孤松而盘桓。归去来兮，请息交以绝游。世与我而相遗，复驾言兮焉求！悦亲戚之情话，乐琴书以消忧。农人告余以春及，将有事於西畴。或命巾车，或棹孤舟。既窈窕以寻壑，亦崎岖而经丘。木欣欣以向荣，泉涓涓而始流。善万物之得时，感吾生之行休。\n\n已乎矣！寓形宇内复几时，曷不委心任去留？胡为遑遑欲何之？富贵非吾愿，帝乡不可期。怀良辰以孤往，或植杖而耘耔。登东皋以舒啸，临清流而赋诗。聊乘化以归尽，乐夫天命复奚疑！\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "f5ee38edf4923e0d460b",
+      "title": "种树郭橐驼传",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82030906&rtag=",
+      "equal": true,
+      "reference_text": "郭橐驼，不知始何名。病偻，隆然伏行，有类橐驼者，故乡人号之“驼”。\n\n驼闻之曰：“甚善，名我固当。”因舍其名，亦自谓“橐驼”云。\n其乡曰丰乐乡，在长安西。驼业种树，凡长安豪家富人为观游及卖果者，皆争迎取养。视驼所种树，或迁徙，无不活，且硕茂，蚤实以蕃。他植者，虽窥伺效慕，莫能如也。有问之，对曰：“橐驼非能使木寿且孳也，能顺木之天，以致其性焉尔。凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。既然已，勿动勿虑，去不复顾，其莳也若子，其置也若弃。则其天者全，而其性得矣。故吾不害其长而已，非有能硕茂之也；不抑耗其实而已，非有能蚤而蕃之也。他植者则不然，根拳而土易。其培之也，若不过焉则不及。苟有能反是者，则又爱之太殷，忧之太勤。旦视而暮抚，已去而复顾。甚者爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。虽曰爱之，其实害之；虽曰忧之，其实仇之。故不我若也，吾又何能为哉！”\n\n问者曰：“以子之道，移之官理可乎？”驼曰：“我知种树而已，官理非吾业也。然吾居乡，见长人者，好烦其令，若甚怜焉，而卒以祸。旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，蚤缫而绪，蚤织而缕，字而幼孩，遂而鸡豚’。\n\n鸣鼓而聚之，击木而召之。吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生安吾性邪？故病且怠若是。则与吾业者，其亦有类乎？”\n问者嘻曰：“不亦善夫！吾问养树，得养人术。”传其事以为官戒也！\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "63c464a7f19dce2ef2ee",
+      "title": "屈原列传",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82023546&rtag=",
+      "equal": true,
+      "reference_text": "屈原者，名平，楚之同姓也。为楚怀王左徒。博闻强志，明於治乱，娴於辞令。入则与王图议国事，以出号令；出则接遇宾客，应对诸侯。王甚任之。上官大夫与之同列，争宠，而心害其能。怀王使屈原造为宪令，屈平属草稿未定。上官大夫见而欲夺之，屈平不与，因谗之曰：“王使屈平为令，众莫不知，每一令出，平伐其功曰：以为‘非我莫能为’也。”王怒而疏屈平。\n\n屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思，而作《离骚》。“离骚”者，犹离忧也。夫天者，人之始也；父母者，人之本也。人穷则反本，故劳苦倦极，未尝不呼天也；疾痛惨怛，未尝不呼父母也。屈平正道直行，竭忠尽智以事其君，谗人间之，可谓穷矣！信而见疑，忠而被谤，能无怨乎？屈平之作《离骚》，盖自怨生也。《国风》好色而不淫，《小雅》怨诽而不乱。若《离骚》者，可谓兼之矣！上称帝喾，下道齐桓，中述汤、武，以刺世事。明道德之广崇，治乱之条贯，靡不毕见。其文约，其辞微，其志洁，其行廉。其称文小而其指极大，举类迩而见义远。其志洁，故其称物芳。其行廉，故死而不容。自疏濯淖汙泥之中，蝉蜕於浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。推此志也，虽与日月争光可也。\n屈平既绌，其后秦欲伐齐。齐与楚从亲。惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦原献商、於之地六百里。”楚怀王贪而信张仪，遂绝齐。使使如秦受地。张仪诈之曰：“仪与王约六里，不闻六百里。”楚使怒去，归告怀王。怀王怒，大兴师伐秦。秦发兵击之，大破楚师於丹、淅，斩首八万，虏楚将屈匄，遂取楚之汉中地。怀王乃悉发国中兵，以深入击秦，战於蓝田。魏闻之，袭楚至邓。楚兵惧，自秦归。而齐竟怒，不救楚，楚大困。\n\n明年，秦割汉中地与楚以和。楚王曰：“不愿得地，愿得张仪而甘心焉。”张仪闻，乃曰：“以一仪而当汉中地，臣请往如楚。”如楚，又因厚币用事者臣靳尚，而设诡辩於怀王之宠姬郑袖。怀王竟听郑袖，复释去张仪。是时屈平既疏，不复在位，使於齐，顾反，谏怀王曰：“何不杀张仪？”怀王悔，追张仪，不及。其后，诸侯共击楚，大破之，杀其将唐昧。\n\n时秦昭王与楚婚，欲与怀王会。怀王欲行，屈平曰：“秦，虎狼之国，不可信，不如无行。”怀王稚子子兰劝王行：“奈何绝秦欢！”怀王卒行。入武关，秦伏兵绝其后，因留怀王以求割地。怀王怒，不听。亡走赵，赵不内。复之秦，竟死於秦而归葬。\n长子顷襄王立，以其弟子兰为令尹。楚人既咎子兰以劝怀王入秦而不反也。屈平既嫉之，虽放流，眷顾楚国，系心怀王，不忘欲反。冀幸君之一悟，俗之一改也。其存君兴国，而欲反覆之，一篇之中，三致意焉。然终无可奈何，故不可以反，卒以此见怀王之终不悟也。\n\n人君无愚智、贤不肖，莫不欲求忠以自为，举贤以自佐。然亡国破家相随属，而圣君治国累世而不见者，其所谓忠者不忠，而所谓贤者不贤也！怀王以不知忠臣之分，故内惑於郑袖，外欺於张仪，疏屈平而信上官大夫、令尹子兰。兵挫地削，亡其六郡，身客死於秦，为天下笑。此不知人之祸也。《易》曰：“井渫不食，为我心恻，可以汲。王明，并受其福。”王之不明，岂足福哉！\n令尹子兰闻之大怒，卒使上官大夫短屈原於顷襄王，顷襄王怒而迁之。屈原至於江滨，被发行吟泽畔。颜色憔悴，形容枯槁。渔父见而问之曰：“子非三闾大夫欤？何故而至此？”屈原曰：“举世混浊而我独清，众人皆醉而我独醒，是以见放。”渔父曰：“夫圣人者，不凝滞於物而能与世推移。举世混浊，何不随其流而扬其波？众人皆醉，何不餔其糟而啜其醨？何故怀瑾握瑜，而自令见放为？”屈原曰：“吾闻之，新沐者必弹冠，新浴者必振衣。人又谁能以身之察察，受物之汶汶者乎！宁赴常流，而葬乎江鱼腹中耳。又安能以皓皓之白，而蒙世俗之温蠖乎！”乃作《怀沙》之赋。\n\n於是怀石，遂自投汨罗以死。屈原既死之后，楚有宋玉、唐勒、景差之徒者，皆好辞而以赋见称。然皆祖屈原之从容辞令，终莫敢直谏。其后楚日以削，数十年竟为秦所灭。\n\n自屈原沉汨罗后百有馀年，汉有贾生，为长沙王太傅，过湘水，投书以吊屈原。\n\n太史公曰：余读《离骚》、《天问》、《招魂》、《哀郢》，悲其志。适长沙，观屈原所自沉渊，未尝不垂涕，想见其为人。及见贾生吊之，又怪屈原以彼其材游诸侯，何国不容，而自令若是！读《服鸟赋》，同生死，轻去就，又爽然自失矣！\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "d5b7f32dc09ff7adff5b",
+      "title": "师说",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82027055&rtag=",
+      "equal": true,
+      "reference_text": "古之学者必有师。师者，所以传道受业解惑也。人非生而知之者，孰能无惑？惑而不从师，其为惑也，终不解矣。生乎吾前，其闻道也，固先乎吾，吾从而师之；生乎吾后，其闻道也，亦先乎吾，吾从而师之。吾师道也，夫庸知其年之先后生於吾乎？是故无贵无贱，无长无少，道之所存，师之所存也。\n\n嗟乎！师道之不传也久矣，欲人之无惑也难矣。古之圣人，其出人也远矣，犹且从师而问焉；今之众人，其下圣人也亦远矣，而耻学於师。是故圣益圣，愚益愚，圣人之所以为圣，愚人之所以为愚，其皆出於此乎？爱其子，择师而教之；於其身也，则耻师焉，惑矣！彼童子之师，授之书而习其句读者也，非吾所谓传其道解其惑者也。句读之不知，惑之不解，或师焉，或不焉，小学而大遗，吾未见其明也。巫医、乐师，百工之人，不耻相师。士大夫之族，曰师曰弟子云者，则群聚而笑之。问之，则曰：“彼与彼年相若也，道相似也！”位卑则足羞，官盛则近谀。呜呼！师道之不复，可知矣。巫医、乐师、百工之人，君子不齿。今其智乃反不能及，其可怪也欤！\n\n圣人无常师。孔子师郯子、苌弘、师襄、老聃。郯子之徒，其贤不及孔子。\n孔子曰：“三人行，则必有我师。”是故弟子不必不如师，师不必贤於弟子，闻道有先后，术业有专攻，如是而已。\n\n李氏子蟠，年十七，好古文，六艺经传皆通习之，不拘於时，学于余。余嘉其能行古道，作《师说》以贻之。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "8bc4644542e6da70c0f2",
+      "title": "邹忌讽齐王纳谏",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82023526&rtag=",
+      "equal": true,
+      "reference_text": "邹忌修八尺有馀，而形貌昳丽。朝服衣冠，窥镜，谓其妻曰：“我孰与城北徐公美？”其妻曰：“君美甚，徐公何能及君也！”城北徐公，齐国之美丽者也。忌不自信，而复问其妾曰：“吾孰与徐公美？”妾曰：“徐公何能及君也？”\n\n旦日，客从外来，与坐谈，问之：“吾与徐公孰美？”客曰：“徐公不若君之美也！”\n\n明日，徐公来。熟视之，自以为不如；窥镜而自视，又弗如远甚。暮，寝而思之，曰：“吾妻之美我者，私我也；妾之美我者，畏我也；客之美我者，欲有求於我也。”\n\n於是入朝见威王，曰：“臣诚知不如徐公美。臣之妻私臣，臣之妾畏臣，臣之客欲有求於臣，皆以美於徐公。今齐地方千里，百二十城，宫妇左右莫不私王，朝廷之臣莫不畏王，四境之内莫不有求於王。由此观之，王之蔽甚矣！”\n\n王曰：“善。”乃下令：“群臣吏民能面刺寡人之过者，受上赏；上书谏寡人者，受中赏；能谤议於市朝，闻寡人之耳者，受下赏。”令初下，群臣进谏，门庭若市；数月之后，时时而间进；期年之后，虽欲言，无可进者。燕、赵、韩、魏闻之，皆朝於齐。此所谓战胜於朝廷。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    },
+    {
+      "work_id": "5139ed2fff57b91867a4",
+      "title": "醉翁亭记",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=82023219&knowledgeId=82030927&rtag=",
+      "equal": true,
+      "reference_text": "环滁皆山也。其西南诸峰，林壑尤美。望之蔚然而深秀者，琅琊也。山行六七里，渐闻水声潺潺，而泻出於两峰之间者，酿泉也。峰回路转，有亭翼然临於泉上者，醉翁亭也。作亭者谁？山之僧智仙也。名之者谁？太守自谓也。太守与客来饮於此，饮少辄醉，而年又最高，故自号曰“醉翁”也。醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。\n\n若夫日出而林霏开，云归而岩穴暝，晦明变化者，山间之朝暮也。野芳发而幽香，佳木秀而繁阴，风霜高洁，水落而石出者，山间之四时也。朝而往，暮而归，四时之景不同，而乐亦无穷也。\n\n至於负者歌於涂，行者休於树，前者呼，后者应，伛偻提携，往来而不绝者，滁人游也。临溪而渔，溪深而鱼肥；酿泉为酒，泉香而酒洌；山肴野蔌，杂然而前陈者，太守宴也。宴酣之乐，非丝非竹，射者中，弈者胜，觥筹交错，起坐而喧哗者，众宾欢也。苍颜白发，颓乎其中者，太守醉也。\n\n已而夕阳在山，人影散乱，太守归而宾客从也。树林阴翳，鸣声上下，游人去而禽鸟乐也。然而禽鸟知山林之乐，而不知人之乐；人知从太守游而乐，而不知太守之乐其乐也。醉能同其乐，醒能述以文者，太守也。太守谓谁？。庐陵欧阳修也。\n",
+      "differences": [],
+      "scope": "公开课程电子原文逐字对齐；比较时统一简繁并把已审查的馀规范为余，不等于权威版本认证。"
+    }
+  ],
+  "public_text_alignment_records": [
+    {
+      "work_id": "f3da746cf743efa96d15",
+      "title": "与妻书",
+      "equal": true,
+      "reference_han_text": "意映卿卿如晤吾今以此书与汝永别矣吾作此书时尚为世中一人汝看此书时吾已成为阴间一鬼吾作此书泪珠和笔墨齐下不能书竟而欲搁笔又恐汝不察吾衷谓吾忍舍汝而死谓吾不知汝之不欲吾死也故遂忍悲为汝言之吾至爱汝即此爱汝一念使吾勇于就死也吾自遇汝以来常愿天下有情人都成眷属然遍地腥云满街狼犬称心快意几家能够司马青衫吾不能学太上之忘情也语云仁者老吾老以及人之老幼吾幼以及人之幼吾充吾爱汝之心助天下人爱其所爱所以敢先汝而死不顾汝也汝体吾此心于悲啼之余亦以天下人为念当亦乐牺牲吾身与汝身之福利为天下人谋永福也汝其勿悲汝忆否四五年前某夕吾尝语曰与使吾先死也无宁汝先吾而死汝初闻言而怒后经吾婉解虽不谓吾言为是而亦无辞相答吾之意盖谓以汝之弱必不能禁失吾之悲吾先死留苦与汝吾心不忍故宁请汝先死吾担悲也嗟夫谁知吾卒先汝而死乎吾真不能忘汝也回忆后街之屋入门穿廊过前后厅又三四折有小厅厅旁一室为吾与汝双栖之所初婚三四个月适冬之望日前后窗外疏梅筛月影依稀掩映吾与汝并肩携手低低切切何事不语何情不诉及今思之空余泪痕又回忆六七年前吾之逃家复归也汝泣告我望今后有远行必以告妾妾愿随君行吾亦既许汝矣前十余日回家即欲乘便以此行之事语汝及与汝相对又不能启口且以汝之有身也更恐不胜悲故惟日日呼酒买醉嗟夫当时余心之悲盖不能以寸管形容之吾诚愿与汝相守以死第以今日事势观之天灾可以死盗贼可以死瓜分之日可以死奸官污吏虐民可以死吾辈处今日之中国国中无地无时不可以死到那时使吾眼睁睁看汝死或使汝眼睁睁看我死吾能之乎抑汝能之乎即可不死而离散不相见徒使两地眼成穿而骨化石试问古来几曾见破镜能重圆则较死为苦也将奈之何今日吾与汝幸双健天下人人不当死而死与不愿离而离者不可数计钟情如我辈者能忍之乎此吾所以敢率性就死不顾汝也吾今死无余憾国事成不成自有同志者在依新已五岁转眼成人汝其善抚之使之肖我汝腹中之物吾疑其女也女必像汝吾心甚慰或又是男则亦教其以父志为志则我死后尚有二意洞在也甚幸甚幸吾家后日当甚贫贫无所苦清静过日而已吾今与汝无言矣吾居九泉之下遥闻汝哭声当哭相和也吾平日不信有鬼今则又望其真有今是人又言心电感应有道吾亦望其言是实则吾之死吾灵尚依依旁汝也汝不必以无侣悲吾平生未尝以吾所志语汝是吾不是处然语之又恐汝日日为吾担忧吾牺牲百死而不辞而使汝担忧的的非吾所忍吾爱汝至所以为汝谋者惟恐未尽汝幸而偶我又何不幸而生今日中国吾幸而得汝又何不幸而生今日之中国卒不忍独善其身嗟夫巾短情长所未尽者尚有万千汝可以模拟得之吾今不能见汝矣汝不能舍吾其时时于梦中得我乎一恸辛未三月廿六夜四鼓意洞手书家中诸母皆通文有不解处望请其指教当尽吾意为幸",
+      "differences": [],
+      "source": "https://www.xinhuanet.com/politics/2017-02/13/c_129477298.htm",
+      "scope": "公开原文按汉字全文比较，剥离明确的一作校记；不认证全部教材版本。"
+    },
+    {
+      "work_id": "57efcce8ada6a3d6f05e",
+      "title": "鸿门宴",
+      "equal": true,
+      "reference_han_text": "行略定秦地函谷关有兵守关不得入又闻沛公已破咸阳项羽大怒使当阳君等击关项羽遂入至于戏西沛公军霸上未得与项羽相见沛公左司马曹无伤使人言于项羽曰沛公欲王关中使子婴为相珍宝尽有之项羽大怒曰旦日飨士卒为击破沛公军当是时项羽兵四十万在新丰鸿门沛公兵十万在霸上范增说项羽曰沛公居山东时贪于财货好美姬今入关财物无所取妇女无所幸此其志不在小吾令人望其气皆为龙虎成五采此天子气也急击勿失楚左尹项伯者项羽季父也素善留侯张良张良是时从沛公项伯乃夜驰之沛公军私见张良具告以事欲呼张良与俱去曰毋从俱死也张良曰臣为韩王送沛公沛公今事有急亡去不义不可不语良乃入具告沛公沛公大惊曰为之奈何张良曰谁为大王为此计者曰鲰生说我曰距关毋内诸侯秦地可尽王也故听之良曰料大王士卒足以当项王乎沛公默然曰固不如也且为之奈何张良曰请往谓项伯言沛公不敢背项王也沛公曰君安与项伯有故张良曰秦时与臣游项伯杀人臣活之今事有急故幸来告良沛公曰孰与君少长良曰长于臣沛公曰君为我呼入吾得兄事之张良出要项伯项伯即入见沛公沛公奉卮酒为寿约为婚姻曰吾入关秋毫不敢有所近籍吏民封府库而待将军所以遣将守关者备他盗之出入与非常也日夜望将军至岂敢反乎愿伯具言臣之不敢倍德也项伯许诺谓沛公曰旦日不可不蚤自来谢项王沛公曰诺于是项伯复夜去至军中具以沛公言报项王因言曰沛公不先破关中公岂敢入乎今人有大功而击之不义也不如因善遇之项王许诺沛公旦日从百余骑来见项王至鸿门谢曰臣与将军戮力而攻秦将军战河北臣战河南然不自意能先入关破秦得复见将军于此今者有小人之言令将军与臣有郤项王曰此沛公左司马曹无伤言之不然籍何以至此项王即日因留沛公与饮项王项伯东向坐亚父南向坐亚父者范增也沛公北向坐张良西向侍范增数目项王举所佩玉玦以示之者三项王默然不应范增起出召项庄谓曰君王为人不忍若入前为寿寿毕请以剑舞因击沛公于坐杀之不者若属皆且为所虏庄则入为寿寿毕曰君王与沛公饮军中无以为乐请以剑舞项王曰诺项庄拔剑起舞项伯亦拔剑起舞常以身翼蔽沛公庄不得击于是张良至军门见樊哙樊哙曰今日之事何如良曰甚急今者项庄拔剑舞其意常在沛公也哙曰此迫矣臣请入与之同命哙即带剑拥盾入军门交戟之卫士欲止不内樊哙侧其盾以撞卫士仆地哙遂入披帷西向立瞋目视项王头发上指目眦尽裂项王按剑而跽曰客何为者张良曰沛公之参乘樊哙者也项王曰壮士赐之卮酒则与斗卮酒哙拜谢起立而饮之项王曰赐之彘肩则与一生彘肩樊哙覆其盾于地加彘肩上拔剑切而啖之项王曰壮士能复饮乎樊哙曰臣死且不避卮酒安足辞夫秦王有虎狼之心杀人如不能举刑人如恐不胜天下皆叛之怀王与诸将约曰先破秦入咸阳者王之今沛公先破秦入咸阳毫毛不敢有所近封闭宫室还军霸上以待大王来故遣将守关者备他盗出入与非常也劳苦而功高如此未有封侯之赏而听细说欲诛有功之人此亡秦之续耳窃为大王不取也项王未有以应曰坐樊哙从良坐坐须臾沛公起如厕因招樊哙出沛公已出项王使都尉陈平召沛公沛公曰今者出未辞也为之奈何樊哙曰大行不顾细谨大礼不辞小让如今人方为刀俎我为鱼肉何辞为于是遂去乃令张良留谢良问曰大王来何操曰我持白璧一双欲献项王玉斗一双欲与亚父会其怒不敢献公为我献之张良曰谨诺当是时项王军在鸿门下沛公军在霸上相去四十里沛公则置车骑脱身独骑与樊哙夏侯婴靳强纪信等四人持剑盾步走从郦山下道芷阳间行沛公谓张良曰从此道至吾军不过二十里耳度我至军中公乃入沛公已去间至军中张良入谢曰沛公不胜桮杓不能辞谨使臣良奉白璧一双再拜献大王足下玉斗一双再拜奉大将军足下项王曰沛公安在良曰闻大王有意督过之脱身独去已至军矣项王则受璧置之坐上亚父受玉斗置之地拔剑撞而破之曰唉竖子不足与谋夺项王天下者必沛公也吾属今为之虏矣沛公至军立诛杀曹无伤",
+      "differences": [],
+      "source": "https://m.gushiwen.cn/shiwenv_7cec0d1b3a86.aspx",
+      "scope": "公开原文按汉字全文比较，剥离明确的一作校记；不认证全部教材版本。"
+    },
+    {
+      "work_id": "2716985cb5be496b0b9a",
+      "title": "促织",
+      "equal": true,
+      "reference_han_text": "宣德间宫中尚促织之戏岁征民间此物故非西产有华阴令欲媚上官以一头进试使斗而才因责常供令以责之里正市中游侠儿得佳者笼养之昂其直居为奇货里胥猾黠假此科敛丁口每责一头辄倾数家之产邑有成名者操童子业久不售为人迂讷遂为猾胥报充里正役百计营谋不能脱不终岁薄产累尽会征促织成不敢敛户口而又无所赔偿忧闷欲死妻曰死何裨益不如自行搜觅冀有万一之得成然之早出暮归提竹筒铜丝笼于败堵丛草处探石发穴靡计不施迄无济即捕得三两头又劣弱不中于款宰严限追比旬余杖至百两股间脓血流离并虫亦不能行捉矣转侧床头惟思自尽时村中来一驼背巫能以神卜成妻具资诣问见红女白婆填塞门户入其舍则密室垂帘帘外设香几问者𦶟香于鼎再拜巫从旁望空代祝唇吻翕辟不知何词各各竦立以听少间帘内掷一纸出即道人意中事无毫发爽成妻纳钱案上焚拜如前人食顷帘动片纸抛落拾视之非字而画中绘殿阁类兰若后小山下怪石乱卧针针丛棘青麻头伏焉旁一蟆若将跳舞展玩不可晓然睹促织隐中胸怀折藏之归以示成成反复自念得无教我猎虫所耶细瞻景状与村东大佛阁真逼似乃强起扶杖执图诣寺后有古陵蔚起循陵而走见蹲石鳞鳞俨然类画遂于蒿莱中侧听徐行似寻针芥而心目耳力俱穷绝无踪响冥搜未已一癞头蟆猝然跃去成益愕急逐趁之蟆入草间蹑迹披求见有虫伏棘根遽扑之入石穴中掭以尖草不出以筒水灌之始出状极俊健逐而得之审视巨身修尾青项金翅大喜笼归举家庆贺虽连城拱璧不啻也上于盆而养之蟹白栗黄备极护爱留待限期以塞官责成有子九岁窥父不在窃发盆虫跃掷径出迅不可捉及扑入手已股落腹裂斯须就毙儿惧啼告母母闻之面色灰死大骂曰业根死期至矣而翁归自与汝复算耳儿涕而出未几成归闻妻言如被冰雪怒索儿儿渺然不知所往既得其尸于井因而化怒为悲抢呼欲绝夫妻向隅茅舍无烟相对默然不复聊赖日将暮取儿藁葬近抚之气息惙然喜置榻上半夜复苏夫妻心稍慰但儿神气痴木奄奄思睡成蟋蟀笼虚顾之则气断声吞亦不敢复究儿自昏达曙目不交睫东曦既驾僵卧长愁忽闻门外虫鸣惊起觇视虫宛然尚在喜而捕之一鸣辄跃去行且速覆之以掌虚若无物手裁举则又超忽而跃急趋之折过墙隅迷其所在徘徊四顾见虫伏壁上审谛之短小黑赤色顿非前物成以其小劣之惟彷徨瞻顾寻所逐者壁上小虫忽跃落襟袖间视之形若土狗梅花翅方首长胫意似良喜而收之将献公堂惴惴恐不当意思试之斗以觇之村中少年好事者驯养一虫自名蟹壳青日与子弟角无不胜欲居之以为利而高其直亦无售者径造庐访成视成所蓄掩口胡卢而笑因出己虫纳比笼中成视之庞然修伟自增惭怍不敢与较少年固强之顾念蓄劣物终无所用不如拼博一笑因合纳斗盆小虫伏不动蠢若木鸡少年又大笑试以猪鬣毛撩拨虫须仍不动少年又笑屡撩之虫暴怒直奔遂相腾击振奋作声俄见小虫跃起张尾伸须直龁敌领少年大骇急解令休止虫翘然矜鸣似报主知成大喜方共瞻玩一鸡瞥来径进以啄成骇立愕呼幸啄不中虫跃去尺有咫鸡健进逐逼之虫已在爪下矣成仓猝莫知所救顿足失色旋见鸡伸颈摆扑临视则虫集冠上力叮不释成益惊喜掇置笼中翼日进宰宰见其小怒诃成成述其异宰不信试与他虫斗虫尽靡又试之鸡果如成言乃赏成献诸抚军抚军大悦以金笼进上细疏其能既入宫中举天下所贡蝴蝶螳螂油利挞青丝额一切异状遍试之无出其右者每闻琴瑟之声则应节而舞益奇之上大嘉悦诏赐抚臣名马衣缎抚军不忘所自无何宰以卓异闻宰悦免成役又嘱学使俾入邑庠后岁余成子精神复旧自言身化促织轻捷善斗今始苏耳抚军亦厚赉成不数岁田百顷楼阁万椽牛羊蹄躈各千计一出门裘马过世家焉异史氏曰天子偶用一物未必不过此已忘而奉行者即为定例加以官贪吏虐民日贴妇卖儿更无休止故天子一跬步皆关民命不可忽也独是成氏子以蠹贫以促织富裘马扬扬当其为里正受扑责时岂意其至此哉天将以酬长厚者遂使抚臣令尹并受促织恩荫闻之一人飞升仙及鸡犬信夫",
+      "differences": [],
+      "source": "https://m.gushiwen.cn/shiwenv_95f1b5461664.aspx",
+      "scope": "公开原文按汉字全文比较，剥离明确的一作校记；不认证全部教材版本。"
+    },
+    {
+      "work_id": "b9a952da22d4c95c2917",
+      "title": "登泰山记",
+      "equal": true,
+      "reference_han_text": "泰山之阳汶水西流其阴济水东流阳谷皆入汶阴谷皆入济当其南北分者古长城也最高日观峰在长城南十五里余以乾隆三十九年十二月自京师乘风雪历齐河长清穿泰山西北谷越长城之限至于泰安是月丁未与知府朱孝纯子颍由南麓登四十五里道皆砌石为磴其级七千有余泰山正南面有三谷中谷绕泰安城下郦道元所谓环水也余始循以入道少半越中岭复循西谷遂至其巅古时登山循东谷入道有天门东谷者古谓之天门溪水余所不至也今所经中岭及山巅崖限当道者世皆谓之天门云道中迷雾冰滑磴几不可登及既上苍山负雪明烛天南望晚日照城郭汶水徂徕如画而半山居雾若带然戊申晦五鼓与子颍坐日观亭待日出大风扬积雪击面亭东自足下皆云漫稍见云中白若樗蒱数十立者山也极天云一线异色须臾成五采日上正赤如丹下有红光动摇承之或曰此东海也回视日观以西峰或得日或否绛皓驳色而皆若偻亭西有岱祠又有碧霞元君祠皇帝行宫在碧霞元君祠东是日观道中石刻自唐显庆以来其远古刻尽漫失僻不当道者皆不及往山多石少土石苍黑色多平方少圜少杂树多松生石罅皆平顶冰雪无瀑水无鸟兽音迹至日观数里内无树而雪与人膝齐桐城姚鼐记",
+      "differences": [],
+      "source": "https://so.gushiwen.cn/shiwenv_8bf5847fffd5.aspx",
+      "scope": "公开原文按汉字全文比较，剥离明确的一作校记；不认证全部教材版本。"
+    }
+  ]
+}
