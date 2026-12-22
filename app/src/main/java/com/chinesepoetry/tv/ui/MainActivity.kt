@@ -11,6 +11,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.chinesepoetry.tv.databinding.ActivityHomeBinding
+import com.chinesepoetry.tv.content.HomeCardAction
 import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
@@ -18,9 +19,21 @@ class MainActivity : AppCompatActivity() {
     private val model: HomeViewModel by viewModels()
     private lateinit var panels: HomePanels
     private lateinit var rows: HomeRowsAdapter
+    private var openingCard=false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        HomeCardAction.parse(intent.getStringExtra(HomeCardAction.EXTRA_ACTION))?.let { action ->
+            openingCard=true
+            val destination=when(action) {
+                is HomeCardAction.Work -> Intent(this,BrowseActivity::class.java).putExtra("work",action.id)
+                is HomeCardAction.Flying -> Intent(this,FlyingActivity::class.java).putExtra("categoryId","flying:${action.keyword}")
+                HomeCardAction.Chain -> Intent(this,GameActivity::class.java).putExtra("categoryId","chain:mixed").putExtra("categoryName","诗词接龙")
+            }
+            startActivity(destination)
+            finish()
+            return
+        }
         @Suppress("DEPRECATION")
         window.decorView.systemUiVisibility=View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
         binding=ActivityHomeBinding.inflate(layoutInflater)
@@ -39,7 +52,7 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState==null) binding.recommend.post { panels.restoreTabFocus() }
     }
 
-    override fun onStart() { super.onStart(); model.refresh(); panels.refresh() }
+    override fun onStart() { super.onStart(); if(!openingCard) { model.refresh(); panels.refresh() } }
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         if(::rows.isInitialized && event.action==KeyEvent.ACTION_DOWN && event.keyCode in
@@ -49,7 +62,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
-        outState.putBundle("home_rows",rows.saveRows())
+        if(::rows.isInitialized) outState.putBundle("home_rows",rows.saveRows())
         super.onSaveInstanceState(outState)
     }
 

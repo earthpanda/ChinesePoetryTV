@@ -11,6 +11,19 @@
     <Button android:id="@+id/backgroundMusic" style="@style/PoetryTab" android:layout_width="240dp" android:layout_height="60dp" android:layout_marginTop="16dp" android:text="背景音乐：开" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/audioHeading" />
     <Button android:id="@+id/answerEffects" style="@style/PoetryTab" android:layout_width="240dp" android:layout_height="60dp" android:text="答题音效：开" app:layout_constraintStart_toEndOf="@id/backgroundMusic" app:layout_constraintTop_toTopOf="@id/backgroundMusic" android:layout_marginStart="14dp" />
     <Button android:id="@+id/musicCredits" style="@style/PoetryTab" android:layout_width="240dp" android:layout_marginTop="16dp" android:text="音乐来源与许可" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/backgroundMusic" />
-    <TextView android:id="@+id/audioStatus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="#998567" android:textSize="16sp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/musicCredits" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintVertical_bias="0" android:visibility="gone" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/audioStatus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="#998567" android:textSize="16sp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/musicCredits" android:visibility="gone" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/updateHeading" style="@style/PoetrySectionTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:text="应用更新" android:singleLine="true" android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/audioStatus" />
+    <TextView android:id="@+id/appVersion" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="16sp" android:textColor="#998567" android:singleLine="true" android:ellipsize="end"
+        android:layout_marginStart="24dp" app:layout_constraintStart_toEndOf="@id/updateHeading"
+        app:layout_constraintBaseline_toBaselineOf="@id/updateHeading" />
+    <Button android:id="@+id/checkUpdates" style="@style/PoetryTab"
+        android:layout_width="240dp" android:layout_height="60dp" android:layout_marginTop="16dp"
+        android:text="检查更新" android:singleLine="true" android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/updateHeading"
+        app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintVertical_bias="0" />
 </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>

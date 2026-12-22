@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<grid title="一诗一世界 · 读懂千年">
+    <item id="daily" title="绝句二首 一" subtitle="迟日江山丽，春风花草香。" group="" actionId="work:82e103452dde4d6c6ead" image="@drawable/home_daily_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="flying" title="飞花令 · 花" subtitle="拾字成诗，花落谁家" group="" actionId="flying:花" image="@drawable/home_flying_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="chain" title="诗词接龙" subtitle="接一句诗，赴二十题之约" group="" actionId="chain:mixed" image="@drawable/home_chain_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="poet1" title="望天门山" subtitle="天门中断楚江开，碧水东流至此回。" group="推荐诗人 · 李白" actionId="work:9e4c7a56677cbd259547" image="@drawable/home_poet_1_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="poet2" title="独坐敬亭山" subtitle="众鸟高飞尽，孤云独去闲。" group="推荐诗人 · 李白" actionId="work:1d25a1ffa8c22d244ebb" image="@drawable/home_poet_2_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="poet3" title="静夜思" subtitle="床前明月光，疑是地上霜。" group="推荐诗人 · 李白" actionId="work:85bb93eb5baa3849fa99" image="@drawable/home_poet_3_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="theme1" title="过故人庄" subtitle="故人具鸡黍，邀我至田家。" group="推荐主题 · 山水田园" actionId="work:e5499d0195e5b91ed420" image="@drawable/home_theme_1_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="theme2" title="饮酒（其五）" subtitle="结庐在人境，而无车马喧。" group="推荐主题 · 山水田园" actionId="work:660f5d6484c9181340fa" image="@drawable/home_theme_2_landscape" showCaption="true" imageAsBackground="true" />
+    <item id="theme3" title="望洞庭湖赠张丞相" subtitle="八月湖水平，涵虚混太清。" group="推荐主题 · 山水田园" actionId="work:95f50579decd4cf2c332" image="@drawable/home_theme_3_landscape" showCaption="true" imageAsBackground="true" />
+</grid>

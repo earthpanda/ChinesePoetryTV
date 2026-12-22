@@ -7,6 +7,7 @@ import androidx.lifecycle.viewModelScope
 import com.chinesepoetry.tv.PoetryApplication
 import com.chinesepoetry.tv.data.CategorySummary
 import com.chinesepoetry.tv.data.Work
+import com.chinesepoetry.tv.data.selectDailyPoem
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -42,22 +43,14 @@ class HomeViewModel(application: Application, private val saved: SavedStateHandl
         loading = true
         viewModelScope.launch {
             try {
-                val candidates = withContext(Dispatchers.Default) {
-                    repository.dailyCandidates().mapNotNull { work ->
-                        val lines = work.body.trim().split(Regex("[，。！？、；,!?;\\s]+" )).filter { it.isNotBlank() }
-                        if (lines.size == 4 && lines.all { it.matches(Regex("[\\p{IsHan}]{5}")) }) work to lines else null
-                    }
-                }
+                val candidates=repository.dailyCandidates()
                 val formatter=SimpleDateFormat("yyyy-MM-dd", Locale.ROOT)
                 val calendar=Calendar.getInstance().apply { add(Calendar.DAY_OF_YEAR,1) }
                 val tomorrowDate=formatter.format(calendar.time)
-                fun pick(day: String)=candidates.takeIf { it.isNotEmpty() }?.let {
-                    val dayNumber=formatter.parse(day)!!.time / 86_400_000L
-                    it[((dayNumber * 7919L % it.size + it.size) % it.size).toInt()]
+                val (daily,tomorrow)=withContext(Dispatchers.Default) {
+                    selectDailyPoem(candidates,formatter.parse(date)!!.time) to selectDailyPoem(candidates,formatter.parse(tomorrowDate)!!.time)
                 }
-                val daily=pick(date); val tomorrow=pick(tomorrowDate)
-                fun excerpt(value: Pair<Work,List<String>>?)=value?.second?.take(2)?.joinToString("，")?.plus("。").orEmpty()
-                mutableState.value = HomeState(daily=daily?.first,tomorrow=tomorrow?.first,excerpt=excerpt(daily),tomorrowExcerpt=excerpt(tomorrow),
+                mutableState.value = HomeState(daily=daily?.work,tomorrow=tomorrow?.work,excerpt=daily?.excerpt.orEmpty(),tomorrowExcerpt=tomorrow?.excerpt.orEmpty(),
                     learning=repository.categories("stage").filter { it.id != "stage:all" },
                     flying=repository.categories("flying"), themes=repository.categories("theme"), authors=repository.categories("poet"), loading = false)
                 loadedDate = date

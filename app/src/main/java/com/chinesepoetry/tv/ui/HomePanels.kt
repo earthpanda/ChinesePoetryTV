@@ -22,6 +22,9 @@ import androidx.lifecycle.viewmodel.viewModelFactory
 import android.os.Parcelable
 import com.chinesepoetry.tv.R
 import com.chinesepoetry.tv.PoetryApplication
+import com.chinesepoetry.tv.BuildConfig
+import com.chinesepoetry.tv.update.AppUpdater
+import com.chinesepoetry.tv.update.PoetryUpdates
 import com.chinesepoetry.tv.databinding.ActivityHomeBinding
 import com.chinesepoetry.tv.databinding.ViewHomeMineBinding
 import com.chinesepoetry.tv.databinding.ViewHomeSearchBinding
@@ -274,6 +277,7 @@ class HomePanels(
         lockHorizontalFocus(sizes.values.toList())
         lockHorizontalFocus(listOf(panel.backgroundMusic,panel.answerEffects))
         lockHorizontalFocus(listOf(panel.musicCredits))
+        lockHorizontalFocus(listOf(panel.checkUpdates))
         panel.readerSizeComfort.nextFocusDownId=panel.backgroundMusic.id
         panel.readerSizeLarge.nextFocusDownId=panel.answerEffects.id
         panel.readerSizeLargest.nextFocusDownId=panel.answerEffects.id
@@ -282,7 +286,13 @@ class HomePanels(
         panel.backgroundMusic.nextFocusDownId=panel.musicCredits.id
         panel.answerEffects.nextFocusDownId=panel.musicCredits.id
         panel.musicCredits.nextFocusUpId=panel.backgroundMusic.id
-        panel.musicCredits.nextFocusDownId=panel.musicCredits.id
+        panel.musicCredits.nextFocusDownId=panel.checkUpdates.id
+        panel.checkUpdates.nextFocusUpId=panel.musicCredits.id
+        panel.checkUpdates.nextFocusDownId=panel.checkUpdates.id
+        panel.appVersion.text = "当前版本 ${BuildConfig.VERSION_NAME}"
+        panel.checkUpdates.setOnClickListener {
+            AppUpdater.checkAndPrompt(activity,activity.lifecycleScope,PoetryUpdates.REPOSITORY)
+        }
         sizes.forEach { (size, button) ->
             button.nextFocusUpId = home.settings.id
             button.setOnClickListener { settingsModel.select(size) }
