@@ -8,6 +8,8 @@
 
 ## 发布准备
 
+本机使用仓库外保管的签名材料，通过已忽略的 `keystore.properties` 配置 `storeFile`、`storePassword`、`keyAlias` 和 `keyPassword`。配置后 Debug 与 Release 使用同一证书；Release 构建缺少此配置时直接报错。签名材料、密码和本机来源路径不提交到仓库。
+
 正式发布须沿用已核对的签名证书，递增 `versionCode` 和 `versionName`；版本名与标签、Release 标题、更新清单一致。先保留可用于升级验证的同包名、同签名低版本 APK，再构建正式包。
 
 从实际签名 APK 生成更新文件：
