@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataset_sha256": "5fbf40d980783f85d8c90c83e15cefbd961740e4c651a597f2c73cfe0c1701d3",
+  "dataset_sha256": "1ebd79ace3001784c313606884a7feff59d7ef90f23a97f72d0046003dff0376",
   "categories": [
     {
       "id": "flying:花",
@@ -78,23 +78,23 @@
       "id": "flying:雨",
       "name": "雨",
       "file": "u96e8.json",
-      "count": 43,
+      "count": 41,
       "displayOrder": 6,
       "difficulties": [
-        15,
         14,
-        14
+        14,
+        13
       ]
     },
     {
       "id": "flying:雪",
       "name": "雪",
       "file": "u96ea.json",
-      "count": 28,
+      "count": 29,
       "displayOrder": 7,
       "difficulties": [
         10,
-        9,
+        10,
         9
       ]
     },
@@ -102,11 +102,11 @@
       "id": "flying:酒",
       "name": "酒",
       "file": "u9152.json",
-      "count": 30,
+      "count": 32,
       "displayOrder": 8,
       "difficulties": [
-        10,
-        10,
+        11,
+        11,
         10
       ]
     },
@@ -126,11 +126,11 @@
       "id": "flying:江",
       "name": "江",
       "file": "u6c5f.json",
-      "count": 56,
+      "count": 55,
       "displayOrder": 10,
       "difficulties": [
         19,
-        19,
+        18,
         18
       ]
     },
@@ -138,12 +138,12 @@
       "id": "flying:秋",
       "name": "秋",
       "file": "u79cb.json",
-      "count": 47,
+      "count": 49,
       "displayOrder": 11,
       "difficulties": [
+        17,
         16,
-        16,
-        15
+        16
       ]
     },
     {
@@ -162,10 +162,10 @@
       "id": "flying:星",
       "name": "星",
       "file": "u661f.json",
-      "count": 12,
+      "count": 13,
       "displayOrder": 13,
       "difficulties": [
-        4,
+        5,
         4,
         4
       ]
@@ -282,11 +282,11 @@
       "id": "flying:梅",
       "name": "梅",
       "file": "u6885.json",
-      "count": 7,
+      "count": 8,
       "displayOrder": 23,
       "difficulties": [
         3,
-        2,
+        3,
         2
       ]
     },
@@ -294,11 +294,11 @@
       "id": "flying:兰",
       "name": "兰",
       "file": "u5170.json",
-      "count": 8,
+      "count": 7,
       "displayOrder": 24,
       "difficulties": [
         3,
-        3,
+        2,
         2
       ]
     },
@@ -318,11 +318,11 @@
       "id": "flying:柳",
       "name": "柳",
       "file": "u67f3.json",
-      "count": 18,
+      "count": 20,
       "displayOrder": 26,
       "difficulties": [
-        6,
-        6,
+        7,
+        7,
         6
       ]
     },
@@ -354,12 +354,12 @@
       "id": "flying:草",
       "name": "草",
       "file": "u8349.json",
-      "count": 35,
+      "count": 36,
       "displayOrder": 29,
       "difficulties": [
         12,
         12,
-        11
+        12
       ]
     },
     {
@@ -402,11 +402,11 @@
       "id": "flying:雁",
       "name": "雁",
       "file": "u96c1.json",
-      "count": 9,
+      "count": 11,
       "displayOrder": 33,
       "difficulties": [
-        3,
-        3,
+        4,
+        4,
         3
       ]
     },
@@ -414,23 +414,23 @@
       "id": "flying:燕",
       "name": "燕",
       "file": "u71d5.json",
-      "count": 8,
+      "count": 9,
       "displayOrder": 34,
       "difficulties": [
         3,
         3,
-        2
+        3
       ]
     },
     {
       "id": "flying:舟",
       "name": "舟",
       "file": "u821f.json",
-      "count": 17,
+      "count": 16,
       "displayOrder": 35,
       "difficulties": [
         6,
-        6,
+        5,
         5
       ]
     },
@@ -438,10 +438,10 @@
       "id": "flying:帆",
       "name": "帆",
       "file": "u5e06.json",
-      "count": 6,
+      "count": 7,
       "displayOrder": 36,
       "difficulties": [
-        2,
+        3,
         2,
         2
       ]
@@ -450,10 +450,10 @@
       "id": "flying:桥",
       "name": "桥",
       "file": "u6865.json",
-      "count": 6,
+      "count": 7,
       "displayOrder": 37,
       "difficulties": [
-        2,
+        3,
         2,
         2
       ]
@@ -462,24 +462,24 @@
       "id": "flying:楼",
       "name": "楼",
       "file": "u697c.json",
-      "count": 24,
+      "count": 23,
       "displayOrder": 38,
       "difficulties": [
         8,
         8,
-        8
+        7
       ]
     },
     {
       "id": "flying:城",
       "name": "城",
       "file": "u57ce.json",
-      "count": 36,
+      "count": 33,
       "displayOrder": 39,
       "difficulties": [
-        12,
-        12,
-        12
+        11,
+        11,
+        11
       ]
     },
     {
@@ -510,12 +510,12 @@
       "id": "flying:家",
       "name": "家",
       "file": "u5bb6.json",
-      "count": 36,
+      "count": 34,
       "displayOrder": 42,
       "difficulties": [
         12,
-        12,
-        12
+        11,
+        11
       ]
     },
     {
@@ -534,10 +534,10 @@
       "id": "flying:梦",
       "name": "梦",
       "file": "u68a6.json",
-      "count": 16,
+      "count": 15,
       "displayOrder": 44,
       "difficulties": [
-        6,
+        5,
         5,
         5
       ]
@@ -546,12 +546,12 @@
       "id": "flying:情",
       "name": "情",
       "file": "u60c5.json",
-      "count": 21,
+      "count": 19,
       "displayOrder": 45,
       "difficulties": [
         7,
-        7,
-        7
+        6,
+        6
       ]
     },
     {
@@ -582,34 +582,34 @@
       "id": "flying:心",
       "name": "心",
       "file": "u5fc3.json",
-      "count": 35,
+      "count": 32,
       "displayOrder": 48,
       "difficulties": [
-        12,
-        12,
-        11
+        11,
+        11,
+        10
       ]
     },
     {
       "id": "flying:归",
       "name": "归",
       "file": "u5f52.json",
-      "count": 38,
+      "count": 40,
       "displayOrder": 49,
       "difficulties": [
+        14,
         13,
-        13,
-        12
+        13
       ]
     },
     {
       "id": "flying:别",
       "name": "别",
       "file": "u522b.json",
-      "count": 22,
+      "count": 21,
       "displayOrder": 50,
       "difficulties": [
-        8,
+        7,
         7,
         7
       ]
@@ -618,34 +618,34 @@
       "id": "flying:剑",
       "name": "剑",
       "file": "u5251.json",
-      "count": 9,
+      "count": 8,
       "displayOrder": 51,
       "difficulties": [
         3,
         3,
-        3
+        2
       ]
     },
     {
       "id": "flying:霜",
       "name": "霜",
       "file": "u971c.json",
-      "count": 11,
+      "count": 12,
       "displayOrder": 52,
       "difficulties": [
         4,
         4,
-        3
+        4
       ]
     },
     {
       "id": "flying:露",
       "name": "露",
       "file": "u9732.json",
-      "count": 12,
+      "count": 13,
       "displayOrder": 53,
       "difficulties": [
-        4,
+        5,
         4,
         4
       ]
@@ -654,22 +654,22 @@
       "id": "flying:烟",
       "name": "烟",
       "file": "u70df.json",
-      "count": 26,
+      "count": 27,
       "displayOrder": 54,
       "difficulties": [
         9,
         9,
-        8
+        9
       ]
     },
     {
       "id": "flying:沙",
       "name": "沙",
       "file": "u6c99.json",
-      "count": 18,
+      "count": 19,
       "displayOrder": 55,
       "difficulties": [
-        6,
+        7,
         6,
         6
       ]
@@ -678,10 +678,10 @@
       "id": "flying:石",
       "name": "石",
       "file": "u77f3.json",
-      "count": 18,
+      "count": 19,
       "displayOrder": 56,
       "difficulties": [
-        6,
+        7,
         6,
         6
       ]
@@ -690,10 +690,10 @@
       "id": "flying:路",
       "name": "路",
       "file": "u8def.json",
-      "count": 27,
+      "count": 28,
       "displayOrder": 57,
       "difficulties": [
-        9,
+        10,
         9,
         9
       ]
@@ -702,12 +702,12 @@
       "id": "flying:书",
       "name": "书",
       "file": "u4e66.json",
-      "count": 14,
+      "count": 16,
       "displayOrder": 58,
       "difficulties": [
+        6,
         5,
-        5,
-        4
+        5
       ]
     },
     {
@@ -723,7 +723,7 @@
       ]
     }
   ],
-  "total_levels": 1613,
+  "total_levels": 1619,
   "checks": [
     "complete_source_couplets",
     "unique_couplets_per_character",

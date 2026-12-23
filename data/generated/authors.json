@@ -1,6 +1,6 @@
 {
   "scope": "all_work_attributions",
-  "author_entries": 138,
+  "author_entries": 141,
   "authors": [
     {
       "id": "poet:b23f840ff52e0123",
@@ -243,9 +243,10 @@
       "id": "poet:e64481990cc821f3",
       "name": "韩愈",
       "source_attribution": "韩愈",
-      "count": 12,
+      "count": 13,
       "work_ids": [
         "32eace0fe709cc14245e",
+        "b5f268a7b7a6b6c588fe",
         "d0e398ca8ef2eee4ba63",
         "67ab03c1277506fce863",
         "d5b7f32dc09ff7adff5b",
@@ -1080,16 +1081,31 @@
       ]
     },
     {
-      "id": "poet:e3b0c44298fc1c14",
-      "name": "作者待核",
-      "source_attribution": "",
-      "count": 5,
+      "id": "poet:a02403dc49c7f05c",
+      "name": "《宋史》",
+      "source_attribution": "《宋史》",
+      "count": 1,
       "work_ids": [
-        "b0f3dea5607f38a84090",
+        "b0f3dea5607f38a84090"
+      ]
+    },
+    {
+      "id": "poet:0bd15783b8a3cc3b",
+      "name": "《韩非子》",
+      "source_attribution": "《韩非子》",
+      "count": 2,
+      "work_ids": [
         "b6607c77ddf46c13ef9a",
-        "f2b9692d5acc05cf7a6d",
-        "106789f197b589eed2aa",
-        "538ea473b517af0eca48"
+        "106789f197b589eed2aa"
+      ]
+    },
+    {
+      "id": "poet:282944ee4767bd0d",
+      "name": "《山海经》",
+      "source_attribution": "《山海经》",
+      "count": 1,
+      "work_ids": [
+        "f2b9692d5acc05cf7a6d"
       ]
     },
     {
@@ -1099,6 +1115,15 @@
       "count": 1,
       "work_ids": [
         "843689be89a2c7ff033b"
+      ]
+    },
+    {
+      "id": "poet:0c297643d82f26be",
+      "name": "《孟子》",
+      "source_attribution": "《孟子》",
+      "count": 1,
+      "work_ids": [
+        "538ea473b517af0eca48"
       ]
     },
     {

@@ -150,7 +150,8 @@ class BrowseActivity : AppCompatActivity() {
         state.work?.let { work ->
             binding.poemTitle.text = work.title
             binding.poemAuthor.text = work.author.ifBlank { getString(R.string.unknown_author) }
-            binding.body.text = work.body.replace("。", "。\n").replace("！", "！\n").replace("？", "？\n").replace(Regex("\\n{2,}"), "\n").trim()
+            binding.body.text = work.body.replace(Regex("([。！？][”’）》」』】]*)"), "$1\n")
+                .replace(Regex("\\n{2,}"), "\n").trim()
             lifecycleScope.launch {
                 val size = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { getSharedPreferences("reader", MODE_PRIVATE).getInt("size", 24) }
                 if (model.state.value.workId == work.id) binding.body.textSize = size.toFloat()

@@ -1,8 +1,8 @@
 {
   "schema_version": "2",
-  "dataset_sha256": "5fbf40d980783f85d8c90c83e15cefbd961740e4c651a597f2c73cfe0c1701d3",
-  "review_status": "research_candidates_not_release_ready",
-  "work_count": "442",
-  "size": 1843200,
-  "database_sha256": "0dd2b1743b3decca5062e8bd1a33db6cdcf52855a0677fb78a7d09e2a9d15c90"
+  "dataset_sha256": "1ebd79ace3001784c313606884a7feff59d7ef90f23a97f72d0046003dff0376",
+  "review_status": "text_reviewed_selected_sources",
+  "work_count": "443",
+  "size": 2293760,
+  "database_sha256": "daf3cad85f28dfde5c7a1bde9bea3d678cb43dace0c3e655ed536c13c6096acd"
 }

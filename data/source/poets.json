@@ -111,7 +111,7 @@
         },
         {
           "work_id": "36f5b8644ed3cf8ade84",
-          "title": "古朗月行",
+          "title": "古朗月行（节选）",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 97
@@ -343,7 +343,7 @@
         },
         {
           "work_id": "5953432cfe9755e2e493",
-          "title": "江神子・江城子",
+          "title": "江城子·密州出猎",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 70
@@ -521,7 +521,7 @@
       "works": [
         {
           "work_id": "4b483cee5f8d41f2356b",
-          "title": "赋得古原草送别",
+          "title": "赋得古原草送别（节选）",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 26
@@ -539,7 +539,7 @@
         },
         {
           "work_id": "1419ca4fafd483e1a509",
-          "title": "钱唐湖春行",
+          "title": "钱塘湖春行",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 62
@@ -1299,7 +1299,7 @@
     },
     {
       "author": "韩愈",
-      "count": 10,
+      "count": 11,
       "target": 10,
       "status": "candidate_target_met",
       "works": [
@@ -1314,7 +1314,7 @@
         },
         {
           "work_id": "d0e398ca8ef2eee4ba63",
-          "title": "晚春",
+          "title": "晚春二首（其二）",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 125
@@ -1392,6 +1392,15 @@
             "record_index": 34
           },
           "selection_basis": "本地诗库补充候选"
+        },
+        {
+          "work_id": "b5f268a7b7a6b6c588fe",
+          "title": "晚春",
+          "original_ref": {
+            "file": "人教版教材选文",
+            "record_index": 0
+          },
+          "selection_basis": "按人教教材补入组诗第一首"
         }
       ]
     },
@@ -1412,7 +1421,7 @@
         },
         {
           "work_id": "6be15990c8be232ea50b",
-          "title": "晓出浄慈送林子方二首  其二",
+          "title": "晓出净慈寺送林子方（其二）",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 46
@@ -2187,7 +2196,7 @@
       "works": [
         {
           "work_id": "b25b60f97defada406b8",
-          "title": "杜少府之任蜀州",
+          "title": "送杜少府之任蜀州",
           "original_ref": {
             "file": "学段精选_原文候选.json",
             "record_index": 53
@@ -2419,7 +2428,7 @@
         },
         {
           "work_id": "d761fe7d40cabbf472c0",
-          "title": "凉州词二首” 二",
+          "title": "凉州词二首（其二）",
           "original_ref": {
             "file": "诗人名篇_原文候选.json",
             "record_index": 109
@@ -2508,7 +2517,7 @@
         },
         {
           "work_id": "8b21728631c2399164c0",
-          "title": "气出唱 其二",
+          "title": "气出唱·驾六龙",
           "original_ref": {
             "file": "诗人名篇_原文候选.json",
             "record_index": 115
@@ -2606,7 +2615,7 @@
         },
         {
           "work_id": "003d4be61831b654b483",
-          "title": "木兰花令·拟古决绝词",
+          "title": "木兰花·拟古决绝词柬友",
           "original_ref": {
             "file": "诗人名篇_原文候选.json",
             "record_index": 124

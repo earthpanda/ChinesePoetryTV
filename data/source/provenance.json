@@ -8104,6 +8104,24 @@
         "source_revision": "b6f7cf5be2b612a024bd24d2d10bbcf267d12f42",
         "source_record_id": "h_060"
       }
+    },
+    "人教版教材选文:0": {
+      "title": "晚春",
+      "review_status": "textbook_text_checked",
+      "collection_metadata": {
+        "sources": {
+          "textbook": "人民教育出版社《义务教育教科书·语文·七年级下册》，第94页《晚春》。",
+          "reference_urls": [
+            "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/main/%E5%88%9D%E4%B8%AD/%E8%AF%AD%E6%96%87/%E7%BB%9F%E7%BC%96%E7%89%88/%E8%AF%AD%E6%96%87%E4%B8%83%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C%C2%B7%E7%BB%9F%E7%BC%96%E7%89%88.pdf"
+          ]
+        }
+      },
+      "record_metadata": {
+        "author": "韩愈",
+        "selection": "晚春二首第一首",
+        "reference_pdf_page": 101,
+        "copyright_note": "古代诗作原文；教材注释、赏析、版面及插图不随应用收录。"
+      }
     }
   }
 }

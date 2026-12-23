@@ -141,7 +141,7 @@ def build(source: Path, output: Path, report_path: Path):
             (q['id'], q['category_id'], q['work_id'], q['prompt'], q['answer'], compact(q['choices']), q['explanation']) for q in questions])
         metadata = {
             'schema_version': '2', 'dataset_sha256': fingerprint,
-            'review_status': 'research_candidates_not_release_ready',
+            'review_status': docs['catalog.json']['status'],
             'work_count': str(len(works)),
         }
         db.executemany('INSERT INTO dataset_metadata VALUES (?,?)', sorted(metadata.items()))
