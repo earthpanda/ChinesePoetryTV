@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.view.View
 import android.view.KeyEvent
 import androidx.activity.viewModels
-import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
@@ -14,7 +13,7 @@ import com.chinesepoetry.tv.databinding.ActivityHomeBinding
 import com.chinesepoetry.tv.content.HomeCardAction
 import kotlinx.coroutines.launch
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : DesignPointsActivity() {
     private lateinit var binding: ActivityHomeBinding
     private val model: HomeViewModel by viewModels()
     private lateinit var panels: HomePanels

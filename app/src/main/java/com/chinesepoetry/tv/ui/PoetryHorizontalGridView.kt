@@ -32,7 +32,7 @@ class PoetryHorizontalGridView(context: Context) : HorizontalGridView(context) {
         (layoutManager as GridLayoutManager).setFocusOutAllowed(false, false)
         windowAlignmentOffset = 0
         setSmoothScrollMaxPendingMoves(3)
-        setHorizontalSpacing(context.dp(14))
+        setHorizontalSpacing(context.pt(21))
         itemAnimator = null
         setHasFixedSize(true)
         setItemViewCacheSize(8)
@@ -42,11 +42,11 @@ class PoetryHorizontalGridView(context: Context) : HorizontalGridView(context) {
         setSmoothScrollByBehavior(object : BaseGridView.SmoothScrollByBehavior {
             override fun configSmoothScrollByInterpolator(dx: Int, dy: Int) = easing
             override fun configSmoothScrollByDuration(dx: Int, dy: Int): Int {
-                val distance = (abs(dx) + abs(dy)) / resources.displayMetrics.density
+                val distance = (abs(dx) + abs(dy)) / context.ptFloat(1)
                 return when {
-                    heldKey != null -> (70 + distance * .3f).toInt().coerceIn(100, 180)
-                    rapid -> (90 + distance * .4f).toInt().coerceIn(130, 230)
-                    else -> (110 + distance * .55f).toInt().coerceIn(160, 300)
+                    heldKey != null -> (70 + distance * .2f).toInt().coerceIn(100, 180)
+                    rapid -> (90 + distance * (0.4f / 1.5f)).toInt().coerceIn(130, 230)
+                    else -> (110 + distance * (0.55f / 1.5f)).toInt().coerceIn(160, 300)
                 }
             }
         })

@@ -45,7 +45,7 @@ class PoetryResultsAdapter(private val openWork: (String)->Unit, private val ope
                 val holder=createViewHolder(host,2)
                 bindViewHolder(holder,position)
                 holder.itemView.measure(View.MeasureSpec.makeMeasureSpec(host.width,View.MeasureSpec.EXACTLY),
-                    View.MeasureSpec.makeMeasureSpec(host.context.dp(124),View.MeasureSpec.EXACTLY))
+                    View.MeasureSpec.makeMeasureSpec(host.context.pt(186),View.MeasureSpec.EXACTLY))
                 holder.itemView.layout(0,0,host.width,holder.itemView.measuredHeight)
                 host.recycledViewPool.putRecycledView(holder)
             }
@@ -143,21 +143,21 @@ class PoetryResultsAdapter(private val openWork: (String)->Unit, private val ope
                 setTextAppearance(R.style.PoetrySectionTitle)
                 setSingleLine(true); ellipsize=android.text.TextUtils.TruncateAt.END
                 gravity=android.view.Gravity.CENTER_VERTICAL
-                setPadding(c.dp(16),0,c.dp(16),0)
-                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(48))
+                setPadding(c.pt(24),0,c.pt(24),0)
+                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(72))
             })
             1 -> AuthorsHolder(PoetryHorizontalGridView(c).apply {
-                setPadding(c.dp(16),c.dp(16),c.dp(16),c.dp(16))
+                setPadding(c.pt(24),c.pt(24),c.pt(24),c.pt(24))
                 isNestedScrollingEnabled=false
-                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(216))
+                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(324))
             })
             2 -> PoemsHolder(PoemRowLayout(c).apply {
-                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(124))
+                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(186))
                 clipChildren=false; clipToPadding=false
                 descendantFocusability=ViewGroup.FOCUS_AFTER_DESCENDANTS
             })
             else -> MoreHolder(ConstraintLayout(c).apply {
-                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(56))
+                layoutParams=RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(84))
             })
         }
     }
@@ -204,7 +204,7 @@ class PoetryResultsAdapter(private val openWork: (String)->Unit, private val ope
         private val slots=List(3) { if(prepared.isNotEmpty()) prepared.removeFirst() else PoetryWorkCard(root.context) }
         init {
             slots.forEachIndexed { index,card ->
-                root.addView(card,FrameLayout.LayoutParams(0,root.context.dp(112)))
+                root.addView(card,FrameLayout.LayoutParams(0,root.context.pt(168)))
                 card.setOnClickListener {
                     val position=bindingAdapterPosition
                     if(position!=RecyclerView.NO_POSITION) (getItem(position) as? PoetryResultRow.Poems)
@@ -239,11 +239,11 @@ class PoetryResultsAdapter(private val openWork: (String)->Unit, private val ope
 
     private class PoemRowLayout(context: android.content.Context): FrameLayout(context) {
         override fun onMeasure(widthMeasureSpec: Int,heightMeasureSpec: Int) {
-            val inset=context.dp(16); val gap=context.dp(14)
+            val inset=context.pt(24); val gap=context.pt(21)
             val width=((View.MeasureSpec.getSize(widthMeasureSpec)-2*inset-2*gap)/3).coerceAtLeast(0)
             for(i in 0 until childCount) {
                 val params=getChildAt(i).layoutParams as LayoutParams
-                params.width=width; params.leftMargin=inset+i*(width+gap); params.topMargin=context.dp(6)
+                params.width=width; params.leftMargin=inset+i*(width+gap); params.topMargin=context.pt(9)
             }
             super.onMeasure(widthMeasureSpec,heightMeasureSpec)
         }

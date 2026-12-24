@@ -209,11 +209,11 @@ class HomeRowsAdapter(
         fun prepareCard(section: HomeSection): Boolean {
             if(layoutPrepared) return false
             val c=grid.context
-            val width=when(section.id) { 1 -> 100; 2 -> c.learningWidth(); 3 -> 168; else -> 118 }
+            val width=when(section.id) { 1 -> 150; 2 -> c.learningWidth(); 3 -> 252; else -> 177 }
             val viewport=(host?.width ?: 0)-grid.paddingLeft-grid.paddingRight
             if(viewport<=0) return false
-            val count=(viewport+c.dp(width+14)-1)/c.dp(width+14)+1
-            if(cards.prepareNext(grid,count,c.dp(section.height+26)-grid.paddingTop-grid.paddingBottom)) return true
+            val count=(viewport+c.pt(width+21)-1)/c.pt(width+21)+1
+            if(cards.prepareNext(grid,count,c.pt(section.height+39)-grid.paddingTop-grid.paddingBottom)) return true
             if(!layoutPrepared) {
                 val width=host?.width ?: return false
                 itemView.measure(View.MeasureSpec.makeMeasureSpec(width,View.MeasureSpec.EXACTLY),
@@ -237,17 +237,17 @@ class HomeRowsAdapter(
             })
             title.id=View.generateViewId(); title.setTextAppearance(R.style.PoetrySectionTitle)
             title.setSingleLine(true); title.ellipsize=android.text.TextUtils.TruncateAt.END
-            header.addView(title,ConstraintLayout.LayoutParams(c.dp(68),ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+            header.addView(title,ConstraintLayout.LayoutParams(c.pt(102),ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 startToStart=0; topToTop=0; bottomToBottom=0
             })
-            subtitle.textSize=12f; subtitle.setTextColor(android.graphics.Color.parseColor("#A7987F"))
+            subtitle.textSizePt = 18f; subtitle.setTextColor(android.graphics.Color.parseColor("#A7987F"))
             subtitle.setSingleLine(true); subtitle.ellipsize=android.text.TextUtils.TruncateAt.END
             header.addView(subtitle,ConstraintLayout.LayoutParams(0,ViewGroup.LayoutParams.WRAP_CONTENT).apply {
                 startToEnd=title.id; endToEnd=0; topToTop=0; bottomToBottom=0
             })
             grid.id=View.generateViewId()
             grid.adapter=cards
-            grid.setPadding(c.dp(16),c.dp(16),c.dp(16),c.dp(16))
+            grid.setPadding(c.pt(24),c.pt(24),c.pt(24),c.pt(24))
             grid.isNestedScrollingEnabled=false
             root.addView(grid,ConstraintLayout.LayoutParams(0,0).apply {
                 startToStart=0; endToEnd=0; topToBottom=header.id; bottomToBottom=0
@@ -258,7 +258,7 @@ class HomeRowsAdapter(
         fun bind(section: HomeSection) {
             if(title.text.toString()!=section.title) title.text=section.title
             if(subtitle.text.toString()!=section.subtitle) subtitle.text=section.subtitle
-            val height=grid.context.dp(section.height+26)
+            val height=grid.context.pt(section.height+39)
             if(grid.layoutParams.height!=height) {
                 grid.layoutParams=grid.layoutParams.apply { this.height=height }
             }
@@ -286,12 +286,12 @@ class HomeRowsAdapter(
         val featuredIds=featured.map { it.id }.toSet()
         val authors=featured+value.authors.filterNot { it.id in featuredIds }
         return listOf(
-            HomeSection(1,"飞花","拈一字，拾一句",132,value.flying.map { HomeTile(it.id,it.name,"${it.count} 关","flying") }),
+            HomeSection(1,"飞花","拈一字，拾一句",198,value.flying.map { HomeTile(it.id,it.name,"${it.count} 关","flying") }),
             HomeSection(2,"学习","循序读诗，字句成章",learningRowHeight,
                 listOf(HomeTile("chain","诗词接龙","20 题 · 诗句填空","chain","chain")) +
                     value.learning.map { HomeTile(it.id,it.name,"${it.count} 篇","stage",art[it.id]) }),
-            HomeSection(3,"主题","把心事，读成诗",128,value.themes.mapIndexed { i,it -> HomeTile(it.id,it.name,"${it.count} 篇","theme",tone=i) }),
-            HomeSection(4,"作者","隔千年，与故人相逢",190,authors.mapIndexed { i,it -> HomeTile(it.id,it.name,"收录 ${it.count} 篇","poet",tone=i) }),
+            HomeSection(3,"主题","把心事，读成诗",192,value.themes.mapIndexed { i,it -> HomeTile(it.id,it.name,"${it.count} 篇","theme",tone=i) }),
+            HomeSection(4,"作者","隔千年，与故人相逢",285,authors.mapIndexed { i,it -> HomeTile(it.id,it.name,"收录 ${it.count} 篇","poet",tone=i) }),
         )
     }
 }

@@ -8,7 +8,6 @@ import android.view.KeyEvent
 import android.view.View
 import android.widget.TextView
 import androidx.activity.viewModels
-import androidx.appcompat.app.AppCompatActivity
 import androidx.constraintlayout.widget.ConstraintLayout
 import androidx.core.view.isVisible
 import androidx.lifecycle.Lifecycle
@@ -18,7 +17,7 @@ import com.chinesepoetry.tv.R
 import com.chinesepoetry.tv.databinding.ActivityFlyingBinding
 import kotlinx.coroutines.launch
 
-class FlyingActivity: AppCompatActivity() {
+class FlyingActivity: DesignPointsActivity() {
     private lateinit var binding: ActivityFlyingBinding
     private lateinit var loading: PoetryLoadingIndicator
     private val model: FlyingViewModel by viewModels()
@@ -28,7 +27,7 @@ class FlyingActivity: AppCompatActivity() {
     private var renderedKey=""
     private var previousPhase=FlyingPhase.PLAYING
     private var completed=false
-    private val compact: Boolean get()=resources.configuration.screenHeightDp<700
+    private val compact: Boolean get()=resources.displayMetrics.heightPixels / (resources.displayMetrics.widthPixels / 1920f) < 1050f
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -47,10 +46,10 @@ class FlyingActivity: AppCompatActivity() {
     private fun character(text: String,side: Int,interactive: Boolean,gridded: Boolean): TextView = TextView(this).apply {
         setSingleLine(true)
         id=View.generateViewId();this.text=text;gravity=Gravity.CENTER
-        textSize=if(compact) 22f else 28f;typeface=Typeface.SERIF;includeFontPadding=false
+        textSizePt = if(compact) 33f else 42f;typeface=Typeface.SERIF;includeFontPadding=false
         setTextColor(Color.parseColor("#62553D"));isFocusable=interactive;isClickable=interactive
-        background=PoetryCellDrawable(resources.displayMetrics.density,gridded)
-        layoutParams=ConstraintLayout.LayoutParams(dp(side),dp(side))
+        background=PoetryCellDrawable(this@FlyingActivity,gridded)
+        layoutParams=ConstraintLayout.LayoutParams(pt(side),pt(side))
     }
 
     private fun pack(row: ConstraintLayout,views: List<TextView>,side: Int) {
@@ -59,17 +58,17 @@ class FlyingActivity: AppCompatActivity() {
             val params=view.layoutParams as ConstraintLayout.LayoutParams
             params.topToTop=0;params.bottomToBottom=0
             if(i==0) { params.startToStart=0;params.horizontalChainStyle=ConstraintLayout.LayoutParams.CHAIN_PACKED }
-            else { params.startToEnd=views[i-1].id;params.marginStart=dp(if(view.text=="，" || view.text=="。") 4 else 10) }
+            else { params.startToEnd=views[i-1].id;params.marginStart=pt(if(view.text=="，" || view.text=="。") 6 else 15) }
             if(i==views.lastIndex) params.endToEnd=0 else params.endToStart=views[i+1].id
             row.addView(view,params)
         }
-        row.layoutParams.height=dp(side+8);row.requestLayout()
+        row.layoutParams.height=pt(side+12);row.requestLayout()
     }
 
     private fun buildLevel(state: FlyingState) {
         val level=state.level ?: return
         holes.clear();tokens.clear()
-        val side=if(compact) 48 else 76
+        val side=if(compact) 72 else 114
         listOf(binding.firstLine,binding.secondLine).forEachIndexed { lineIndex,row ->
             val line=if(lineIndex==0) level.first else level.second
             val offset=if(lineIndex==0) 0 else level.first.length
@@ -88,22 +87,22 @@ class FlyingActivity: AppCompatActivity() {
             }.toMutableList()
             views+=character(if(lineIndex==0) "，" else "。",side,false,false).apply {
                 background=null
-                minWidth=dp(32)
-                setPadding(dp(4),0,dp(4),0)
+                minWidth=pt(48)
+                setPadding(pt(6),0,pt(6),0)
                 setSingleLine(true)
-                layoutParams=ConstraintLayout.LayoutParams(ConstraintLayout.LayoutParams.WRAP_CONTENT,dp(side))
+                layoutParams=ConstraintLayout.LayoutParams(ConstraintLayout.LayoutParams.WRAP_CONTENT,pt(side))
             }
             pack(row,views,side)
         }
         binding.source.text="《${level.title}》 · ${level.author}"
         binding.bank.removeAllViews()
         var previousRow=0
-        val bankSide=if(compact) 48 else 64
+        val bankSide=if(compact) 72 else 96
         level.bank.indices.chunked(6).forEach { indices ->
             val row=ConstraintLayout(this).apply { id=View.generateViewId() }
-            row.layoutParams=ConstraintLayout.LayoutParams(0,dp(bankSide+8)).apply {
+            row.layoutParams=ConstraintLayout.LayoutParams(0,pt(bankSide+12)).apply {
                 startToStart=0;endToEnd=0
-                if(previousRow==0) topToTop=0 else { topToBottom=previousRow;topMargin=dp(8) }
+                if(previousRow==0) topToTop=0 else { topToBottom=previousRow;topMargin=pt(12) }
             }
             binding.bank.addView(row)
             val views=indices.map { index ->

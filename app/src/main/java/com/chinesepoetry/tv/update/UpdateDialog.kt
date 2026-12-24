@@ -1,5 +1,8 @@
 package com.chinesepoetry.tv.update
 
+import com.chinesepoetry.tv.ui.pt
+import com.chinesepoetry.tv.ui.textSizePt
+
 import android.app.Activity
 import android.app.AlertDialog
 import android.content.DialogInterface
@@ -31,7 +34,7 @@ internal class UpdateDialog(
 ) {
     private val status = TextView(activity).apply {
         text = "发现新版本 ${release.versionName}"
-        textSize = 24f
+        textSizePt = 36f
         typeface = Typeface.DEFAULT_BOLD
         setTextColor(0xFF62553D.toInt())
         maxLines = 1
@@ -39,7 +42,7 @@ internal class UpdateDialog(
     }
     private val detail = TextView(activity).apply {
         text = "安装包大小 ${formatSize(release.size)}"
-        textSize = 16f
+        textSizePt = 24f
         setTextColor(0xFF998567.toInt())
         maxLines = 1
         ellipsize = TextUtils.TruncateAt.END
@@ -58,10 +61,10 @@ internal class UpdateDialog(
     init {
         val body = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(28), dp(24), dp(28), dp(8))
+            setPadding(activity.pt(42), activity.pt(36), activity.pt(42), activity.pt(12))
             addView(status)
-            addView(detail, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(12) })
-            addView(progress, LinearLayout.LayoutParams(-1, dp(8)).apply { topMargin = dp(18) })
+            addView(detail, LinearLayout.LayoutParams(-1, -2).apply { topMargin = activity.pt(18) })
+            addView(progress, LinearLayout.LayoutParams(-1, activity.pt(12)).apply { topMargin = activity.pt(27) })
         }
         dialog = AlertDialog.Builder(activity).setView(body)
             .setPositiveButton("立即更新", null)
@@ -74,20 +77,20 @@ internal class UpdateDialog(
     fun show() {
         dialog.setOnShowListener {
             dialog.window?.setBackgroundDrawable(GradientDrawable().apply {
-                setColor(0xFFF3EDE1.toInt()); cornerRadius = dp(18).toFloat()
+                setColor(0xFFF3EDE1.toInt()); cornerRadius = activity.pt(27).toFloat()
             })
-            dialog.window?.setLayout(minOf(dp(560), (activity.resources.displayMetrics.widthPixels * .85).toInt()), -2)
+            dialog.window?.setLayout(minOf(activity.pt(840), (activity.resources.displayMetrics.widthPixels * .85).toInt()), -2)
             val buttons = listOf(dialog.getButton(DialogInterface.BUTTON_NEGATIVE),dialog.getButton(DialogInterface.BUTTON_POSITIVE))
             buttons.forEachIndexed { index, item ->
                 item.setTextColor(0xFF62553D.toInt())
                 item.setBackgroundResource(R.drawable.focus_surface)
-                item.textSize = 18f
-                item.minWidth = dp(132)
+                item.textSizePt = 27f
+                item.minWidth = activity.pt(198)
                 item.isAllCaps = false
                 item.isSingleLine = true
                 item.elevation = 0f
                 item.stateListAnimator = null
-                (item.layoutParams as? android.view.ViewGroup.MarginLayoutParams)?.let { it.marginStart=dp(10);item.layoutParams=it }
+                (item.layoutParams as? android.view.ViewGroup.MarginLayoutParams)?.let { it.marginStart=activity.pt(15);item.layoutParams=it }
                 item.nextFocusLeftId = buttons[(index-1).coerceAtLeast(0)].id
                 item.nextFocusRightId = buttons[(index+1).coerceAtMost(buttons.lastIndex)].id
                 item.setOnKeyListener { _, key, event ->
@@ -190,6 +193,5 @@ internal class UpdateDialog(
         }
     }
 
-    private fun dp(value: Int) = (value * activity.resources.displayMetrics.density + 0.5f).toInt()
     private fun formatSize(bytes: Long) = String.format(Locale.ROOT, "%.1f MB", bytes / 1024.0 / 1024.0)
 }

@@ -56,7 +56,7 @@ class LibraryItemMenu(private val activity: AppCompatActivity) : DefaultLifecycl
         view.menuTitle.text=target.row.title
         view.menuFavorite.setText(if(saved) R.string.remove_favorite else R.string.add_favorite)
         val icon=activity.getDrawable(if(saved) R.drawable.ic_heart_filled else R.drawable.ic_heart_outline)
-        icon?.setBounds(0,0,activity.dp(24),activity.dp(24))
+        icon?.setBounds(0,0,activity.pt(36),activity.pt(36))
         view.menuFavorite.setCompoundDrawablesRelative(icon,null,null,null)
         view.menuRemoveHistory.isVisible=history
         view.menuFavorite.setOnClickListener {
@@ -94,8 +94,8 @@ class LibraryItemMenu(private val activity: AppCompatActivity) : DefaultLifecycl
         dialog.show()
         val frame=Rect().also { target.anchor.getWindowVisibleDisplayFrame(it) }
         val anchor=Rect().also { target.anchor.getGlobalVisibleRect(it) }
-        val margin=activity.dp(20)
-        val width=minOf(activity.dp(360),frame.width()-margin*2).coerceAtLeast(1)
+        val margin=activity.pt(30)
+        val width=minOf(activity.pt(540),frame.width()-margin*2).coerceAtLeast(1)
         view.root.measure(View.MeasureSpec.makeMeasureSpec(width,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec((frame.height()-margin*2).coerceAtLeast(1),View.MeasureSpec.AT_MOST))
         val height=view.root.measuredHeight
         val left=(anchor.centerX()-width/2).coerceIn(frame.left+margin,(frame.right-width-margin).coerceAtLeast(frame.left+margin))

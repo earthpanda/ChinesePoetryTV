@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.view.KeyEvent
 import android.view.View
 import androidx.activity.viewModels
-import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
@@ -14,7 +13,7 @@ import com.chinesepoetry.tv.R
 import com.chinesepoetry.tv.databinding.ActivityGameBinding
 import kotlinx.coroutines.launch
 
-class GameActivity : AppCompatActivity() {
+class GameActivity : DesignPointsActivity() {
     private lateinit var binding: ActivityGameBinding
     private lateinit var loading: PoetryLoadingIndicator
     private val model: GameViewModel by viewModels()

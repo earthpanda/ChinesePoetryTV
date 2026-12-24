@@ -8,7 +8,6 @@ import android.view.KeyEvent
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.viewModels
-import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import androidx.core.view.ViewCompat
 import androidx.core.content.ContextCompat
@@ -19,7 +18,7 @@ import com.chinesepoetry.tv.R
 import com.chinesepoetry.tv.databinding.ActivityBrowseBinding
 import kotlinx.coroutines.launch
 
-class BrowseActivity : AppCompatActivity() {
+class BrowseActivity : DesignPointsActivity() {
     private lateinit var binding: ActivityBrowseBinding
     private lateinit var loading: PoetryLoadingIndicator
     private val model: PoetryViewModel by viewModels()
@@ -153,8 +152,8 @@ class BrowseActivity : AppCompatActivity() {
             binding.body.text = work.body.replace(Regex("([。！？][”’）》」』】]*)"), "$1\n")
                 .replace(Regex("\\n{2,}"), "\n").trim()
             lifecycleScope.launch {
-                val size = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { getSharedPreferences("reader", MODE_PRIVATE).getInt("size", 24) }
-                if (model.state.value.workId == work.id) binding.body.textSize = size.toFloat()
+                val size = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { ReaderTextSizes.read(getSharedPreferences("reader", MODE_PRIVATE)) }
+                if (model.state.value.workId == work.id) binding.body.textSizePt = size.toFloat()
             }
             model.recordRead(work.id)
             if (restoreFocus) {

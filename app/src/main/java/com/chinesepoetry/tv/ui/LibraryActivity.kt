@@ -6,7 +6,6 @@ import android.os.Bundle
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import androidx.activity.viewModels
-import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.AndroidViewModel
@@ -119,7 +118,7 @@ class LibraryViewModel(application: Application,private val saved: SavedStateHan
         if(authors==0 && works==0 && !more) "没有找到相关内容" else "$authors 位作者 · $works 首诗词${if(more) " · 下滑继续加载" else ""}"
 }
 
-class LibraryActivity: AppCompatActivity() {
+class LibraryActivity: DesignPointsActivity() {
     private val model: LibraryViewModel by viewModels()
     private lateinit var binding: ActivityLibraryBinding
     override fun onCreate(savedInstanceState: Bundle?) {

@@ -11,13 +11,13 @@ import com.chinesepoetry.tv.R
 /** Fixed label bounds shared by search results and personal collections. */
 class PoetryWorkCard(context: Context): FrameLayout(context) {
     private val title=TextView(context).apply {
-        textSize=21f; setTextColor(Color.rgb(98,89,71))
+        textSizePt = 31.5f; setTextColor(Color.rgb(98,89,71))
         setSingleLine(true); ellipsize=TextUtils.TruncateAt.END
         gravity=Gravity.CENTER_VERTICAL
         isDuplicateParentStateEnabled=true
     }
     private val subtitle=TextView(context).apply {
-        textSize=15f; setTextColor(Color.rgb(153,137,109))
+        textSizePt = 22.5f; setTextColor(Color.rgb(153,137,109))
         setSingleLine(true); ellipsize=TextUtils.TruncateAt.END
         gravity=Gravity.CENTER_VERTICAL
         isDuplicateParentStateEnabled=true
@@ -25,11 +25,11 @@ class PoetryWorkCard(context: Context): FrameLayout(context) {
     private var bound: CardRow?=null
     private var query=""
     init {
-        setPadding(context.dp(16),context.dp(16),context.dp(16),context.dp(16))
+        setPadding(context.pt(24),context.pt(24),context.pt(24),context.pt(24))
         setBackgroundResource(R.drawable.focus_surface)
         isFocusable=true; isFocusableInTouchMode=true; isClickable=true
-        addView(title,LayoutParams(LayoutParams.MATCH_PARENT,context.dp(28),Gravity.TOP).apply { topMargin=context.dp(11) })
-        addView(subtitle,LayoutParams(LayoutParams.MATCH_PARENT,context.dp(22),Gravity.TOP).apply { topMargin=context.dp(47) })
+        addView(title,LayoutParams(LayoutParams.MATCH_PARENT,context.pt(42),Gravity.TOP).apply { topMargin=context.pt(16.5) })
+        addView(subtitle,LayoutParams(LayoutParams.MATCH_PARENT,context.pt(33),Gravity.TOP).apply { topMargin=context.pt(70.5) })
         setOnFocusChangeListener { view,_ -> view.updatePoetryFocus() }
     }
     fun bind(row: CardRow,keyword: String) {

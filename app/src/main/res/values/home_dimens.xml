@@ -1,5 +1,5 @@
 <resources>
-    <dimen name="home_section_header_height">50dp</dimen>
-    <dimen name="home_section_top_margin">16dp</dimen>
-    <dimen name="home_section_content_inset">3dp</dimen>
+    <dimen name="home_section_header_height">75pt</dimen>
+    <dimen name="home_section_top_margin">24pt</dimen>
+    <dimen name="home_section_content_inset">4.5pt</dimen>
 </resources>

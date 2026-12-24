@@ -3,7 +3,6 @@ package com.chinesepoetry.tv.ui
 import android.content.Context
 import android.graphics.*
 import android.util.AttributeSet
-import android.util.TypedValue
 import android.view.View
 import kotlin.math.ceil
 
@@ -17,18 +16,18 @@ class PoetryCountdownView @JvmOverloads constructor(context: Context,attrs: Attr
     override fun onDraw(canvas: Canvas) {
         val remaining=(deadline-System.currentTimeMillis()).coerceIn(0L,3000L)
         if(deadline==0L) return
-        val cx=width/2f;val cy=height/2f;val d=resources.displayMetrics.density
-        val radius=minOf(width,height)/2f-5*d
+        val cx=width/2f;val cy=height/2f
+        val radius=minOf(width,height)/2f-context.ptFloat(7.5)
         paint.style=Paint.Style.FILL;paint.color=Color.rgb(247,239,222)
         canvas.drawCircle(cx,cy,radius,paint)
-        paint.style=Paint.Style.STROKE;paint.strokeWidth=2*d;paint.color=Color.rgb(229,213,182)
+        paint.style=Paint.Style.STROKE;paint.strokeWidth=context.ptFloat(3);paint.color=Color.rgb(229,213,182)
         canvas.drawCircle(cx,cy,radius,paint)
-        paint.strokeWidth=3*d;paint.strokeCap=Paint.Cap.ROUND;paint.color=Color.rgb(180,144,84)
+        paint.strokeWidth=context.ptFloat(4.5);paint.strokeCap=Paint.Cap.ROUND;paint.color=Color.rgb(180,144,84)
         arc.set(cx-radius,cy-radius,cx+radius,cy+radius)
         canvas.drawArc(arc,-90f,360f*remaining/3000f,false,paint)
         val digit=ceil(remaining/1000.0).toInt().coerceIn(1,3).toString()
         paint.style=Paint.Style.FILL;paint.color=Color.rgb(151,111,54);paint.typeface=Typeface.SERIF
-        paint.textSize=TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP,28f,resources.displayMetrics)
+        paint.textSize=context.ptFloat(42)
         paint.getTextBounds(digit,0,digit.length,ink)
         canvas.drawText(digit,cx-ink.width()/2f-ink.left,cy-ink.height()/2f-ink.top,paint)
         if(remaining>0 && isShown) postInvalidateOnAnimation()

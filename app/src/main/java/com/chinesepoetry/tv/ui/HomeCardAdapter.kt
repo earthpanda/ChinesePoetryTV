@@ -24,14 +24,13 @@ import com.bumptech.glide.signature.ObjectKey
 data class HomeTile(val id: String, val title: String, val subtitle: String, val kind: String,
                     val art: String? = null, val tone: Int = 0)
 
-internal fun Context.dp(value: Int) = (value * resources.displayMetrics.density + .5f).toInt()
 internal fun Context.learningWidth(): Int {
-    val slot=(resources.configuration.screenWidthDp-72-6-4*14)/5
-    val scaled=(slot*.85f).toInt().coerceAtLeast(100)
+    val slot=(1920-108-9-4*21)/5f
+    val scaled=(slot*.85f).toInt().coerceAtLeast(150)
     return scaled-scaled%2
 }
 internal fun Context.learningImageHeight() = (learningWidth() * 1.5f).toInt()
-internal fun Context.learningHeight() = learningImageHeight() + 86
+internal fun Context.learningHeight() = learningImageHeight() + 129
 
 internal fun View.updatePoetryFocus(animate: Boolean = true) {
     animate().cancel()
@@ -83,7 +82,7 @@ class HomeCardAdapter(private val open: (HomeTile) -> Unit) : ListAdapter<HomeTi
     private fun createCard(parent: ViewGroup): Holder {
         val c = parent.context
         val card = trace("Poetry.create.container") { FrameLayout(c) }.apply {
-            layoutParams = RecyclerView.LayoutParams(c.dp(152), ViewGroup.LayoutParams.MATCH_PARENT)
+            layoutParams = RecyclerView.LayoutParams(c.pt(228), ViewGroup.LayoutParams.MATCH_PARENT)
             isFocusable = true; isFocusableInTouchMode = true; isClickable = true
             clipToOutline = true
         }
@@ -93,7 +92,7 @@ class HomeCardAdapter(private val open: (HomeTile) -> Unit) : ListAdapter<HomeTi
             setSingleLine(true); ellipsize=TextUtils.TruncateAt.END; isDuplicateParentStateEnabled=true
         }
         val subtitle = trace("Poetry.create.subtitle") { CardTextView(c) }.apply {
-            id=View.generateViewId(); gravity=Gravity.CENTER; textSize=11f
+            id=View.generateViewId(); gravity=Gravity.CENTER; textSizePt = 16.5f
             setTextColor(Color.rgb(155,140,114)); setSingleLine(true); ellipsize=TextUtils.TruncateAt.END
         }
         card.addView(image); card.addView(title); card.addView(subtitle)
@@ -112,46 +111,46 @@ class HomeCardAdapter(private val open: (HomeTile) -> Unit) : ListAdapter<HomeTi
         val flying = item.kind == "flying"
         if(configure) {
             h.title.setSingleLine(!author)
-            h.card.layoutParams.width = c.dp(if (author) 118 else if (flying) 100 else if (learning) c.learningWidth() else 168)
+            h.card.layoutParams.width = c.pt(if (author) 177 else if (flying) 150 else if (learning) c.learningWidth() else 252)
             (h.card.layoutParams as RecyclerView.LayoutParams).marginEnd=0
             h.card.clipToOutline=!learning
-            h.card.foreground = if(flying) null else FocusBorder(c.resources.displayMetrics.density, item.kind == "theme")
+            h.card.foreground = if(flying) null else FocusBorder(c, item.kind == "theme")
             h.title.gravity=Gravity.CENTER
             h.subtitle.gravity=Gravity.CENTER
-            h.title.textSize = if (flying) 30f else if (author) 23f else 19f
+            h.title.textSizePt = if (flying) 45f else if (author) 34.5f else 28.5f
             h.title.setTextColor(if(flying) FLYING_TEXT_COLORS else ColorStateList.valueOf(Color.parseColor(if (!author && !learning) "#FFF9EA" else "#605641")))
             h.title.layoutParams = FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                c.dp(if (flying) 68 else if (author) 128 else 36),
+                c.pt(if (flying) 102 else if (author) 192 else 54),
                 if(flying || author || item.kind=="theme") Gravity.CENTER else Gravity.BOTTOM).apply {
-                bottomMargin=c.dp(if(author) 16 else if(learning) 32 else 0)
+                bottomMargin=c.pt(if(author) 24 else if(learning) 48 else 0)
             }
             h.subtitle.visibility=if(flying) View.GONE else View.VISIBLE
-            h.subtitle.layoutParams = FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(22),Gravity.BOTTOM).apply {
-                bottomMargin=c.dp(if(author) 16 else 6)
+            h.subtitle.layoutParams = FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(33),Gravity.BOTTOM).apply {
+                bottomMargin=c.pt(if(author) 24 else 9)
             }
             h.subtitle.setTextColor(Color.parseColor(if (item.kind == "theme") "#E2DED0" else "#A19279"))
-            val imageHeight=if(learning) c.learningImageHeight() else 136
-            h.image.layoutParams = FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.dp(imageHeight),Gravity.TOP)
+            val imageHeight=if(learning) c.learningImageHeight() else 204
+            h.image.layoutParams = FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,c.pt(imageHeight),Gravity.TOP)
         }
         if(configure || previous?.tone!=item.tone) {
             h.card.background = if(learning) android.graphics.drawable.ColorDrawable(Color.TRANSPARENT)
-                else PoetryPattern(item.tone, flying, author, highlightOnFocus = item.kind == "theme")
+                else PoetryPattern(c,item.tone, flying, author, highlightOnFocus = item.kind == "theme")
         }
         h.card.contentDescription = "${item.title}，${item.subtitle}"
         if(!TextUtils.equals(h.subtitle.text,item.subtitle)) h.subtitle.text = item.subtitle
         h.image.visibility = if (item.art != null) View.VISIBLE else View.GONE
         if (item.art != null && (previous?.art!=item.art || configure)) {
-            val imageWidth=if(learning) c.learningWidth() else 168
-            val imageHeight=if(learning) c.learningImageHeight() else 136
+            val imageWidth=if(learning) c.learningWidth() else 252
+            val imageHeight=if(learning) c.learningImageHeight() else 204
             var request = Glide.with(h.image).load("file:///android_asset/art/${item.art}.webp")
                 .signature(ObjectKey("poetry-original-covers-20261221-v1"))
-            request = if (author) request.circleCrop() else request.transform(CenterCrop(),RoundedCorners(c.dp(12)))
-            request.override(c.dp(imageWidth),c.dp(imageHeight)).into(h.image)
+            request = if (author) request.circleCrop() else request.transform(CenterCrop(),RoundedCorners(c.pt(18)))
+            request.override(c.pt(imageWidth),c.pt(imageHeight)).into(h.image)
         } else if(item.art==null && previous?.art!=null) Glide.with(h.image).clear(h.image)
         if (author && item.art == null) {
             h.title.maxLines=4
-            val size=if(item.title.length<=4) 23f else 15f
-            if(h.title.textSize!=android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_SP,size,c.resources.displayMetrics)) h.title.textSize=size
+            val size=if(item.title.length<=4) 34.5f else 22.5f
+            if(h.title.textSizePt!=size) h.title.textSizePt = size
         } else {
             h.title.maxLines=1
         }
@@ -198,16 +197,17 @@ private class CardTextView(context: Context): TextView(context) {
 }
 
 /** Small vector ornaments stay crisp at television resolution without bitmap allocation. */
-class PoetryPattern(private val tone: Int, private val plaque: Boolean, private val portrait: Boolean,
+class PoetryPattern(context: Context, private val tone: Int, private val plaque: Boolean, private val portrait: Boolean,
                     private val plain: Boolean = false, private val highlightOnFocus: Boolean = false) : Drawable() {
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val color=PALETTE[((tone % PALETTE.size) + PALETTE.size) % PALETTE.size]
+    private val scale=context.ptFloat(1)
     private var plaquePaths = emptyList<Path>()
     private var wavePaths = emptyList<Path>()
     override fun isStateful()=plaque || highlightOnFocus
     override fun onStateChange(state: IntArray): Boolean { if(!isStateful) return false; invalidateSelf(); return true }
     override fun onBoundsChange(bounds: Rect) {
-        val w=bounds.width().toFloat(); val h=bounds.height().toFloat()
+        val w=bounds.width()/scale; val h=bounds.height()/scale
         if (plaque) plaquePaths=List(2) { index ->
             val inset=if(index==0) 12f else 19f
             Path().apply { moveTo(inset+12,inset); lineTo(w-inset-12,inset); lineTo(w-inset,inset+12); lineTo(w-inset,h-inset-12); lineTo(w-inset-12,h-inset); lineTo(inset+12,h-inset); lineTo(inset,h-inset-12); lineTo(inset,inset+12); close() }
@@ -218,7 +218,9 @@ class PoetryPattern(private val tone: Int, private val plaque: Boolean, private 
         }
     }
     override fun draw(canvas: Canvas) {
-        val w=bounds.width().toFloat(); val h=bounds.height().toFloat()
+        val w=bounds.width()/scale; val h=bounds.height()/scale
+        val checkpoint=canvas.save()
+        canvas.scale(scale,scale)
         val focused=state.contains(android.R.attr.state_focused)
         paint.style=Paint.Style.FILL; paint.color=if (plaque || portrait || plain) Color.rgb(251,247,236)
             else if (highlightOnFocus && state.contains(android.R.attr.state_focused)) ColorUtils.blendARGB(color, Color.WHITE, .08f) else color
@@ -246,8 +248,9 @@ class PoetryPattern(private val tone: Int, private val plaque: Boolean, private 
             }
             paint.style=Paint.Style.FILL; paint.color=0x16FFF8DA; canvas.drawCircle(w*.85f,h*.16f,w*.24f,paint)
         }
+        canvas.restoreToCount(checkpoint)
     }
-    override fun getOutline(outline: Outline) { outline.setRoundRect(bounds,12f) }
+    override fun getOutline(outline: Outline) { outline.setRoundRect(bounds,12f*scale) }
     override fun setAlpha(alpha: Int) { paint.alpha=alpha }
     override fun setColorFilter(filter: ColorFilter?) { paint.colorFilter=filter }
     @Deprecated("Drawable opacity") override fun getOpacity()=PixelFormat.TRANSLUCENT
@@ -256,15 +259,16 @@ class PoetryPattern(private val tone: Int, private val plaque: Boolean, private 
     }
 }
 
-class FocusBorder(private val density: Float, private val subtle: Boolean = false) : Drawable() {
-    private val paint=Paint(Paint.ANTI_ALIAS_FLAG).apply { style=Paint.Style.STROKE; color=Color.rgb(164,123,63); strokeWidth=3*density }
+class FocusBorder(context: Context, private val subtle: Boolean = false) : Drawable() {
+    private val scale=context.ptFloat(1)
+    private val paint=Paint(Paint.ANTI_ALIAS_FLAG).apply { style=Paint.Style.STROKE; color=Color.rgb(164,123,63); strokeWidth=4.5f*scale }
     override fun isStateful()=true
     override fun onStateChange(state: IntArray): Boolean { invalidateSelf(); return true }
     override fun draw(canvas: Canvas) {
         if (!state.contains(android.R.attr.state_focused)) return
-        paint.color=Color.rgb(164,123,63); paint.strokeWidth=(if(subtle) 2 else 3)*density
-        val pad=2*density
-        canvas.drawRoundRect(pad,pad,bounds.width()-pad,bounds.height()-pad,8*density,8*density,paint)
+        paint.color=Color.rgb(164,123,63); paint.strokeWidth=(if(subtle) 3f else 4.5f)*scale
+        val pad=3*scale
+        canvas.drawRoundRect(pad,pad,bounds.width()-pad,bounds.height()-pad,12*scale,12*scale,paint)
     }
     override fun setAlpha(alpha: Int) { paint.alpha=alpha }
     override fun setColorFilter(filter: ColorFilter?) { paint.colorFilter=filter }

@@ -39,11 +39,11 @@ class PoetryLoadingIndicator(context: Context, compact: Boolean = false) : Frame
         val card=FrameLayout(context)
         if(!compact) card.background=GradientDrawable().apply {
             setColor(Color.rgb(251,248,240))
-            cornerRadius=context.dp(14).toFloat()
-            setStroke(context.dp(1),Color.rgb(221,204,174))
+            cornerRadius=context.pt(21).toFloat()
+            setStroke(context.pt(1.5),Color.rgb(221,204,174))
         }
-        val size=context.dp(if(compact) 40 else 88)
-        card.addView(icon,LayoutParams(context.dp(32),context.dp(32),Gravity.CENTER))
+        val size=context.pt(if(compact) 60 else 132)
+        card.addView(icon,LayoutParams(context.pt(48),context.pt(48),Gravity.CENTER))
         addView(card,LayoutParams(size,size,Gravity.CENTER))
     }
 

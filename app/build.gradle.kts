@@ -21,8 +21,8 @@ android {
         applicationId = "com.chinesepoetry.tv"
         minSdk = 23
         targetSdk = 35
-        versionCode = 6
-        versionName = "0.1.5"
+        versionCode = 7
+        versionName = "0.1.6"
     }
     signingConfigs {
         if (releaseSigningFile.isFile) create("appRelease") {

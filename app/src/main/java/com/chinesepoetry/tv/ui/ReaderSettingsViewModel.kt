@@ -1,6 +1,7 @@
 package com.chinesepoetry.tv.ui
 
 import android.app.Application
+import android.content.SharedPreferences
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
@@ -11,7 +12,17 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
-data class ReaderSettingsState(val size: Int = 24, val status: String = "正在读取设置…", val failed: Boolean = false)
+internal object ReaderTextSizes {
+    val supported = listOf(36, 42, 48)
+    fun read(preferences: SharedPreferences): Int {
+        // Older versions stored 24/28/32; preserve their appearance on the design canvas.
+        val legacy = preferences.getInt("size", 24)
+        val fallback = when (legacy) { 28 -> 42; 32 -> 48; else -> 36 }
+        return preferences.getInt("size_pt", fallback).takeIf { it in supported } ?: 36
+    }
+}
+
+data class ReaderSettingsState(val size: Int = 36, val status: String = "正在读取设置…", val failed: Boolean = false)
 
 class ReaderSettingsViewModel(application: Application) : AndroidViewModel(application) {
     private val mutex = Mutex()
@@ -21,17 +32,17 @@ class ReaderSettingsViewModel(application: Application) : AndroidViewModel(appli
     init {
         viewModelScope.launch {
             mutex.withLock {
-                val size = withContext(Dispatchers.IO) { preferences().getInt("size", 24) }
+                val size = withContext(Dispatchers.IO) { ReaderTextSizes.read(preferences()) }
                 mutable.value = ReaderSettingsState(size, "当前字号：$size")
             }
         }
     }
 
     fun select(size: Int) {
-        if (size !in listOf(24, 28, 32)) return
+        if (size !in ReaderTextSizes.supported) return
         viewModelScope.launch {
             mutex.withLock {
-                val success = withContext(Dispatchers.IO) { preferences().edit().putInt("size", size).commit() }
+                val success = withContext(Dispatchers.IO) { preferences().edit().putInt("size_pt", size).commit() }
                 mutable.value = if (success) ReaderSettingsState(size, "已设置为 $size 号字")
                     else mutable.value.copy(status = "保存失败，请重新选择", failed = true)
             }

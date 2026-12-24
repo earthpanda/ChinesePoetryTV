@@ -26,14 +26,14 @@ class PoetryVerticalGridView @JvmOverloads constructor(context: Context, attrs: 
         setItemViewCacheSize(4)
         itemAnimator = null
         clipChildren = false; clipToPadding = false
-        setPadding(0, context.dp(8), 0, context.dp(28))
+        setPadding(0, context.pt(12), 0, context.pt(42))
         val easing = DecelerateInterpolator()
         setSmoothScrollByBehavior(object : BaseGridView.SmoothScrollByBehavior {
             override fun configSmoothScrollByInterpolator(dx: Int, dy: Int) = easing
             override fun configSmoothScrollByDuration(dx: Int, dy: Int): Int {
-                val distance = (abs(dx) + abs(dy)) / resources.displayMetrics.density
-                return if (held) (90 + distance * .3f).toInt().coerceIn(120, 220)
-                    else (130 + distance * .45f).toInt().coerceIn(180, 320)
+                val distance = (abs(dx) + abs(dy)) / context.ptFloat(1)
+                return if (held) (90 + distance * .2f).toInt().coerceIn(120, 220)
+                    else (130 + distance * .3f).toInt().coerceIn(180, 320)
             }
         })
     }

@@ -3,6 +3,8 @@ package com.chinesepoetry.tv.ui
 import android.content.Context
 import android.content.Intent
 import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
 import android.view.KeyEvent
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
@@ -273,7 +275,7 @@ class HomePanels(
         if (settings != null) return
         val panel = ViewHomeSettingsBinding.inflate(activity.layoutInflater)
         settings = panel; attach(panel.root)
-        val sizes = linkedMapOf(24 to panel.readerSizeComfort, 28 to panel.readerSizeLarge, 32 to panel.readerSizeLargest)
+        val sizes = linkedMapOf(36 to panel.readerSizeComfort, 42 to panel.readerSizeLarge, 48 to panel.readerSizeLargest)
         lockHorizontalFocus(sizes.values.toList())
         lockHorizontalFocus(listOf(panel.backgroundMusic,panel.answerEffects))
         lockHorizontalFocus(listOf(panel.musicCredits))
@@ -302,8 +304,17 @@ class HomePanels(
         panel.backgroundMusic.setOnClickListener { audio.setMusic(!audio.settings.value.music) }
         panel.answerEffects.setOnClickListener { audio.setEffects(!audio.settings.value.effects) }
         panel.musicCredits.setOnClickListener {
-            AlertDialog.Builder(activity).setTitle(R.string.music_credits_title)
+            val dialog=AlertDialog.Builder(activity).setTitle(R.string.music_credits_title)
                 .setMessage(R.string.music_credits_text).setPositiveButton("关闭", null).show()
+            dialog.findViewById<TextView>(android.R.id.message)?.textSizePt=24f
+            dialog.findViewById<TextView>(androidx.appcompat.R.id.alertTitle)?.textSizePt=30f
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).apply {
+                textSizePt=27f
+                minWidth=activity.pt(132)
+                minHeight=activity.pt(72)
+                setPadding(activity.pt(24),activity.pt(12),activity.pt(24),activity.pt(12))
+            }
+            dialog.window?.setLayout(minOf(activity.pt(960),(home.root.width*.9f).toInt()),ViewGroup.LayoutParams.WRAP_CONTENT)
         }
         activity.lifecycleScope.launch {
             activity.repeatOnLifecycle(Lifecycle.State.STARTED) {
@@ -312,7 +323,7 @@ class HomePanels(
                         sizes.forEach { (size, button) -> button.isSelected = size == state.size }
                         panel.settingsStatus.text = state.status
                         panel.settingsStatus.isVisible = state.failed
-                        home.settings.nextFocusDownId = sizes.getValue(state.size.takeIf { it in sizes } ?: 24).id
+                        home.settings.nextFocusDownId = sizes.getValue(state.size.takeIf { it in sizes } ?: 36).id
                     }
                 }
                 launch {
