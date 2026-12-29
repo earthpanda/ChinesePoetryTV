@@ -7,3 +7,5 @@
 现代作品、教材整理、译注及其他第三方材料需分别核实具体使用条件。附带许可证不等于所有内容都已取得再分发权。候选数据库尚未完成逐篇内容与使用条件审核。
 
 应用依赖 AndroidX、Kotlin 和 kotlinx.coroutines 等开源库；Gradle Wrapper 保留其上游版权和许可头。
+
+诗句和飞花令题字的汉字判定采用 [Unicode 17.0 的 Han 码点范围](https://www.unicode.org/Public/17.0.0/ucd/Scripts.txt)，许可见 [Unicode License v3](data/licenses/unicode-LICENSE.txt)。

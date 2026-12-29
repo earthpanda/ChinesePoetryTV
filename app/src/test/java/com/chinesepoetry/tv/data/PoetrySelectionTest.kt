@@ -19,6 +19,17 @@ class PoetrySelectionTest {
         val valid=work("c","迟日江山丽，春风花草香。泥融飞燕子，沙暖睡鸳鸯。")
         assertEquals("c",selectDailyPoem(bad+valid,0)?.work?.id)
     }
+    @Test fun dailySelectionCountsHanCodePointsAndRejectsMixedLines() {
+        fun candidate(first: String) = work("a","$first，春风花草香。泥融飞燕子，沙暖睡鸳鸯。")
+        assertNotNull(selectDailyPoem(listOf(candidate("𠀀日江山丽")),0))
+        for (first in listOf("𠀀江山丽","迟日江山1","迟日江山🌸","迟日江山あ"))
+            assertNull(selectDailyPoem(listOf(candidate(first)),0))
+    }
+    @Test fun dailySelectionSkipsRepeatedSeparatorsAndRequiresExactlyFourLines() {
+        val body = " 迟日江山丽，\r\n春风花草香。\n\n泥融飞燕子\t沙暖睡鸳鸯"
+        assertEquals("迟日江山丽，春风花草香。",selectDailyPoem(listOf(work("a",body)),0)?.excerpt)
+        assertNull(selectDailyPoem(listOf(work("b",body+"。迟日江山丽。")),0))
+    }
     @Test fun recommendationSelectionAvoidsDuplicatesAndOtherGroups() {
         val works=(1..9).map { WorkSummary("$it","诗题$it","作者","首句，后句。") }
         val picked=selectPoems(works+works,3,91,setOf("1","2","3"))

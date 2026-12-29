@@ -5,12 +5,13 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
 
-private val sentenceWhitespace=Regex("\\s+")
-private val shortPoemBreak=Regex("[，。！？、；,!?;\\s]+")
-private val fiveCharacters=Regex("[\\p{IsHan}]{5}")
-
 internal fun firstSentence(text: String): String {
-    val verse=text.trim().replace(sentenceWhitespace," ")
+    val verse = buildString {
+        for (ch in text.trim()) {
+            if (!ch.isWhitespace()) append(ch)
+            else if (lastOrNull() != ' ') append(' ')
+        }
+    }
     val end=verse.indexOfFirst { it in "。！？.!?" }
     if(end<0) return verse
     var until=end+1
@@ -20,10 +21,24 @@ internal fun firstSentence(text: String): String {
 
 internal data class DailyPoem(val work: Work,val excerpt: String)
 
+private fun quatrainLines(body: String): List<String>? {
+    val lines = ArrayList<String>(4)
+    var start = 0
+    for (end in 0..body.length) {
+        if (end < body.length && !body[end].isWhitespace() && body[end] !in "，。！？、；,!?;") continue
+        if (end > start) {
+            val line = body.substring(start, end)
+            if (lines.size == 4 || !line.hasExactlyHanCharacters(5)) return null
+            lines.add(line)
+        }
+        start = end + 1
+    }
+    return lines.takeIf { it.size == 4 }
+}
+
 internal fun selectDailyPoem(works: List<Work>,dayStartMillis: Long): DailyPoem? {
     val candidates=works.mapNotNull { work ->
-        val lines=work.body.trim().split(shortPoemBreak).filter(String::isNotBlank)
-        if(lines.size==4 && lines.all { it.matches(fiveCharacters) }) work to lines else null
+        quatrainLines(work.body)?.let { lines -> work to lines }
     }
     if(candidates.isEmpty()) return null
     val dayNumber=dayStartMillis/86_400_000L

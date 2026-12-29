@@ -1,5 +1,7 @@
 package com.chinesepoetry.tv.content
 
+import com.chinesepoetry.tv.data.hasExactlyHanCharacters
+
 sealed class HomeCardAction {
     data class Work(val id: String): HomeCardAction()
     data class Flying(val keyword: String): HomeCardAction()
@@ -7,13 +9,17 @@ sealed class HomeCardAction {
 
     companion object {
         const val EXTRA_ACTION="com.gentv.tv.home.ACTION_ID"
-        private val workId=Regex("[0-9a-f]{20}")
-        private val keyword=Regex("[\\p{IsHan}]")
-        fun parse(value: String?): HomeCardAction? = when {
-            value=="chain:mixed" -> Chain
-            value?.startsWith("work:")==true && value.substringAfter(':').matches(workId) -> Work(value.substringAfter(':'))
-            value?.startsWith("flying:")==true && value.substringAfter(':').matches(keyword) -> Flying(value.substringAfter(':'))
-            else -> null
+
+        fun parse(value: String?): HomeCardAction? {
+            if (value == null) return null
+            if (value == "chain:mixed") return Chain
+            val argument = value.substringAfter(':', "")
+            return when {
+                value.startsWith("work:") && argument.length == 20 &&
+                    argument.all { it in '0'..'9' || it in 'a'..'f' } -> Work(argument)
+                value.startsWith("flying:") && argument.hasExactlyHanCharacters(1) -> Flying(argument)
+                else -> null
+            }
         }
     }
 }
